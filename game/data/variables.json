@@ -1,0 +1,75 @@
+{
+  "description": "Registry of game-state flags and variables available to generated dialogue.",
+  "flags": {
+    "has_ring": {
+      "description": "Represents whether the player has given the character a ring yet.",
+      "default": false
+    },
+    "has_sundress": {
+      "description": "Whether the character has the sundress outfit.",
+      "default": false
+    },
+    "has_purple_dress": {
+      "description": "Whether the character has the purple anniversary dress outfit.",
+      "default": false
+    },
+    "has_kimono": {
+      "description": "Whether the character has the kimono outfit.",
+      "default": false
+    },
+    "has_tea": {
+      "description": "Whether the character has the Wonderland outfit.",
+      "default": false
+    },
+    "has_nebby": {
+      "description": "Whether the character has the Solgaleo outfit.",
+      "default": false
+    },
+    "has_swimsuit": {
+      "description": "Whether the character has the swimsuit outfit.",
+      "default": false
+    },
+    "has_dom": {
+      "description": "Whether the character has the dominatrix outfit.",
+      "default": false
+    },
+    "has_wedding": {
+      "description": "Whether the character has the wedding gown outfit.",
+      "default": false
+    },
+    "married": {
+      "description": "Whether the character and player are married.",
+      "default": false
+    }
+  },
+  "variables": {
+    "money": {
+      "type": "integer",
+      "description": "Current money of the player.",
+      "default": 0,
+      "min": 0,
+      "max": 2000000000
+    },
+    "affection": {
+      "type": "integer",
+      "description": "Closeness of the character to the player. Used as experience for leveling up.",
+      "default": 0,
+      "min": 0,
+      "max": 999999999
+    },
+    "max_affection": {
+      "type": "integer",
+      "description": "Affection needed to level up.",
+      "default": 10,
+      "min": 1,
+      "max": 999999999
+    },
+    "level": {
+      "type": "integer",
+      "description": "Level of familiarity between the character and the player. Increases incrementally based on affection.",
+      "default": 1,
+      "min": 1,
+      "max": 20
+    }
+  }
+}

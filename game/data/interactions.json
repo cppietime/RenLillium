@@ -1,0 +1,1191 @@
+{
+  "description": "Registry of all player interactions and their associated response pools.",
+  "types": {
+    "chat": {
+      "display_name": "Chat",
+      "description": "Have a casual conversation with the character.",
+      "categories": {
+        "personal": {
+          "display_name": "Personal",
+          "description": "Discuss personal subjects and experiences.",
+          "options": {
+            "family": {
+              "id": "chat:personal:family",
+              "display_name": "Family",
+              "description": "Discuss family members, family relationships, and family experiences.",
+              "min_unlock_level": 4,
+              "response_pool": "chat_personal_family",
+              "affection_reward": 1
+            },
+            "childhood": {
+              "id": "chat:personal:childhood",
+              "display_name": "Childhood",
+              "description": "Discuss childhood memories and experiences.",
+              "min_unlock_level": 2,
+              "response_pool": "chat_personal_childhood",
+              "affection_reward": 1
+            },
+            "daily_life": {
+              "id": "chat:personal:daily_life",
+              "display_name": "Everyday Life",
+              "description": "Talk about daily routines, recent activities, small accomplishments, and ordinary happenings. Lillie enjoys sharing the little details of her day and hearing about yours.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_personal_daily_life",
+              "affection_reward": 1
+            },
+            "hobbies": {
+              "id": "chat:personal:hobbies",
+              "display_name": "Personal Hobbies",
+              "description": "Discuss hobbies, interests, and activities outside of work or research. Exchange ideas about things you might enjoy trying together.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_personal_hobbies",
+              "affection_reward": 1
+            },
+            "aspirations": {
+              "id": "chat:personal:aspirations",
+              "display_name": "Personal Aspirations",
+              "description": "Discuss personal ambitions, things Lillie hopes to accomplish, and what she would like her life to look like in the future.",
+              "min_unlock_level": 3,
+              "response_pool": "chat_personal_aspirations",
+              "affection_reward": 2
+            },
+            "insecurities": {
+              "id": "chat:personal:insecurities",
+              "display_name": "Personal Insecurities",
+              "description": "Discuss personal doubts, insecurities, and things that each of you sometimes struggles to accept about yourselves. Lillie appreciates being able to speak honestly without being judged.",
+              "min_unlock_level": 8,
+              "response_pool": "chat_personal_insecurities",
+              "affection_reward": 3
+            },
+            "regrets": {
+              "id": "chat:personal:regrets",
+              "display_name": "Regrets and Second Chances",
+              "description": "Talk about past decisions, missed opportunities, and things you might have done differently. Lillie can reflect on her past while considering how much she has grown.",
+              "min_unlock_level": 11,
+              "response_pool": "chat_personal_regrets",
+              "affection_reward": 3
+            }
+          }
+        },
+        "food": {
+          "display_name": "Food",
+          "description": "Discuss food, cooking, and eating preferences.",
+          "options": {
+            "tea": {
+              "id": "chat:food:tea",
+              "display_name": "Tea",
+              "description": "Discuss tea preferences and experiences.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_food_tea",
+              "affection_reward": 1
+            },
+            "coffee": {
+              "id": "chat:food:coffee",
+              "display_name": "Coffee",
+              "description": "Discuss coffee preferences and experiences.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_food_coffee",
+              "affection_reward": 1
+            },
+            "favorite_foods": {
+              "id": "chat:food:favorite_foods",
+              "display_name": "Favorite Foods",
+              "description": "Discuss favorite dishes, snacks, and treats. Lillie can share her preferences and ask about yours, perhaps suggesting something to eat together.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_food_favorite_foods",
+              "affection_reward": 1
+            },
+            "malasadas": {
+              "id": "chat:food:malasadas",
+              "display_name": "Malasadas",
+              "description": "Talk about Alola's beloved malasadas, favorite fillings, and places to find particularly good ones. Lillie may have opinions about which varieties are worth trying.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_food_malasadas",
+              "affection_reward": 2
+            },
+            "cooking": {
+              "id": "chat:food:cooking",
+              "display_name": "Cooking Together",
+              "description": "Discuss cooking experiences, recipes, and dishes you might prepare together. Lillie can share what she knows and consider experimenting with unfamiliar recipes.",
+              "min_unlock_level": 2,
+              "response_pool": "chat_food_cooking",
+              "affection_reward": 2
+            },
+            "sweets": {
+              "id": "chat:food:sweets",
+              "display_name": "Sweets",
+              "description": "Discuss sweet treats, snacks, and light fare.",
+              "min_unlock_level": 2,
+              "response_pool": "chat_food_sweets",
+              "affection_reward": 2
+            },
+            "food_memories": {
+              "id": "chat:food:food_memories",
+              "display_name": "Food and Memories",
+              "description": "Share memories associated with particular meals, family recipes, celebrations, and memorable dining experiences. Lillie may connect certain foods with important moments in her life.",
+              "min_unlock_level": 6,
+              "response_pool": "chat_food_food_memories",
+              "affection_reward": 2
+            },
+            "berries": {
+              "id": "chat:food:berries",
+              "display_name": "Berries",
+              "description": "Discuss the variety of berries that grow in the Pokemon world.",
+              "min_unlock_level": 5,
+              "response_pool": "chat_food_berries",
+              "affection_reward": 1
+            }
+          }
+        },
+        "pokemon": {
+          "display_name": "Pokemon",
+          "description": "Discuss specific Pokemon-related topics.",
+          "options": {
+            "favorites": {
+              "id": "chat:pokemon:favorites",
+              "display_name": "Favorite Pokémon",
+              "description": "Discuss favorite Pokémon species and the qualities that make them special. Lillie enjoys hearing about the Pokémon you admire and explaining her own preferences.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_pokemon_favorites",
+              "affection_reward": 1
+            },
+            "bonds": {
+              "id": "chat:pokemon:bonds",
+              "display_name": "Bonds with Pokémon",
+              "description": "Talk about the relationships between Trainers and their Pokémon, including trust, companionship, and the ways Pokémon express affection. Lillie is especially interested in the emotional lives of Pokémon.",
+              "min_unlock_level": 2,
+              "response_pool": "chat_pokemon_bonds",
+              "affection_reward": 2
+            },
+            "nebby": {
+              "id": "chat:pokemon:nebby",
+              "display_name": "Nebby",
+              "description": "Reflect on Lillie's experiences with Nebby, the Cosmog who eventually became Solgaleo. Discuss the adventures you shared and how those experiences shaped her understanding of friendship and responsibility.",
+              "min_unlock_level": 4,
+              "response_pool": "chat_pokemon_nebby",
+              "affection_reward": 2
+            },
+            "research": {
+              "id": "chat:pokemon:research",
+              "display_name": "Pokémon Research",
+              "description": "Discuss Pokémon biology, behavior, habitats, and unusual characteristics. Lillie enjoys exchanging observations and exploring questions about the natural world.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_pokemon_research",
+              "affection_reward": 2
+            },
+            "partners": {
+              "id": "chat:pokemon:partners",
+              "display_name": "Our Pokémon Partners",
+              "description": "Talk about the Pokémon you each travel with, their personalities, habits, and how they interact with one another. Lillie enjoys seeing how your Pokémon have developed over the years.",
+              "min_unlock_level": 3,
+              "response_pool": "chat_pokemon_partners",
+              "affection_reward": 2
+            },
+            "clefairy": {
+              "id": "chat:pokemon:clefairy",
+              "display_name": "Clefairy",
+              "description": "Talk about Lillie's team membmer Clefairy.",
+              "min_unlock_level": 7,
+              "response_pool": "chat_pokemon_clefairy",
+              "affection_reward": 2
+            },
+            "comfey": {
+              "id": "chat:pokemon:comfey",
+              "display_name": "Comfey",
+              "description": "Talk about Lillie's team membmer Comfey.",
+              "min_unlock_level": 7,
+              "response_pool": "chat_pokemon_comfey",
+              "affection_reward": 2
+            },
+            "ribombee": {
+              "id": "chat:pokemon:ribombee",
+              "display_name": "Ribombee",
+              "description": "Talk about Lillie's team membmer Ribombee.",
+              "min_unlock_level": 7,
+              "response_pool": "chat_pokemon_ribombee",
+              "affection_reward": 2
+            },
+            "primarina": {
+              "id": "chat:pokemon:primarina",
+              "display_name": "Primarina",
+              "description": "Talk about Lillie's team membmer Primarina.",
+              "min_unlock_level": 11,
+              "response_pool": "chat_pokemon_primarina",
+              "affection_reward": 2
+            },
+            "polteageist": {
+              "id": "chat:pokemon:polteageist",
+              "display_name": "Polteageist",
+              "description": "Talk about Lillie's team membmer Polteageist.",
+              "min_unlock_level": 11,
+              "response_pool": "chat_pokemon_polteageist",
+              "affection_reward": 2
+            },
+            "ultra_beasts": {
+              "id": "chat:pokemon:ultra_beasts",
+              "display_name": "Ultra Beasts",
+              "description": "Talk about the Ultra Beasts, including Nihilego. Lillie can refer back to her previous experiences with them.",
+              "min_unlock_level": 14,
+              "response_pool": "chat_pokemon_ultra_beasts",
+              "affection_reward": 2
+            },
+            "vulpix": {
+              "id": "chat:pokemon:vulpix",
+              "display_name": "Alolan Vulpix",
+              "description": "Talk about Lillie's Alolan Vulpix, Snowy.",
+              "min_unlock_level": 5,
+              "response_pool": "chat_pokemon_vulpix",
+              "affection_reward": 2
+            }
+          }
+        },
+        "people": {
+          "display_name": "People",
+          "description": "Discuss people Lillie knows from Alola and abroad.",
+          "options": {
+            "friends": {
+              "id": "chat:people:friends",
+              "display_name": "Mutual Friends",
+              "description": "Discuss friends and acquaintances from your shared adventures, including what everyone has been doing lately and fond memories of spending time together.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_people_friends",
+              "affection_reward": 1
+            },
+            "hau": {
+              "id": "chat:people:hau",
+              "display_name": "Hau",
+              "description": "Talk about Hau's cheerful personality, his enthusiasm for food, and his development as a Trainer. Lillie can recall amusing experiences involving him and Elio.",
+              "min_unlock_level": 2,
+              "response_pool": "chat_people_hau",
+              "affection_reward": 1
+            },
+            "gladion": {
+              "id": "chat:people:gladion",
+              "display_name": "Gladion",
+              "description": "Discuss Lillie's older brother, his personality, and their relationship. Lillie may share her appreciation for him and reflect on how their relationship has changed.",
+              "min_unlock_level": 4,
+              "response_pool": "chat_people_gladion",
+              "affection_reward": 2
+            },
+            "lusamine": {
+              "id": "chat:people:lusamine",
+              "display_name": "Lusamine",
+              "description": "Discuss Lillie's mother, their history, and their relationship. Lillie may discuss the incident involving Nihilego and how it has affected her, or the current status of their relationship.",
+              "min_unlock_level": 13,
+              "response_pool": "chat_people_lusamine",
+              "affection_reward": 3
+            },
+            "kukui": {
+              "id": "chat:people:kukui",
+              "display_name": "Professor Kukui",
+              "description": "Discuss the professor of the Alola region and Lillie's time researching as his apprentice.",
+              "min_unlock_level": 9,
+              "response_pool": "chat_people_kukui",
+              "affection_reward": 2
+            },
+            "burnett": {
+              "id": "chat:people:burnett",
+              "display_name": "Professor Burnett",
+              "description": "Discuss the professor of the Alola region and Dream World, and her temporary role as an ersatz guardian.",
+              "min_unlock_level": 10,
+              "response_pool": "chat_people_burnett",
+              "affection_reward": 2
+            },
+            "wicke": {
+              "id": "chat:people:wicke",
+              "display_name": "Wicke",
+              "description": "Discuss the Aether Foundation higher-up and her importance in Lillie's life in light of her mother's unreliability.",
+              "min_unlock_level": 14,
+              "response_pool": "chat_people_wicke",
+              "affection_reward": 2
+            },
+            "mallow": {
+              "id": "chat:people:mallow",
+              "display_name": "Mallow",
+              "description": "Discuss the grass-type trial captain.",
+              "min_unlock_level": 5,
+              "response_pool": "chat_people_mallow",
+              "affection_reward": 1
+            },
+            "lana": {
+              "id": "chat:people:lana",
+              "display_name": "Lana",
+              "description": "Discuss the water-type trial captain.",
+              "min_unlock_level": 9,
+              "response_pool": "chat_people_lana",
+              "affection_reward": 1
+            },
+            "acerola": {
+              "id": "chat:people:acerola",
+              "display_name": "Acerola",
+              "description": "Discuss the ghost-type trial captain.",
+              "min_unlock_level": 9,
+              "response_pool": "chat_people_acerola",
+              "affection_reward": 1
+            },
+            "mohn": {
+              "id": "chat:people:mohn",
+              "display_name": "Mohn",
+              "description": "Discuss Lillie's missing father. She may talk about the impact his disappearance had on her and her family.",
+              "min_unlock_level": 19,
+              "response_pool": "chat_people_mohn",
+              "affection_reward": 3
+            },
+            "important_people": {
+              "id": "chat:people:important_people",
+              "display_name": "People Who Changed Us",
+              "description": "Reflect on mentors, friends, and other people who influenced your lives. Lillie can discuss the people who helped her become more confident and independent.",
+              "min_unlock_level": 7,
+              "response_pool": "chat_people_important_people",
+              "affection_reward": 2
+            }
+          }
+        },
+        "alola": {
+          "display_name": "Alola",
+          "description": "Discuss the Alola region.",
+          "options": {
+            "island_life": {
+              "id": "chat:alola:island_life",
+              "display_name": "Life in Alola",
+              "description": "Discuss the island lifestyle, local customs, and what makes Alola such a pleasant place to live. Lillie can share her appreciation for the region she now calls home.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_alola_island_life",
+              "affection_reward": 1
+            },
+            "memories": {
+              "id": "chat:alola:memories",
+              "display_name": "Island Challenge Memories",
+              "description": "Look back on your shared island challenge, memorable trials, unexpected encounters, and the people you met along the way.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_alola_memories",
+              "affection_reward": 2
+            },
+            "destinations": {
+              "id": "chat:alola:destinations",
+              "display_name": "Favorite Places in Alola",
+              "description": "Discuss favorite locations across Melemele, Akala, Ula'ula, and Poni. Compare scenic spots, quiet retreats, and places worth visiting together.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_alola_destinations",
+              "affection_reward": 1
+            },
+            "battle_tree": {
+              "id": "chat:alola:battle_tree",
+              "display_name": "The Battle Tree",
+              "description": "Talk about the Battle Tree, its visitors, memorable battles, and its growing importance to Alola. Lillie can ask about the player's experiences and share her own observations.",
+              "min_unlock_level": 2,
+              "response_pool": "chat_alola_battle_tree",
+              "affection_reward": 1
+            },
+            "z_crystals": {
+              "id": "chat:alola:z_crystals",
+              "display_name": "Z-Crystal Research",
+              "description": "Discuss Lillie's research into Z-Crystals and Z-Power, including observations, theories, and unanswered questions. She enjoys explaining her work to someone who takes a genuine interest in it.",
+              "min_unlock_level": 2,
+              "response_pool": "chat_alola_z_crystals",
+              "affection_reward": 2
+            },
+            "future": {
+              "id": "chat:alola:future",
+              "display_name": "Alola's Future",
+              "description": "Discuss how Alola has changed over the years and what you hope its future will look like. Topics may include tourism, conservation, research, and the island communities.",
+              "min_unlock_level": 6,
+              "response_pool": "chat_alola_future",
+              "affection_reward": 2
+            }
+          }
+        },
+        "fun": {
+          "display_name": "Fun",
+          "description": "Miscellanious fun discussion topics.",
+          "options": {
+            "hypotheticals": {
+              "id": "chat:fun:hypotheticals",
+              "display_name": "What If?",
+              "description": "Exchange amusing hypothetical questions and imaginative scenarios, ranging from harmless everyday possibilities to absurd situations involving Pokémon.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_fun_hypotheticals",
+              "affection_reward": 1
+            },
+            "games": {
+              "id": "chat:fun:games",
+              "display_name": "Games and Challenges",
+              "description": "Discuss games, puzzles, friendly competitions, and little challenges you could attempt together. Lillie may surprise you with a competitive streak.",
+              "min_unlock_level": 1,
+              "response_pool": "chat_fun_games",
+              "affection_reward": 1
+            },
+            "vacation": {
+              "id": "chat:fun:vacation",
+              "display_name": "Dream Vacation",
+              "description": "Imagine places you would like to visit together and the kinds of experiences you would enjoy. Compare ideal destinations, activities, and travel preferences.",
+              "min_unlock_level": 3,
+              "response_pool": "chat_fun_vacation",
+              "affection_reward": 2
+            },
+            "embarrassing": {
+              "id": "chat:fun:embarrassing",
+              "display_name": "Embarrassing Stories",
+              "description": "Share amusing or embarrassing experiences from the past. Lillie may become a little flustered when recounting her own awkward moments, especially if you tease her gently.",
+              "min_unlock_level": 5,
+              "response_pool": "chat_fun_embarrassing",
+              "affection_reward": 2
+            },
+            "ideal_date": {
+              "id": "chat:fun:ideal_date",
+              "display_name": "Ideal Date",
+              "description": "Discuss what makes a pleasant romantic outing, including favorite activities, thoughtful gestures, and places you might like to visit together.",
+              "min_unlock_level": 9,
+              "response_pool": "chat_fun_ideal_date",
+              "affection_reward": 2
+            },
+            "fantasies": {
+              "id": "chat:fun:fantasies",
+              "display_name": "Romantic Daydreams",
+              "description": "Share affectionate fantasies about future experiences together, ideal romantic moments, and little things you would love to do as a couple.",
+              "min_unlock_level": 14,
+              "response_pool": "chat_fun_fantasies",
+              "affection_reward": 3
+            }
+          }
+        }
+      }
+    },
+    "say": {
+      "display_name": "Say",
+      "description": "Say something to the character.",
+      "categories": {
+        "compliment": {
+          "display_name": "Compliment",
+          "description": "Compliment the character on something.",
+          "options": {
+            "smile": {
+              "id": "say:compliment:smile",
+              "display_name": "Smile",
+              "description": "Compliment the character's smile.",
+              "min_unlock_level": 1,
+              "response_pool": "say_compliment_smile",
+              "affection_reward": 2
+            },
+            "voice": {
+              "id": "say:compliment:voice",
+              "display_name": "Voice",
+              "description": "Compliment the character's voice.",
+              "min_unlock_level": 3,
+              "response_pool": "say_compliment_voice",
+              "affection_reward": 2
+            },
+            "eyes": {
+              "id": "say:compliment:eyes",
+              "display_name": "Eyes",
+              "description": "Compliment the character's eyes.",
+              "min_unlock_level": 5,
+              "response_pool": "say_compliment_eyes",
+              "affection_reward": 2
+            },
+            "hair": {
+              "id": "say:compliment:hair",
+              "display_name": "Hair",
+              "description": "Compliment the character's hair.",
+              "min_unlock_level": 7,
+              "response_pool": "say_compliment_hair",
+              "affection_reward": 2
+            },
+            "clothes": {
+              "id": "say:compliment:clothes",
+              "display_name": "Clothes",
+              "description": "Compliment the character's clothes.",
+              "min_unlock_level": 9,
+              "response_pool": "say_compliment_clothes",
+              "affection_reward": 2
+            },
+            "kindness": {
+              "id": "say:compliment:kindness",
+              "display_name": "Kindness",
+              "description": "Compliment the character's kindness.",
+              "min_unlock_level": 11,
+              "response_pool": "say_compliment_kindness",
+              "affection_reward": 3
+            },
+            "determination": {
+              "id": "say:compliment:determination",
+              "display_name": "Determination",
+              "description": "Compliment the character's determination.",
+              "min_unlock_level": 13,
+              "response_pool": "say_compliment_determination",
+              "affection_reward": 3
+            }
+          }
+        },
+        "tease": {
+          "display_name": "Tease",
+          "description": "Tease the character on something.",
+          "options": {
+            "smile": {
+              "id": "say:tease:smile",
+              "display_name": "Smile",
+              "description": "Tease the character's smile.",
+              "min_unlock_level": 1,
+              "response_pool": "say_tease_smile",
+              "affection_reward": 0
+            },
+            "voice": {
+              "id": "say:tease:voice",
+              "display_name": "Voice",
+              "description": "Tease the character's voice.",
+              "min_unlock_level": 3,
+              "response_pool": "say_tease_voice",
+              "affection_reward": 0
+            },
+            "eyes": {
+              "id": "say:tease:eyes",
+              "display_name": "Eyes",
+              "description": "Tease the character's eyes.",
+              "min_unlock_level": 5,
+              "response_pool": "say_tease_eyes",
+              "affection_reward": 0
+            },
+            "hair": {
+              "id": "say:tease:hair",
+              "display_name": "Hair",
+              "description": "Tease the character's hair.",
+              "min_unlock_level": 7,
+              "response_pool": "say_tease_hair",
+              "affection_reward": 0
+            },
+            "clothes": {
+              "id": "say:tease:clothes",
+              "display_name": "Clothes",
+              "description": "Tease the character's clothes.",
+              "min_unlock_level": 9,
+              "response_pool": "say_tease_clothes",
+              "affection_reward": 0
+            },
+            "kindness": {
+              "id": "say:tease:kindness",
+              "display_name": "Kindness",
+              "description": "Tease the character's kindness.",
+              "min_unlock_level": 11,
+              "response_pool": "say_tease_kindness",
+              "affection_reward": 0
+            },
+            "determination": {
+              "id": "say:tease:determination",
+              "display_name": "Determination",
+              "description": "Tease the character's determination.",
+              "min_unlock_level": 13,
+              "response_pool": "say_tease_determination",
+              "affection_reward": 0
+            }
+          }
+        },
+        "phrases": {
+          "display_name": "Phrases",
+          "description": "Things to say to the character directly.",
+          "options": {
+            "hello": {
+              "id": "say:phrases:hello",
+              "display_name": "Hello",
+              "description": "Say hello.",
+              "min_unlock_level": 1,
+              "response_pool": "say_phrases_hello",
+              "affection_reward": 1
+            },
+            "how_are_you": {
+              "id": "say:phrases:how_are_you",
+              "display_name": "How are you?",
+              "description": "Ask how she is.",
+              "min_unlock_level": 1,
+              "response_pool": "say_phrases_how_are_you",
+              "affection_reward": 1
+            }
+          }
+        },
+        "sentiments": {
+          "display_name": "Sentiments",
+          "description": "Expressions of thoughts or emotions.",
+          "options": {
+            "nice": {
+              "id": "say:sentiments:nice",
+              "display_name": "This is nice.",
+              "description": "Say it's nice.",
+              "min_unlock_level": 1,
+              "response_pool": "say_sentiments_nice",
+              "affection_reward": 1
+            },
+            "happy": {
+              "id": "say:sentiments:happy",
+              "display_name": "I'm happy to be here.",
+              "description": "Say you're happy to be here.",
+              "min_unlock_level": 1,
+              "response_pool": "say_sentiments_happy",
+              "affection_reward": 4
+            },
+            "like": {
+              "id": "say:sentiments:like",
+              "display_name": "I like you.",
+              "description": "Say you like the character.",
+              "min_unlock_level": 6,
+              "response_pool": "say_sentiments_like",
+              "affection_reward": 2
+            },
+            "care": {
+              "id": "say:sentiments:care",
+              "display_name": "I care about you.",
+              "description": "Say you care about the character.",
+              "min_unlock_level": 10,
+              "response_pool": "say_sentiments_care",
+              "affection_reward": 2
+            },
+            "love": {
+              "id": "say:sentiments:love",
+              "display_name": "I love you.",
+              "description": "Tell the character you love them.",
+              "min_unlock_level": 15,
+              "response_pool": "say_sentiments_love",
+              "affection_reward": 3
+            }
+          }
+        }
+      }
+    },
+    "gift": {
+      "display_name": "Give Gift",
+      "description": "Give the character an item.",
+      "categories": {
+        "food": {
+          "display_name": "Food",
+          "description": "Give the character something to eat or drink.",
+          "options": {
+            "tea": {
+              "id": "gift:food:tea",
+              "display_name": "Tea: $5",
+              "description": "Offer the character tea.",
+              "min_unlock_level": 1,
+              "response_pool": "gift_food_tea",
+              "affection_reward": 5,
+              "price": 5
+            },
+            "coffee": {
+              "id": "gift:food:coffee",
+              "display_name": "Coffee: $5",
+              "description": "Offer the character coffee.",
+              "min_unlock_level": 2,
+              "response_pool": "gift_food_coffee",
+              "affection_reward": 5,
+              "price": 5
+            },
+            "cake": {
+              "id": "gift:food:cake",
+              "display_name": "Cake: $25",
+              "description": "Offer the character a slice of cake.",
+              "min_unlock_level": 10,
+              "response_pool": "gift_food_cake",
+              "affection_reward": 50,
+              "price": 25
+            },
+            "sandwich": {
+              "id": "gift:food:sandwich",
+              "display_name": "Sandwich: $10",
+              "description": "Offer the character a sandwich.",
+              "min_unlock_level": 6,
+              "response_pool": "gift_food_sandwich",
+              "affection_reward": 10,
+              "price": 10
+            },
+            "malasada": {
+              "id": "gift:food:malasada",
+              "display_name": "Malasada: $10",
+              "description": "Offer the character a malasada.",
+              "min_unlock_level": 3,
+              "response_pool": "gift_food_malasada",
+              "affection_reward": 15,
+              "price": 10
+            }
+          }
+        },
+        "clothes": {
+          "display_name": "Clothes",
+          "description": "Outfits for the character to wear.",
+          "options": {
+            "sundress": {
+              "id": "gift:clothes:sundress",
+              "display_name": "Sundress: $50",
+              "description": "Buy Lillie her iconic sundress outfit with hat.",
+              "min_unlock_level": 1,
+              "response_pool": "gift_clothes_sundress",
+              "affection_reward": 10,
+              "price": 50,
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "flag": "has_sundress"
+                }
+              ]
+            },
+            "swimsuit": {
+              "id": "gift:clothes:swimsuit",
+              "display_name": "Swimsuit: $200",
+              "description": "Buy Lillie a swimsuit for the beach: a blue bikini with translucent white cover layers.",
+              "min_unlock_level": 6,
+              "response_pool": "gift_clothes_swimsuit",
+              "affection_reward": 10,
+              "price": 200,
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "flag": "has_swimsuit"
+                }
+              ]
+            },
+            "kimono": {
+              "id": "gift:clothes:kimono",
+              "display_name": "Kimono: $200",
+              "description": "Buy Lillie a floral patterned kimono.",
+              "min_unlock_level": 5,
+              "response_pool": "gift_clothes_kimono",
+              "affection_reward": 10,
+              "price": 200,
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "flag": "has_kimono"
+                }
+              ]
+            },
+            "purple_dress": {
+              "id": "gift:clothes:purple_dress",
+              "display_name": "Purple Dress: $300",
+              "description": "Buy Lillie a purple irridescent and ornate dress.",
+              "min_unlock_level": 9,
+              "response_pool": "gift_clothes_purple_dress",
+              "affection_reward": 10,
+              "price": 200,
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "flag": "has_purple_dress"
+                }
+              ]
+            },
+            "holiday": {
+              "id": "gift:clothes:holiday",
+              "display_name": "Holiday Dress: $300",
+              "description": "Buy Lillie a red holiday themed dress with white fur trim.",
+              "min_unlock_level": 12,
+              "response_pool": "gift_clothes_holiday",
+              "affection_reward": 10,
+              "price": 300,
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "flag": "has_holiday"
+                }
+              ]
+            },
+            "tea": {
+              "id": "gift:clothes:tea",
+              "display_name": "Wonderland Dress: $500",
+              "description": "Buy Lillie a turquoise Alice in Wonderland themed dress.",
+              "min_unlock_level": 14,
+              "response_pool": "gift_clothes_tea",
+              "affection_reward": 10,
+              "price": 500,
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "flag": "has_tea"
+                }
+              ]
+            },
+            "nebby": {
+              "id": "gift:clothes:nebby",
+              "display_name": "Solgaleo Dress: $600",
+              "description": "Buy Lillie an ornate dress and headpiece designed after Solgaleo.",
+              "min_unlock_level": 16,
+              "response_pool": "gift_clothes_solgaleo",
+              "affection_reward": 20,
+              "price": 600,
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "flag": "has_nebby"
+                }
+              ]
+            },
+            "dom": {
+              "id": "gift:clothes:dom",
+              "display_name": "Dominatrix: $666",
+              "description": "Buy Lillie a revealing, black-latex dominatrix outfit.",
+              "min_unlock_level": 19,
+              "response_pool": "gift_clothes_dom",
+              "affection_reward": 10,
+              "price": 666,
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "flag": "has_dom"
+                }
+              ]
+            },
+            "wedding": {
+              "id": "gift:clothes:wedding",
+              "display_name": "Wedding Gown: $1000",
+              "description": "Buy Lillie a wedding gown, implicitly for their own future wedding.",
+              "min_unlock_level": 19,
+              "response_pool": "gift_clothes_wedding",
+              "affection_reward": 10,
+              "price": 1000,
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "flag": "has_wedding"
+                }
+              ]
+            }
+          }
+        },
+        "trinkets": {
+          "display_name": "Trinkets",
+          "description": "Various small, decorative items or accessories.",
+          "options": {
+            "flowers": {
+              "id": "gift:trinkets:flowers",
+              "display_name": "Flowers: $5",
+              "description": "Give her a bouquet flowers.",
+              "min_unlock_level": 1,
+              "response_pool": "gift_trinkets_flowers",
+              "affection_reward": 10,
+              "price": 5
+            },
+            "ring": {
+              "id": "gift:trinkets:ring",
+              "display_name": "Engagement Ring: $600",
+              "description": "Propose with an engagement ring.",
+              "min_unlock_level": 19,
+              "response_pool": "gift_trinkets_ring",
+              "affection_reward": 100,
+              "price": 600,
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "flag": "has_ring"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "do": {
+      "display_name": "Action",
+      "description": "Do something with the character.",
+      "categories": {
+        "touch": {
+          "display_name": "Touch",
+          "description": "Physical touch with the character.",
+          "options": {
+            "hand": {
+              "id": "do:touch:hand",
+              "display_name": "Hold Hands",
+              "description": "Hold the character's hand.",
+              "min_unlock_level": 2,
+              "response_pool": "do_touch_hand",
+              "affection_reward": 2
+            },
+            "hair": {
+              "id": "do:touch:hair",
+              "display_name": "Stroke Hair",
+              "description": "Stroke the character's hair.",
+              "min_unlock_level": 5,
+              "response_pool": "do_touch_hair",
+              "affection_reward": 3
+            },
+            "head": {
+              "id": "do:touch:head",
+              "display_name": "Pat head",
+              "description": "Pat the character's head.",
+              "min_unlock_level": 6,
+              "response_pool": "do_touch_head",
+              "affection_reward": 3
+            },
+            "hug": {
+              "id": "do:touch:hug",
+              "display_name": "Hug",
+              "description": "Hug the character.",
+              "min_unlock_level": 8,
+              "response_pool": "do_touch_hug",
+              "affection_reward": 4
+            },
+            "kiss_cheek": {
+              "id": "do:touch:kiss_cheek",
+              "display_name": "Kiss Cheek",
+              "description": "Kiss the character's cheek.",
+              "min_unlock_level": 11,
+              "response_pool": "do_touch_kiss_cheek",
+              "affection_reward": 5
+            },
+            "kiss": {
+              "id": "do:touch:kiss",
+              "display_name": "Kiss Lips",
+              "description": "Kiss the character's lips.",
+              "min_unlock_level": 14,
+              "response_pool": "do_touch_kiss",
+              "affection_reward": 7
+            },
+            "cuddle": {
+              "id": "do:touch:cuddle",
+              "display_name": "Cuddle",
+              "description": "Sit or lie down in close proximity to the character for an extended time.",
+              "min_unlock_level": 17,
+              "response_pool": "do_touch_cuddle",
+              "affection_reward": 7
+            }
+          }
+        },
+        "go": {
+          "display_name": "Go Out",
+          "description": "Go out with the character somewhere",
+          "options": {
+            "beach": {
+              "id": "do:go:beach",
+              "display_name": "Big Wave Beach",
+              "description": "Go to Big Wave Beach on Melemele Island to swim and surf. Sets Lillie's outfit to swimsuit.",
+              "min_unlock_level": 6,
+              "response_pool": "do_go_beach",
+              "affection_reward": 5,
+              "predicates": [
+                {
+                  "type": "flag",
+                  "flag": "has_swimsuit"
+                }
+              ]
+            },
+            "cafe": {
+              "id": "do:go:cafe",
+              "display_name": "Pokemon Center Cafe",
+              "description": "Go to a cafe for a drink.",
+              "min_unlock_level": 8,
+              "response_pool": "do_go_cafe",
+              "affection_reward": 4
+            },
+            "ruins": {
+              "id": "do:go:ruins",
+              "display_name": "Ruins of Conflict",
+              "description": "Go to the Ruins of Conflict, where the player previously caught Tapu Koko with Lillie after the festival.",
+              "min_unlock_level": 12,
+              "response_pool": "do_go_ruins",
+              "affection_reward": 5
+            },
+            "altar": {
+              "id": "do:go:altar",
+              "display_name": "Altar of the Sunne",
+              "description": "Go to the Altar of the Sunne, where the character entrusted Nebby to the player.",
+              "min_unlock_level": 16,
+              "scene": "do_go_altar",
+              "affection_reward": 9
+            }
+          }
+        },
+        "event": {
+          "display_name": "Event",
+          "description": "Special events with the character.",
+          "options": {
+            "dom": {
+              "id": "do:event:dom",
+              "display_name": "Try Dominatrix Outfit",
+              "description": "The character wears her dominatrix outfit.",
+              "min_unlock_level": 19,
+              "scene": "do_event_dom",
+              "affection_reward": 20,
+              "predicates": [
+                {
+                  "type": "flag",
+                  "flag": "has_dom"
+                }
+              ]
+            },
+            "dance": {
+              "id": "do:event:dance",
+              "display_name": "Dance at Home",
+              "description": "Dance with the character at home.",
+              "min_unlock_level": 8,
+              "scene": "do_event_dance",
+              "affection_reward": 10
+            },
+            "wedding": {
+              "id": "do:event:wedding",
+              "display_name": "Wedding",
+              "description": "The player marries the character.",
+              "min_unlock_level": 20,
+              "scene": "do_event_wedding",
+              "affection_reward": 1000,
+              "predicates": [
+                {
+                  "type": "compound",
+                  "operation": "all",
+                  "children": [
+                    {
+                      "type": "flag",
+                      "flag": "has_wedding"
+                    },
+                    {
+                      "type": "flag",
+                      "flag": "has_ring"
+                    }
+                  ]
+                }
+              ],
+              "effects": [
+                {
+                  "type": "set_flag",
+                  "flag": "married"
+                }
+              ]
+            }
+          }
+        },
+        "outfit": {
+          "display_name": "Change Outfit",
+          "description": "Change the visual theme for Lillie's sprites.",
+          "options": {
+            "default": {
+              "id": "do:outfit:default",
+              "display_name": "Sailor Outfit",
+              "description": "Set Lillie into her default oufit.",
+              "min_unlock_level": 1,
+              "response_pool": "do_outfit_default",
+              "affection_reward": 0
+            },
+            "sundress": {
+              "id": "do:outfit:sundress",
+              "display_name": "Sundress",
+              "description": "Set Lillie into her iconic sundress.",
+              "min_unlock_level": 1,
+              "response_pool": "do_outfit_sundress",
+              "affection_reward": 0,
+              "predicates": [
+                {
+                  "type": "flag",
+                  "flag": "has_sundress"
+                }
+              ]
+            },
+            "swimsuit": {
+              "id": "do:outfit:swimsuit",
+              "display_name": "Swimsuit",
+              "description": "Set Lillie into her swimsuit.",
+              "min_unlock_level": 1,
+              "response_pool": "do_outfit_swimsuit",
+              "affection_reward": 0,
+              "predicates": [
+                {
+                  "type": "flag",
+                  "flag": "has_swimsuit"
+                }
+              ]
+            },
+            "purple_dress": {
+              "id": "do:outfit:purple_dress",
+              "display_name": "Anniversary Dress",
+              "description": "Set Lillie into her purple anniversary Masters dress.",
+              "min_unlock_level": 1,
+              "response_pool": "do_outfit_purple_dress",
+              "affection_reward": 0,
+              "predicates": [
+                {
+                  "type": "flag",
+                  "flag": "has_purple_dress"
+                }
+              ]
+            },
+            "kimono": {
+              "id": "do:outfit:kimono",
+              "display_name": "Kimono",
+              "description": "Set Lillie into her floral kimono.",
+              "min_unlock_level": 1,
+              "response_pool": "do_outfit_kimono",
+              "affection_reward": 0,
+              "predicates": [
+                {
+                  "type": "flag",
+                  "flag": "has_kimono"
+                }
+              ]
+            },
+            "tea": {
+              "id": "do:outfit:tea",
+              "display_name": "Wonderland Outfit",
+              "description": "Set Lillie into her Wonderland Masters Outfit.",
+              "min_unlock_level": 1,
+              "response_pool": "do_outfit_tea",
+              "affection_reward": 0,
+              "predicates": [
+                {
+                  "type": "flag",
+                  "flag": "has_tea"
+                }
+              ]
+            },
+            "holiday": {
+              "id": "do:outfit:holiday",
+              "display_name": "Holiday Outfit",
+              "description": "Set Lillie into her holiday oufit.",
+              "min_unlock_level": 1,
+              "response_pool": "do_outfit_holiday",
+              "affection_reward": 0,
+              "predicates": [
+                {
+                  "type": "flag",
+                  "flag": "has_holiday"
+                }
+              ]
+            },
+            "nebby": {
+              "id": "do:outfit:nebby",
+              "display_name": "Solgaleo Dress",
+              "description": "Set Lillie into her Solgaleo Dress.",
+              "min_unlock_level": 1,
+              "response_pool": "do_outfit_nebby",
+              "affection_reward": 0,
+              "predicates": [
+                {
+                  "type": "flag",
+                  "flag": "has_nebby"
+                }
+              ]
+            },
+            "dom": {
+              "id": "do:outfit:dom",
+              "display_name": "Dominatrix Outfit",
+              "description": "Set Lillie into her dominatrix oufit.",
+              "min_unlock_level": 1,
+              "response_pool": "do_outfit_dom",
+              "affection_reward": 0,
+              "predicates": [
+                {
+                  "type": "flag",
+                  "flag": "has_dom"
+                }
+              ]
+            },
+            "wedding": {
+              "id": "do:outfit:wedding",
+              "display_name": "Wedding Gown",
+              "description": "Set Lillie into her wedding gown.",
+              "min_unlock_level": 1,
+              "response_pool": "do_outfit_wedding",
+              "affection_reward": 0,
+              "predicates": [
+                {
+                  "type": "flag",
+                  "flag": "has_wedding"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

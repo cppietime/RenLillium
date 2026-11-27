@@ -1,0 +1,57 @@
+{
+    "bg": {
+        "altar": {
+            "file": "images/bg/altar.jpg"
+        },
+        "bedroom": {
+            "file": "images/bg/bedroom.jpg"
+        },
+        "cafe": {
+            "file": "images/bg/cafe.jpg"
+        },
+        "hauoli": {
+            "file": "images/bg/hauoli.jpg"
+        },
+        "kitchen": {
+            "file": "images/bg/kitchen.jpg"
+        },
+        "restaurant": {
+            "file": "images/bg/restaurant.jpg"
+        },
+        "village": {
+            "file": "images/bg/village.jpg"
+        }
+    },
+    "cg": {
+        "cg_altar_0": {
+            "file": "images/cg/cg_altar_0.jpg"
+        },
+        "cg_altar_1": {
+            "file": "images/cg/cg_altar_1.jpg"
+        },
+        "cg_altar_4": {
+            "file": "images/cg/cg_altar_4.jpg"
+        },
+        "cg_awake_0": {
+            "file": "images/cg/cg_awake_0.jpg"
+        },
+        "cg_awake_1": {
+            "file": "images/cg/cg_awake_1.jpg"
+        },
+        "cg_dance_0": {
+            "file": "images/cg/cg_dance_0.jpg"
+        },
+        "cg_dance_1": {
+            "file": "images/cg/cg_dance_1.jpg"
+        },
+        "cg_wedding_0": {
+            "file": "images/cg/cg_wedding_0.jpg"
+        },
+        "cg_wedding_1": {
+            "file": "images/cg/cg_wedding_1.jpg"
+        },
+        "cg_wedding_2": {
+            "file": "images/cg/cg_wedding_2.jpg"
+        }
+    }
+}

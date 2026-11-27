@@ -1,0 +1,33 @@
+﻿# The script of the game goes in this file.
+
+# Declare characters used by this game. The color argument colorizes the
+# name of the character.
+
+define lillie = Character("Lillie")
+define elio = Character("Elio")
+
+
+# The game starts here.
+
+init python:
+    initialize()
+
+label before_main_menu:
+
+    $ load_state()
+
+    return
+
+label start:
+
+    $ global_state["characters"]["lillie"]["expression"] = "neutral"
+
+    scene bedroom
+
+    while True:
+
+        $ renpy.show(f"lillie {global_state['characters']['lillie']['expression']}")
+
+        $ interact_menu()
+
+        $ save_state()

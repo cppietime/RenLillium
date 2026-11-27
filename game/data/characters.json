@@ -1,0 +1,68 @@
+{
+    "description": "A list of characters and associated data.",
+    "characters": {
+        "lillie": {
+            "display_name": "Lillie",
+            "outfits": [
+                "default",
+                "sundress",
+                "swimsuit",
+                "purple_dress",
+                "newyear",
+                "holiday",
+                "nebby",
+                "dom",
+                "wedding",
+                "tea"
+            ],
+            "expressions": [
+                "admiration", 
+                "amusement", 
+                "anger", 
+                "annoyance", 
+                "approval", 
+                "caring", 
+                "confusion", 
+                "curiosity", 
+                "desire", 
+                "disappointment", 
+                "disapproval", 
+                "disgust", 
+                "embarrassment", 
+                "excitement", 
+                "fear", 
+                "gratitude", 
+                "grief", 
+                "joy", 
+                "jumping", 
+                "love", 
+                "nervousness", 
+                "neutral", 
+                "optimism", 
+                "pride", 
+                "realization", 
+                "relief", 
+                "remorse", 
+                "sadness", 
+                "surprise", 
+                "discomfort", 
+                "focus", 
+                "dazed", 
+                "pleased", 
+                "flirty", 
+                "teasing", 
+                "laughing", 
+                "resisting", 
+                "embrace", 
+                "pout"
+            ],
+            "default_outfit": "default"
+        },
+        "elio": {
+            "display_name": "{{player}}",
+            "outfits": [],
+            "expressions": [],
+            "default_outfit": "default"
+        }
+    }
+}

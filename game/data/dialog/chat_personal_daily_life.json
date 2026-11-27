@@ -1,0 +1,545 @@
+{
+  "pool_id": "chat_personal_daily_life",
+  "responses": [
+    {
+      "id": "chat_personal_daily_life_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "character",
+          "dialogue": "Good morning. I was just reviewing some notes on Z-Crystal resonance patterns before you arrived. It's fascinating how the energy signatures shift depending on the island's natural magnetic field."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "character",
+          "dialogue": "I hope your day has been going well. I've been meaning to ask\u2014have you had a chance to try the new malasada flavor at the shop in Hau'oli City? Hau mentioned it last week."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_003",
+      "weight": 12,
+      "min_level": 1,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "character",
+          "dialogue": "It's such a lovely afternoon. I took Nebby for a walk along the beach earlier\u2014well, as much as one can 'walk' a Solgaleo. He mostly floated beside me, but he seemed to enjoy the sea breeze."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_004",
+      "weight": 8,
+      "min_level": 2,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "character",
+          "dialogue": "Professor Kukui tried to teach me how to Mantine surf yesterday. Let's just say my dignity survived, but my balance... did not. I think I'll stick to research for now."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_005",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "character",
+          "dialogue": "I made some herbal tea earlier\u2014Mallow's recipe with Alolan mint and a touch of honey. Would you like a cup? It's perfect for a quiet moment like this."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_006",
+      "weight": 9,
+      "min_level": 3,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "character",
+          "dialogue": "I've been cataloguing the different Z-Crystal colors we've documented so far. There are eighteen confirmed types, but the distribution across Alola's islands is uneven. I wonder if there's a geological reason."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_007",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "character",
+          "dialogue": "Gladion sent me a message this morning. He's been training with Silvally near Poni Canyon. He didn't say much\u2014just 'making progress'\u2014but knowing him, that means something significant."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_008",
+      "weight": 7,
+      "min_level": 4,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "character",
+          "dialogue": "Do you remember the tradition of leaving a small offering at the Tapu statues before a journey? My mother used to insist we do it before every trip, even short ones. I still do it sometimes, out of habit."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_009",
+      "weight": 9,
+      "min_level": 4,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "character",
+          "dialogue": "I've been reading about ancient Alolan festivals. There was one called the 'Luminous Procession' where people carried lanterns shaped like Z-Crystals. I wonder if it was connected to the Tapu's power somehow."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_010",
+      "weight": 8,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "character",
+          "dialogue": "I attempted to make malasadas myself last weekend. They were... edible. Barely. Hau was very polite about it, but I saw him exchange a look with Professor Kukui. I think I'll leave the frying to the experts."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_011",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "character",
+          "dialogue": "How have you been sleeping lately? I know the Battle Tree events keep you busy, and Mantine surfing can't be easy on your schedule. I worry sometimes."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_012",
+      "weight": 7,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "character",
+          "dialogue": "There's a Meowth that visits the lab's windowsill every afternoon. Professor Burnet says it's the same one from when we first moved in. It just sits there, watching us work like a tiny supervisor."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_013",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "character",
+          "dialogue": "I've been comparing notes with a researcher in Kalos about Mega Evolution energy signatures versus Z-Power. The theoretical frameworks are completely different, but there are tantalizing parallels in the wavelength data."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_014",
+      "weight": 9,
+      "min_level": 7,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "character",
+          "dialogue": "My mother used to host an annual garden party at the Aether Foundation. It was... elaborate. Hundreds of guests, rare Pok\u00e9mon on display, speeches about conservation. I hated the crowds, but I loved the kakig\u014dri they served."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_015",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "character",
+          "dialogue": "Sometimes I think about the room I grew up in at Aether Paradise. It was large, filled with books and plush Pok\u00e9mon. After everything, I never went back to retrieve my things. Some parts of the past are better left where they are."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_016",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "character",
+          "dialogue": "I've started a small tradition of my own\u2014every Friday evening, I cook dinner for myself and whichever Pok\u00e9mon are staying at the lab. Nothing fancy, just a proper meal shared together. It feels... right."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_017",
+      "weight": 9,
+      "min_level": 8,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "character",
+          "dialogue": "What's a typical day like for you now? Between the Battle Tree, training, and everything else? I realize we talk about my research often, but I'd love to hear about your routine."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_018",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "character",
+          "dialogue": "Gladion and I have an unspoken agreement: we never discuss our childhood before 8 PM. It started as a joke, but it actually works. Some conversations are better had when the day's weight has settled."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_019",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "character",
+          "dialogue": "I've been drafting a paper on Z-Crystal degradation over time. The crystals lose resonance if not periodically exposed to a Trainer's Z-Power. It suggests a symbiotic relationship we don't fully understand yet."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_020",
+      "weight": 9,
+      "min_level": 10,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "character",
+          "dialogue": "I visited the altar on Poni Island last week. Just to sit quietly for a while. The Tapu's presence there is... subtle, but palpable. It helps me remember why I chose this path."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_021",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "character",
+          "dialogue": "My mother sent a brief letter last month. Just a few lines about her health and the Foundation's new conservation initiative. No expectations, no pressure. I replied. It felt... manageable. That's progress, I think."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_022",
+      "weight": 7,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "character",
+          "dialogue": "Sometimes I imagine what it would be like to have a family of our own someday. Not in a rushed way\u2014just... the thought of building something gentle and steady, with traditions we choose ourselves. It's a nice thought."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_023",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "character",
+          "dialogue": "Professor Kukui challenged me to a battle last week\u2014'for research purposes,' he said. I used Clefairy. He used Lycanroc. I lost spectacularly, but Clefairy got a Metronome move that turned the battlefield into a flower field. Worth it."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_024",
+      "weight": 9,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "character",
+          "dialogue": "Do you have any family traditions from your childhood that you'd want to continue? Or maybe ones you'd deliberately leave behind? I find myself thinking about that more lately."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_025",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "character",
+          "dialogue": "I've been collaborating with a researcher in Galar on Dynamax energy readings. The phenomenon shares mathematical similarities with Z-Power resonance, but the scaling mechanics are entirely different. It's a puzzle I enjoy."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_026",
+      "weight": 8,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "character",
+          "dialogue": "I've learned to recognize when you've had a difficult day before you even say anything. The way you pause at the door, or how your Primarina's cry changes pitch. I'm glad I know you well enough to notice."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_027",
+      "weight": 6,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "character",
+          "dialogue": "There are days when the weight of what happened at Aether Paradise feels heavier than usual. Not because I regret leaving\u2014never that\u2014but because healing isn't linear. Some mornings I just need a little more time."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_028",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "character",
+          "dialogue": "I've been teaching a young neighbor girl how to identify Alolan Pok\u00e9mon by their cries. She brings me drawings every week. Yesterday it was a Rowlet that looked suspiciously like a round potato. I treasure every one."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_029",
+      "weight": 7,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "character",
+          "dialogue": "Gladion and I talked about possibly visiting Kanto together next year\u2014just the two of us, no research agenda, no family obligations. A proper sibling trip. It's the first time we've planned something purely for ourselves."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_daily_life_030",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "character",
+          "dialogue": "You know, the ordinary days are my favorite now. Waking up in my own room, walking to the lab, sharing tea with you in the evening. After everything, the mundane feels like a miracle. I'm grateful for every one of them."
+        }
+      ]
+    }
+  ]
+}
