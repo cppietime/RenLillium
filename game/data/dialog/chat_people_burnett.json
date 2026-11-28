@@ -1,0 +1,263 @@
+{
+  "pool_id": "chat_people_burnett",
+  "responses": [
+    {
+      "id": "chat_people_burnett_001",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet has been looking into some fascinating dimensional readings lately. She mentioned something about anomalous energy signatures near the Altar of the Sunne."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been helping her catalog the data, but honestly, half the time I'm just trying to keep up with her notation system."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She organizes everything by theoretical framework rather than chronological order. It makes perfect sense once you understand the logic, but the learning curve is... considerable."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_burnett_002",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, Professor Burnet once tried to explain Dream World mechanics to me using a malasada analogy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Something about how consciousness layers are like filling \u2014 distinct but permeable, and if you apply too much pressure everything squishes out the sides."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm not sure the metaphor entirely held together, but I appreciated the effort. And the malasada she brought as a visual aid was delicious."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_burnett_003",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I still think about how Professor Burnet and Professor Kukui took me in when I had nowhere else to go."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They didn't treat me like a guest, or a responsibility, or some project they needed to manage. They just... made space for me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet would leave research papers on my desk that she thought I'd find interesting. Never pushed me to read them. Just left them there."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was a small thing. But it meant everything at the time."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_burnett_004",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been reviewing Professor Burnet's latest paper on inter-dimensional resonance. Her methodology for tracking Ultra Wormhole aftereffects is remarkably thorough."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She correlates environmental disturbances with Pok\u00e9mon behavioral changes across multiple islands. The sample size is modest, but the controls are elegant."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been considering whether a similar approach could apply to Z-Crystal energy dispersion patterns. She said she'd be happy to discuss it over tea next week."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_burnett_005",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet asked me last week if you've finally mastered the art of waking up before noon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I told her you've made significant progress \u2014 you now wake up *at* noon instead of after. She seemed suitably impressed."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She also asked me to remind you that the lab's coffee machine is for research purposes only, not for sustaining your questionable sleep schedule."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Her words, not mine. Though I may have agreed with the sentiment."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_burnett_006",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet's work on the Dream World continues to surprise me. She's mapping connections between regional variants and dream-energy exposure."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The hypothesis is that certain Pok\u00e9mon forms emerge when populations experience sustained contact with Dream World phenomena across generations."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's speculative, obviously. But the preliminary data from Alolan forms is... intriguing. She's been collaborating with researchers in Galar and Paldea to expand the dataset."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm helping compile the Alolan observations. It's the kind of work that reminds me why I fell in love with research in the first place."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_burnett_007",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I had lunch with Professor Burnet yesterday. She's been experimenting with a new recipe \u2014 some kind of Galarian curry variant."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She insisted I take a container home. Said it was 'for scientific purposes' and she needed 'controlled taste-test data.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was delicious, for what it's worth. Though I suspect the scientific justification was largely for Professor Kukui's benefit."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He has a tendency to eat her experimental batches before she can document the results."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_burnett_008",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet once told me that being a guardian isn't about having all the answers. It's about being willing to sit with someone in the uncertainty."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She said it casually, like she was discussing the weather. But I think about it often."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She and Professor Kukui did that for me \u2014 sat with me in the uncertainty, without demanding I resolve it on their timeline."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I hope I can be that kind of presence for others. For the Pok\u00e9mon I work with. For the people I care about."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_burnett_009",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet sent me a message this morning \u2014 just a photo of a particularly odd cloud formation over the marine lab."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Caption: 'Atmospheric anomaly or just a very committed Wailord impression? Peer review requested.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I wrote back that it was clearly a Wailord. She replied with a thumbs-up emoji and 'Citation accepted. Adding to annual report.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I forget she's one of the foremost authorities on dimensional physics. Then she does something like that and I remember \u2014 oh, right. She's *also* a person who makes Wailord jokes."
+        }
+      ]
+    }
+  ]
+}

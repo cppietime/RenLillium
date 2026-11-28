@@ -1,0 +1,785 @@
+{
+  "pool_id": "chat_fun_fantasies",
+  "responses": [
+    {
+      "id": "chat_fun_fantasies_001",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I sometimes think about what it would be like to wake up early on a weekend and make breakfast together. Nothing elaborate\u2014just toast and tea, maybe some fruit. The kitchen would be quiet except for the kettle."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I imagine you'd try to flip the toast with one hand and end up dropping it. I'd laugh, and you'd pretend to be offended."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_002",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a small beach near the lab that hardly anyone visits in the late afternoon. I've thought about bringing a blanket and just sitting there with you until the stars come out."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "We wouldn't need to say much. Just... existing in the same space, watching the light change on the water. That sounds perfect to me."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_003",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I have this recurring daydream where we're both trying to assemble a bookshelf from one of those flat-pack kits. The instructions are terrible, naturally."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You'd insist you don't need the manual, I'd try to follow it step by step, and we'd end up with three extra screws and a shelf that leans to the left. But we'd use it anyway."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_004",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I imagine us working side by side at the research desk\u2014me with my Z-Crystal notes, you with whatever battle strategy you're analyzing."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "We'd take breaks to explain things to each other. You'd ask about crystal resonance, I'd ask about type matchups. Neither of us would fully understand the other's field, but we'd listen anyway."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_005",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "excitement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'd love to take a proper trip to Kanto someday\u2014not for research, not for family obligations. Just the two of us, exploring places we've only described in letters."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "We could visit that little caf\u00e9 in Cerulean you mentioned, and I'd show you the park where I used to read on difficult days. We'd make new memories in the places that held the old ones."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_006",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's something very appealing about the idea of growing old together in this house. Professor Kukui and Professor Burnet have that kind of comfortable rhythm."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I picture us on the porch decades from now, still arguing about whose turn it is to make the tea, surrounded by more books than any two people could ever read."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_007",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "This is a little silly, but... I've imagined what it would be like to fall asleep on the couch while you're reading, and wake up to find you've put a blanket over me."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You wouldn't wake me. You'd just... let me sleep, maybe read a little longer in the quiet. That kind of small consideration means more to me than grand gestures."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_008",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I wonder sometimes what it would be like to adopt a Pok\u00e9mon together\u2014not for research, not for battling. Just... a companion who needs a home."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "We'd probably spend weeks researching which species would fit our lifestyle, make spreadsheets, compare notes. And then we'd meet one and throw the spreadsheets away because it chose us instead."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_009",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I have a fantasy about us attempting to cook a traditional Alolan feast for the professors. Neither of us really knows what we're doing."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "The malasadas would be lopsided, the poi would have the wrong consistency, and Kukui would eat everything with genuine enthusiasm while Burnet politely asks for the recipe."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_010",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "desire"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about the simple luxury of having no obligations for an entire day. No research deadlines, no Battle Tree commitments, no messages to return."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "We'd stay in bed until noon, then move to the couch, then maybe take a walk if we feel like it. The point isn't what we do\u2014it's that we'd decide together, moment by moment, with nowhere else we need to be."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_011",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I imagine us sitting on the floor of the lab late at night, surrounded by Z-Crystal samples, trying to solve a problem that's been stuck for weeks."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "You'd notice a pattern I missed because you approach things differently. I'd connect it to something in the historical records. The breakthrough wouldn't be mine or yours\u2014it would be ours."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_012",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a festival in Akala every spring where they release lanterns onto the water. I've never gone with someone I wanted to stay beside the whole time."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I picture us writing wishes on ours\u2014nothing dramatic, just small hopes for the coming year. Watching them drift away together, knowing we'll be here to write new ones next spring."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_013",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "This feels strangely vulnerable to say aloud, but... I sometimes imagine what it would be like to build a life here that's entirely ours. Not my mother's legacy, not the island challenge, not anyone's expectations."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "A home we chose, routines we created, a future we decided on together. Not because it was written somewhere, but because we wanted it. That's the fantasy that keeps me going on difficult days."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_014",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I have a very specific daydrain about us trying to learn a partner dance. You'd be surprisingly good at following the rhythm, and I'd overthink every step."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You'd spin me around the kitchen while the radio plays something old, and I'd pretend to be annoyed but secretly love it. We'd step on each other's feet constantly and neither of us would mind."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_015",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I wonder what it would be like to have a proper garden. Not the research plots\u2014something small, just for us. Herbs for tea, maybe some flowers that bloom at different times."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "You'd probably try to grow something ridiculous like a giant pumpkin, and I'd stick to practical things. We'd compare progress every morning like it was a competition."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_016",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about bringing you to the small tide pools near my old room. The ones that only appear at low tide, full of tiny Pok\u00e9mon most people overlook."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'd show you the ones I used to watch when I needed quiet. You'd crouch down beside me and ask questions about each species. I'd answer every single one."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_017",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I imagine us attempting to have a picnic at the Battle Tree. You'd be recognized immediately, of course, and we'd spend half the time signing autographs."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'd sit back and watch with a thermos of tea, occasionally offering commentary on your signature. \"That one was a bit rushed, Elio. The 'o' needs more flourish.\" You'd groan and do it again."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_018",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a fantasy I return to often: us sitting at this very table, years from now, with a stack of research papers between us that we've both contributed to."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pride"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not because either of us needed the validation, but because we wanted to understand something together. The work would be better for having both of our minds on it."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_019",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've thought about what it would be like to have a disagreement about something completely trivial\u2014what color to paint a wall, which movie to watch\u2014and resolve it without either of us withdrawing."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Just... talking it through. Compromising. Maybe laughing about it afterward. The safety of knowing a small conflict doesn't mean anything is broken. That's a future I want."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_020",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I picture us traveling to Hoenn or Sinnoh someday, not as researchers or trainers, just as people seeing a new region together."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "We'd get lost constantly. You'd refuse to ask for directions, I'd pull out a map, and we'd find the best little restaurant in a town neither of us could pronounce. The getting lost would be the point."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_021",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "desire"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I imagine the quiet intimacy of reading aloud to each other. Not research papers\u2014novels, poetry, stories we loved as children."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Your voice would be low and steady. Mine would be softer, maybe a little hesitant at first. We'd trade chapters late into the night, creating a private world no one else could enter."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_022",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I have a recurring daydream about us trying to wrap presents for each other. We're both terrible at it\u2014crooked folds, too much tape, bows that refuse to cooperate."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "We'd sit on the floor surrounded by crumpled paper, critiquing each other's technique. \"That corner is tragic, Elio.\" \"Yours has a visible gap, Lillie.\" The presents would be embarrassing, but we'd love them anyway."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_023",
+      "weight": 10,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think about what it would mean to be the person you tell things to first. Not because I demand it, but because it's natural\u2014your first thought when something happens, good or bad, is \"I need to tell Lillie.\""
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "And I'd be the same. Not out of obligation, but because my life makes more sense when you're part of it. That kind of effortless centrality... that's the fantasy underneath all the others."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_024",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I sometimes imagine us just... sitting here like this. Talking about nothing important. The sunlight moving across the floor. A Rowlet calling somewhere outside."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "No grand adventures, no dramatic revelations. Just this. And somehow, in the fantasy, it never gets old. It just... deepens."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_025",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I wonder what Nebby\u2014Solgaleo, I mean\u2014would think of all this. If he could see us now, sitting together, planning ordinary futures."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "He'd probably be unimpressed. \"You traveled through Ultra Space for *this*?\" But then he'd settle down beside us and steal your sandwich when you weren't looking. Some things don't change."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_026",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a fantasy about us creating something together that isn't research. A garden, a piece of furniture, a tradition\u2014something tangible that exists because we both put our hands on it."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "It doesn't matter what it is. The point is the making. The conversations while we work. The mistakes we fix together. The object becomes a record of the time we spent."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_027",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've imagined introducing you to people as \"my partner\" and not feeling the need to qualify it. No \"long-distance,\" no \"it's complicated,\" no explanations about my past."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "Just... this is Elio. He's mine, I'm his. The simplicity of that. The right to be uncomplicated together after everything that wasn't."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_028",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about the future in terms of care. You getting sick and me making soup badly. Me having a difficult research week and you bringing coffee at midnight without being asked."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not dramatic sacrifices. Just the daily accumulation of paying attention. Knowing each other's rhythms well enough to meet them before they're spoken. That's the life I want to build."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_029",
+      "weight": 10,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know what I realize? My fantasies used to be about escaping. Getting away from Aether, from my mother, from the expectations that felt like walls."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Now they're all about *building*. Building a home, a routine, a shared history, a future. You're in every single one of them. I didn't plan that. It just... happened."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_fantasies_030",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I have a very specific fantasy where you finally beat Hau at that malasada-eating contest he keeps challenging you to."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'd be in the front row with a banner. \"Go Elio! Destroy the competition!\" You'd win, look wildly uncomfortable with the attention, and immediately buy me a malasada as an apology for the sugar coma."
+        }
+      ]
+    }
+  ]
+}

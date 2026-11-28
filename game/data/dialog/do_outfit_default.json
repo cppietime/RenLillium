@@ -1,0 +1,113 @@
+{
+  "pool_id": "do_outfit_default",
+  "responses": [
+    {
+      "id": "do_outfit_default_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've changed into my usual outfit. Is there something you'd like to do, or were you just curious to see me in this again?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's practical for research work, and I'm comfortable in it. That's really all there is to say."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_default_002",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "There. Back in my regular clothes. I suppose I've worn this enough that it feels like a second skin by now."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You've seen me in it plenty of times, but I don't mind you asking. It's nice to know you pay attention to the little things."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_default_003",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "My default outfit, as requested. Though I'm starting to think you just like watching me change clothes."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining. It's... flattering, in its own way. Just don't expect me to put on a fashion show every time."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Anyway, what did you have in mind? Or was this the entire plan?"
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_default_004",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Back in my sailor outfit. You know, this was the first thing I wore when we met properly... back when I was still running from everything."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's strange. I used to feel like I was hiding in these clothes. Now they just feel like *me*."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. For asking, for remembering, for being part of the reason I can wear them without feeling small anymore."
+        }
+      ]
+    }
+  ]
+}

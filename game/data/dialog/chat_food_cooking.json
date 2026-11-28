@@ -1,0 +1,1033 @@
+{
+  "pool_id": "chat_food_cooking",
+  "responses": [
+    {
+      "id": "chat_food_cooking_021",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been wondering\u2014what's the first dish you ever learned to make properly? Not just toast or instant noodles, but something that actually required a recipe."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Mine was a basic vegetable soup. My brother tried to teach me when I was young, though I suspect his patience was tested more than my cooking skills."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_022",
+      "weight": 9,
+      "min_level": 2,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui has this habit of narrating his cooking like he's commentating a battle. 'And here comes the onion, entering the pan with a sizzle! Will it caramelize or burn? The tension is palpable!'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's endearing, really. Though I've started narrating my own chopping sometimes. Just to see if he notices."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_023",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been trying to master the art of cooking rice without a rice cooker. There's a specific technique\u2014washing until the water runs clear, the right water ratio, the resting period after cooking."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It feels almost meditative. Though I've certainly produced my share of gluey disappointments along the way."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you have a preferred method, or are you firmly in the rice cooker camp?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_024",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a little market near the lab that sells fresh herbs on Tuesdays. I've started going regularly\u2014basil, cilantro, mint, sometimes shiso if they have it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Fresh herbs change everything. A simple omelet becomes something special with a handful of chopped chives."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Would you like to come with me next time? We could plan a meal around whatever looks best."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_025",
+      "weight": 7,
+      "min_level": 4,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I once tried to make a birthday cake for Professor Burnet. A layer cake with chocolate ganache. It looked beautiful in the cookbook."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Mine leaned so dramatically to one side that it resembled the Leaning Tower of Pisa. The ganache slid right off."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She ate a slice anyway and told me it was the best cake she'd ever had. I'm still not sure if she meant it."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_026",
+      "weight": 9,
+      "min_level": 4,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been reading about fermentation lately. Pickling, kimchi, even making my own soy sauce\u2014though that one takes months."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's something fascinating about the patience it requires. You prepare everything carefully, then you wait. And trust the process."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It reminds me a little of research, actually. Hypothesis, preparation, observation... just with more cabbage."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_027",
+      "weight": 8,
+      "min_level": 5,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've noticed you have a tendency to hover when something's simmering. Like you're worried the pot might escape if you look away."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's actually rather sweet. Though I should mention\u2014a watched pot does eventually boil. The laws of physics are quite firm on this."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You're welcome to stay and hover, of course. I don't mind the company."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_028",
+      "weight": 7,
+      "min_level": 6,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "When I was in Kanto, there was a small restaurant near my apartment that made the most incredible miso ramen. The broth simmered for two days, they said."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I went there often on difficult days. The warmth, the salt, the familiarity\u2014it was comfort in a bowl."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been trying to recreate it. Not perfectly, because some things can't be replicated. But close enough to feel like coming home."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_029",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think we should have a theme night sometime. Pick a region\u2014Kanto, Johto, Hoenn, Sinnoh, Unova, Kalos, Alola, Galar, Paldea\u2014and cook a full meal from that cuisine."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We could research traditional dishes, find substitutes for ingredients we can't get, maybe even learn a few phrases."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It would be like traveling without leaving the kitchen. Which region would you choose first?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_030",
+      "weight": 6,
+      "min_level": 7,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion once tried to cook dinner for me when I was visiting him. He'd looked up a recipe for something elaborate\u2014beef wellington, I think."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The pastry was raw, the beef was gray, and the mushroom duxelles had... separated. He served it with a completely straight face and said, 'It's deconstructed.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I ate three bites before we both started laughing and ordered takeout. He still insists it was 'technically edible.'"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_031",
+      "weight": 9,
+      "min_level": 7,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been experimenting with different oils for different purposes. Sesame for finishing, coconut for baking, avocado for high heat, olive for... well, almost everything else."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a small thing, but understanding smoke points and flavor profiles has genuinely improved my cooking."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you pay attention to that sort of thing, or do you just grab whatever's closest to the stove?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_032",
+      "weight": 7,
+      "min_level": 8,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a particular satisfaction in using every part of an ingredient. Vegetable scraps for stock, herb stems in marinades, citrus peels for zest or candied peel."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It feels respectful, somehow. Less waste, more flavor. Professor Burnet calls it 'kitchen economy.' I call it not throwing away perfectly good food."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I draw the line at fish heads. Some traditions are best left to professionals."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_033",
+      "weight": 6,
+      "min_level": 9,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "surprise"
+          },
+          "speaker": "lillie",
+          "dialogue": "I discovered recently that I can make a decent flatbread on a cast iron skillet. No oven required\u2014just flour, water, salt, and a hot pan."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The first one puffed up like a balloon and I actually gasped. It felt like a small miracle."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I make them whenever we have leftover curry or stew. They're perfect for scooping."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_034",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about spice tolerance. Not just heat, but complexity\u2014how many layers of flavor you enjoy before it becomes overwhelming."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui loves his curry blazing hot. Professor Burnet prefers subtle, aromatic spices. I fall somewhere in between."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Where do you land? And has it changed over time, or have you always known your limits?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_035",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "When Nebby was still a Cosmog, I used to puree steamed sweet potato with a tiny bit of breast milk formula. It was the only thing it would eat consistently."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now Solgaleo hunts its own meals in Ultra Space, or so the professors theorize. I still sometimes buy sweet potatoes and think about those early mornings."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Strange, how feeding something creates such a strong memory. Even when that something becomes a Legendary Pok\u00e9mon."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_036",
+      "weight": 6,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I have a theory that everyone has exactly one kitchen tool they're irrationally attached to. A specific wooden spoon, a chipped measuring cup, a garlic press they refuse to replace."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Mine is a small offset spatula my grandmother gave me. It's bent slightly from use, the handle is worn smooth, and I would genuinely mourn if I lost it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "What's yours? Don't say 'a knife.' That's cheating."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_037",
+      "weight": 5,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pride"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've started keeping a proper recipe journal. Not just ingredients and steps, but notes\u2014what worked, what didn't, who I cooked it for, how it made me feel."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It began as a research habit, I suppose. Documentation. But it's become something more personal."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Someday, if we have children, or nieces and nephews, or just... people we care about... I'd like to pass it on. A kitchen legacy."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_038",
+      "weight": 7,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau tried to teach me his 'secret' malasada technique once. It involved a lot of wrist action and something he called 'the spirit of the dough.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My malasadas came out dense and slightly tragic. His came out perfect, of course, because he 'channeled the malasada ancestors.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm convinced he has a pact with a Slurpuff. There's no other explanation."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_039",
+      "weight": 6,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been wanting to try making traditional Alolan poi from scratch. Taro root, stone pounding board, the whole process."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's traditionally a communal activity\u2014families gathering to pound and talk story. The rhythm of the pestle becomes a kind of conversation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We could invite the professors, maybe Hau and Gladion. Make an evening of it. The poi might be lumpy, but the company would be good."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_040",
+      "weight": 8,
+      "min_level": 2,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I never expected to enjoy cooking this much. Growing up, meals were... formal. Prepared by staff. Eaten on schedule."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I find myself looking forward to deciding what to make, chopping vegetables while something simmers, the smell filling the kitchen."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a small autonomy, I suppose. Choosing what nourishes you. And sharing it with someone makes it better."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_001",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about trying to make malasadas at home. The ones from the malasada shop are wonderful, but I wonder if I could manage a decent version myself."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you have much experience with fried doughs? I've read that the oil temperature makes all the difference."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_002",
+      "weight": 12,
+      "min_level": 2,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet made a lovely stir-fry last week. She let me help with the prep work, which was mostly chopping vegetables to a consistent size."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It reminded me that I should practice my knife skills. They're still a bit uneven."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you enjoy cooking, or is it more of a necessity for you?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_003",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I attempted to make pancakes for Nebby once, back when it was still a Cosmog. It didn't go well."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The first batch stuck to the pan. The second batch burned. By the third attempt, Nebby had fallen asleep in my bag and I'd made enough pancakes to feed a small army."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion still teases me about it occasionally."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_004",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been reading about different regional cuisines. There's a Kalosian fish stew that uses a particular herb I've never seen in Alola."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm considering whether to order the herb online or try substituting something local. Substitutions can change a dish entirely, though."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "What would you do? Stick to the original or experiment?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_005",
+      "weight": 9,
+      "min_level": 4,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "When I was in Kanto, I missed Alolan food terribly. I tried to recreate poke bowls with ingredients from the local market."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The rice was right, and the vegetables were fresh, but the fish was never quite the same. It made me appreciate how much ingredients shape a dish."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now that I'm back, I find myself wanting to cook the things I missed most."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_006",
+      "weight": 11,
+      "min_level": 5,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "If we're going to cook together, I should warn you\u2014I have very strong opinions about how onions should be diced."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Uniform pieces cook evenly. Uneven pieces mean some burn while others are still raw. It's simply logical."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You're welcome to disagree, of course. But I may silently judge your dice."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_007",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui once tried to teach me his famous curry recipe. He has this whole dramatic presentation with the spice blend."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I followed his instructions exactly, and it turned out... surprisingly good. Though he insisted I needed more 'passion' in my stirring."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm not entirely sure how to measure passion in a wooden spoon, but I appreciated the lesson."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_008",
+      "weight": 7,
+      "min_level": 7,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been thinking we should try making something neither of us has made before. A culinary adventure, so to speak."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a Hoennese dessert layer cake that looks beautifully complicated. Or we could attempt handmade noodles."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Even if it goes wrong, we'd have a story. And possibly something edible."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_009",
+      "weight": 9,
+      "min_level": 8,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I find cooking strangely relaxing after a day of research. The Z-Crystal data can wait while something simmers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's one of the few times I'm not thinking about crystal lattices or energy resonance. Just... heat, timing, and whether the seasoning is balanced."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you have activities like that? Things that quiet your mind?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_010",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've never actually made mochi from scratch. The traditional pounding process looks like it requires more upper body strength than I possess."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There are modern tools, of course. But there's something appealing about the traditional method\u2014the rhythm, the teamwork."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Maybe we could try it sometime. Though I make no promises about my pounding technique."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_011",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "This is slightly embarrassing, but I once tried to impress someone by making a souffl\u00e9. It collapsed before it even reached the table."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd read that opening the oven door was fatal, but I kept checking anyway. As if my staring would help it rise."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The person in question ate the collapsed version anyway and said it tasted fine. Which was kind, if not entirely convincing."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_012",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "When Gladion visits, I always make sure to have his favorite dishes ready. He pretends not to care, but he eats everything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a small thing, but... cooking for him feels like one of the few ways I can still take care of my older brother."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Even though he's perfectly capable of taking care of himself. Probably more capable than I am, honestly."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_013",
+      "weight": 6,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pride"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've gotten quite good at adjusting recipes for Pok\u00e9mon dietary needs. The professors sometimes ask me to prepare specialized meals for research partners."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It started with Nebby, of course. Cosmog have very particular nutritional requirements. But it's expanded into a genuine skill."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I keep a notebook of adaptations now. High-protein, low-iron, specific vitamin supplements\u2014it's almost a second research project."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_014",
+      "weight": 7,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau once challenged me to a malasada-eating contest. I lost spectacularly, but I did learn his secret: he doesn't actually chew."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He just... inhales them. I'm convinced he has a second stomach dedicated entirely to fried dough."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If we ever make malasadas together, we should probably make a separate batch for him. For safety reasons."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_015",
+      "weight": 6,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been experimenting with incorporating Berries into savory dishes. Sitrus Berry reduction over grilled fish was... an interesting choice."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The sweetness clashed more than I expected. But a Leppa Berry glaze worked beautifully with roasted vegetables."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's fascinating how the same principles of flavor balance apply, even with ingredients that have restorative properties."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_016",
+      "weight": 5,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's something very domestic about planning meals for the week together. I never imagined I'd enjoy something so ordinary this much."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Deciding what to make, checking what we have, writing the shopping list... it's a small rhythm, but it feels like building something."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A life, I suppose. Not just surviving, but actually living."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_017",
+      "weight": 7,
+      "min_level": 6,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I propose a challenge: we each pick a dish the other has never had, and we cook them for each other. Blind tasting optional."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It could be a family recipe, something from a region you've visited, or just a dish you've always wanted to master."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Loser does dishes for a week. Or we could just enjoy the food. Your call."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_018",
+      "weight": 6,
+      "min_level": 8,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been curious about your earliest food memories. The ones that come to mind when you think of comfort."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "For me, it's the soup Wicke used to make when I wasn't feeling well. Simple chicken broth with tiny star-shaped pasta."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She'd bring it to my room on a tray and pretend she wasn't checking on me. I always knew, of course."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_019",
+      "weight": 5,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "Someday I'd like to host a proper dinner party. Nothing extravagant\u2014just the people I care about, good food, and conversation that lasts late."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The professors, Gladion, Hau, Wicke... you, obviously. Maybe a few of the other researchers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd cook everything myself. Or we could. It's a ways off, but it's a nice thing to imagine."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_cooking_020",
+      "weight": 8,
+      "min_level": 2,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "So, what's on the menu today? Or are we just talking about cooking instead of actually doing it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Both are perfectly fine, I should add. Sometimes the planning is the best part."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though if you're hungry, I know a few quick recipes that don't require much more than eggs, rice, and whatever vegetables are in the fridge."
+        }
+      ]
+    }
+  ]
+}

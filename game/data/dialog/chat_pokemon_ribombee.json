@@ -1,0 +1,413 @@
+{
+  "pool_id": "chat_pokemon_ribombee",
+  "responses": [
+    {
+      "id": "chat_pokemon_ribombee_001",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Ribombee is one of my research partners, actually. She helps me collect pollen samples from flowers that are difficult to reach."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Her puffs can carry quite a bit of weight relative to her size. It's rather impressive when you see her working."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Would you like to meet her properly? She's usually nearby when I'm in the lab."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ribombee_002",
+      "weight": 9,
+      "min_level": 7,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "She evolved from a Cutiefly not long after I returned to Alola. The transition was... well, she seemed quite pleased with herself."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Cutiefly are already quite capable, but Ribombee's additional bulk and expanded movepool make her much more versatile in the field."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Have you worked with the line before? I find their sensory abilities fascinating."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ribombee_003",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Her pollen puffs aren't just for show. The composition changes depending on what flowers she's visited recently."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been cataloguing the different effects. Some are soothing, others energizing, and a few have properties we're still analyzing."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's a perfect example of how Pok\u00e9mon biology adapts to local ecology. Alola's flora gives her quite a repertoire."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ribombee_004",
+      "weight": 9,
+      "min_level": 9,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "She has a bit of a sweet tooth, I'm afraid. If there's honey or nectar nearby, she finds it before I do."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui says it's because Fairy-types are drawn to high-energy foods, but I think she's just spoiled."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Don't tell her I said that, though. She understands more than she lets on."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ribombee_005",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a Totem Ribombee in the Lush Jungle, you know. Much larger than average, with a distinctive aura."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've observed her from a distance a few times. The way she coordinates the local Cutiefly population is remarkable."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "admiration"
+          },
+          "speaker": "lillie",
+          "dialogue": "It makes you wonder about the social structures we don't usually see. My Ribombee seems to recognize her, somehow."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ribombee_006",
+      "weight": 7,
+      "min_level": 11,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been comparing Ribombee's pollen-carrying capacity to other pollinator Pok\u00e9mon. The data is... surprisingly consistent."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a correlation between puff density and the Pok\u00e9mon's emotional state. Happier Ribombee produce more potent puffs."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's a small thing, but it suggests their well-being directly affects their ecological contribution. I'm writing a paper on it."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ribombee_007",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Last week she brought me a flower from the conservation area. Just... set it on my notes while I was reading."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "It was a rare Alolan orchid that blooms for only a few days. She must have timed it deliberately."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Moments like that remind me why I chose this path. Not just the research, but the partnership."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ribombee_008",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "She and Nebby have an understanding. Solgaleo lets her ride on his mane when they travel together."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's quite the sight \u2014 a legendary Pok\u00e9mon giving a piggyback ride to a Ribombee. He's very patient with her."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "She chatters the entire time. I'm convinced she's narrating the journey for his benefit."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ribombee_009",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "We've developed a bit of a routine. Morning tea, she checks the garden, then we review the previous day's data together."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "She perches on the edge of my desk and taps the pages she wants me to look at again. Usually the anomaly reports."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pride"
+          },
+          "speaker": "lillie",
+          "dialogue": "Her pattern recognition is better than some of the graduate assistants. I've told Professor Burnet she deserves a title."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ribombee_010",
+      "weight": 8,
+      "min_level": 15,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, she's developed a habit of hovering near the door when she senses you're about to arrive."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've tested it. She doesn't do it for Professor Kukui, or Hau, or even Gladion. Just you."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm not sure whether to be flattered on your behalf or jealous that she has better timing than I do."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ribombee_011",
+      "weight": 7,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about how different things might have been if I'd had a partner like her during the island challenge."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not that I regret anything. The path I took brought me here, to this work, to all of you."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "But she has a way of making difficult things feel manageable. Just by being present. I'm grateful for that."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ribombee_012",
+      "weight": 6,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "She fell asleep on my shoulder yesterday while I was reading the latest Z-Crystal resonance data."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Tiny wings folded, antennae drooping. I didn't have the heart to move for nearly an hour."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's the ordinary moments like that I treasure most. The research matters, but this... this is why I came home."
+        }
+      ]
+    }
+  ]
+}

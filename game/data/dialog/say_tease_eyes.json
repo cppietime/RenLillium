@@ -1,0 +1,337 @@
+{
+  "pool_id": "say_tease_eyes",
+  "responses": [
+    {
+      "id": "say_tease_eyes_001",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "W-What about my eyes? They're just... ordinary eyes. There's nothing special about them at all."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're only saying that to fluster me, aren't you? It's working, but you should know that."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_eyes_002",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're staring again. I can feel it, even when I'm trying to read this paper."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you have something to say about my eyes, just say it. Don't just... look at me like that."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "annoyance"
+          },
+          "speaker": "lillie",
+          "dialogue": "Honestly, you're impossible sometimes."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_eyes_003",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh? And what exactly is so interesting about my eyes today? They're the same eyes I had yesterday."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Unless you're finally admitting you've been memorizing them. In which case, I might be slightly flattered."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Don't let it go to your head, though."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_eyes_004",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "My eyes? That's a rather sudden observation. Is there something on my face?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Wait, don't answer that. I... I'm not sure I want to know if you were just looking for an excuse to stare."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're teasing me on purpose. I know you are."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_eyes_005",
+      "weight": 9,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "You say the nicest things at the most unexpected moments, you know that?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "My eyes aren't... I mean, thank you. That's very sweet of you to say."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though I suppose I should be used to it by now. You've never been shy about things like this."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_eyes_006",
+      "weight": 9,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "My eyes give me away, do they? And here I thought I had a perfectly good poker face."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though I suppose it's a little late to pretend I'm not transparent around you."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You've always been able to read me better than anyone else. It's frustrating and wonderful at the same time."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_eyes_007",
+      "weight": 7,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you keep looking at me like that, I'm not going to get any work done today."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not that you'd mind, would you? You'd probably just find another way to distract me."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "But since you asked... yes, I like it when you look at me. Just... maybe not when I'm trying to concentrate on Z-Crystal lattice structures."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_eyes_008",
+      "weight": 8,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, most people would say 'good morning' or 'hello' before commenting on someone's eyes."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "But then, you've never been particularly conventional. That's one of the things I..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "...appreciate about you. Even when you're being deliberately distracting."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_eyes_009",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "surprise"
+          },
+          "speaker": "lillie",
+          "dialogue": "That's... a very specific thing to notice. My eyes when I'm focused on research?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I didn't realize I had a 'research face.' Is it that obvious when I'm concentrating?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though I suppose it's fair. I've certainly watched you enough during battles to know your 'determined trainer' expression."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_eyes_010",
+      "weight": 7,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're in a teasing mood today. I can tell by the look in *your* eyes."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Two can play at that game, you know. Your eyes give you away just as much as mine supposedly do."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "But I don't mind. It's nice, actually. Being known this well by someone."
+        }
+      ]
+    }
+  ]
+}

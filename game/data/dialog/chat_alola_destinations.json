@@ -1,0 +1,365 @@
+{
+  "pool_id": "chat_alola_destinations",
+  "responses": [
+    {
+      "id": "chat_alola_destinations_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 4,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "If you're asking about Melemele, I've always been fond of the view from Hau'oli City's marina at sunset. The way the light catches the water... it's peaceful."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Ten Carat Hill has its own charm too, though. The way the sunlight filters through the cave openings creates these remarkable patterns on the rock formations."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Akala Island's Royal Avenue is lovely in the spring. The cherry blossoms along the path create this beautiful canopy of pink petals."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And Brooklet Hill... the sound of the waterfalls echoing through the valley is something I could listen to for hours. It's remarkably calming."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_003",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Ula'ula Island has a stark beauty that I've come to appreciate. The Haina Desert at night... the stars are incredibly clear there, with almost no light pollution."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Mount Lanakila is imposing, certainly, but the view from the summit on a clear day lets you see almost the entire archipelago. It puts everything in perspective."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_004",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Poni Island feels... ancient, somehow. The Vast Poni Canyon has these rock formations shaped by centuries of wind and rain."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And the Altar of the Sunne... standing there, you can almost feel the history. It's one of the few places where the research I do feels connected to something much older."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_005",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose if I had to choose a single favorite... it might be the beach near Professor Kukui's laboratory. Not for any grand scenery, but because it's where I've spent so many evenings just... thinking."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes the most meaningful places aren't the most spectacular ones. They're the ones where you've allowed yourself to simply exist."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_006",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, during the island challenge, I never really had the chance to appreciate the scenery properly. I was too focused on... everything else."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Coming back now, seeing these places without that constant tension... it's different. Better. I'm glad I get to experience them properly this time."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_007",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a small tide pool near Konikoni City that most people overlook. I found it while collecting water samples for Professor Burnet."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It has this remarkable concentration of Corsola and Mareanie coexisting in a delicate balance. A perfect little ecosystem you could watch for hours without disturbing."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_008",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Have you ever been to the Seafolk Village at night? The lanterns reflecting on the water create this... I don't know, almost deliberate beauty."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The people there have a way of living that feels intentional. Connected to the ocean's rhythms rather than fighting against them. I find that rather admirable."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_009",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Malie Garden library on a rainy afternoon. That's my idea of a perfect afternoon, honestly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The sound of rain on the roof, the smell of old books and jasmine from the garden outside... it's one of the few places I can read for hours without realizing how much time has passed."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_010",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been thinking we should visit the Hano Grand Resort's private beach sometime. Not for the resort itself, but there's a coral reef just offshore that's recovered remarkably well."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The marine biology there is fascinating. And... well, it would be nice to have a proper day out together. Without research equipment or schedules."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_011",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You remember the meadow on Route 5 where we stopped that one afternoon? The one with all the Cutiefly?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I went back there last week. The flowers were different\u2014seasonal changes, I suppose\u2014but the Cutiefly were still there, dancing in the same patterns. Some things stay the same even when everything else shifts."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_012",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a research outpost on the northern slope of Mount Hokulani that's been abandoned for years. The equipment is outdated, but the view of the observatory from there is unmatched."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been considering asking Professor Kukui if we could restore it. A proper high-altitude observation point for Z-Crystal resonance studies... and a quiet place to work, away from the main lab's bustle."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_013",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Poni Breaker Coast at dawn. The waves hitting those basalt columns create this rhythmic sound... almost like a heartbeat."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I went there alone once, early in my research. Sat for three hours just recording the acoustic patterns. Nebby\u2014er, Solgaleo\u2014waited patiently the entire time. I think he understood I needed it."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_014",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know what I miss sometimes? The simplicity of just... walking. No destination, no research agenda, no schedule."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "During the island challenge, every step had purpose. Now I have to remind myself that wandering without a goal isn't wasted time. It's... necessary, actually. For perspective."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_015",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Aether Foundation's conservation area on the artificial island... it's complicated, obviously. But the rehabilitation work they do there for injured Pok\u00e9mon is genuine."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I visit occasionally. Not often. But seeing a recovered Pyukumuku released back into the reef... that part isn't complicated at all. It's just good."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_016",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a small shrine on the path to the Ruins of Life that most tourists miss. Just a weathered stone with offerings\u2014flowers, berries, sometimes a child's drawing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "No grand ceremony. Just... people acknowledging something larger than themselves. I find that more moving than the official sites, somehow. Quieter. More honest."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_017",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been mapping the Z-Crystal resonance points across the islands. There's a pattern\u2014subtle, but it's there\u2014connecting the tapu shrines, the trial sites, and certain geological formations."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The highest concentration? Right beneath the Altar of the Sunne. Which means... well, the ancient Alolans knew exactly what they were building on. I'd love to show you the data sometime."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_018",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think my favorite place in Alola isn't a place at all. It's... sitting on the lab's roof with a cup of tea, watching you Mantine surf below."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You look ridiculous, by the way. Graceful in battle, but on a Mantine? Utterly hopeless. ...I mean that affectionately, obviously."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_019",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The house on Melemele where I grew up... I haven't been inside in years. The gardens are maintained, but the rooms are exactly as they were."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Part of me wants to go back. See if the view from my bedroom window is how I remember it. Another part thinks some doors should stay closed until you're certain why you're opening them."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_destinations_020",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "If we ever travel together properly\u2014not for research, not for challenges, just... us\u2014I think I'd want to start at the smallest beach on Poni. The one only accessible at low tide."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "No facilities. No other people. Just the ocean and the horizon and time that doesn't demand anything from us. Does that sound terrible? I hope not. I rather like the idea."
+        }
+      ]
+    }
+  ]
+}

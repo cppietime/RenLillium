@@ -1,0 +1,145 @@
+{
+  "pool_id": "gift_food_malasada",
+  "responses": [
+    {
+      "id": "gift_food_malasada_001",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "surprise"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh! A malasada?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "That's very thoughtful of you. Thank you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I haven't had one in a while. They're a bit of a guilty pleasure, really."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau would probably declare you his favorite person if he knew."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_malasada_002",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "A malasada? For me?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You remembered I like the ones from the shop in Malie City, didn't you?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "The ones with the custard filling. They're... they're my favorite."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. This really makes my afternoon better."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_malasada_003",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Let me guess. You stopped at the malasada truck on your way over?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, I'm starting to think you use these as an excuse to get one for yourself."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining. It's sweet that you think of me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Just... save me the last bite this time, alright?"
+        }
+      ]
+    },
+    {
+      "id": "gift_food_malasada_004",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You brought me a malasada."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's such a simple thing, but..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's the fact that you knew I'd had a long day in the lab. That you thought to stop."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. For this, and for paying attention."
+        }
+      ]
+    }
+  ]
+}

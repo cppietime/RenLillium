@@ -1,0 +1,47 @@
+{
+  "pool_id": "gift_clothes_holiday",
+  "responses": [
+    {
+      "id": "gift_clothes_holiday_001",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "This is... quite a festive dress, isn't it? The fur trim makes it feel very... seasonal."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you for thinking of me. It's very thoughtful of you to pick something like this out."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "The red is a lovely shade, and it's surprisingly comfortable to wear. I appreciate that you chose something I'd actually feel at ease in."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I suppose this means we have a holiday event to attend now? Or at least a reason to celebrate something ordinary together?"
+        }
+      ]
+    }
+  ]
+}

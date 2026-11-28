@@ -1,0 +1,113 @@
+{
+  "pool_id": "do_outfit_wedding",
+  "responses": [
+    {
+      "id": "do_outfit_wedding_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "bedroom"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "This is... certainly a very elaborate dress. I'm not sure I've ever worn anything quite like it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The fabric is beautiful, though. And the fit is surprisingly comfortable."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_wedding_002",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "bedroom"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, I never imagined I'd be trying on a wedding gown in our bedroom. Life takes unexpected turns."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a little warm, but I suppose that's the price of looking this formal. How do I look?"
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_wedding_003",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "bedroom"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It feels strange putting this on without a ceremony waiting. But then, we've never really done things the conventional way."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you for this. For... letting me see myself in it, even if it's just us."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_wedding_004",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "bedroom"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You're enjoying this far too much, aren't you? Watching me parade around in a wedding dress with nowhere to go."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Fine. But if we're doing this properly, you owe me a dance. Right here. Right now."
+        }
+      ]
+    }
+  ]
+}

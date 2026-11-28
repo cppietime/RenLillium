@@ -14,7 +14,7 @@
             "character_name": "lillie",
             "expression": "neutral"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "Good morning. I was just reviewing some notes on Z-Crystal resonance patterns before you arrived. It's fascinating how the energy signatures shift depending on the island's natural magnetic field."
         }
       ]
@@ -32,7 +32,7 @@
             "character_name": "lillie",
             "expression": "curiosity"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "I hope your day has been going well. I've been meaning to ask\u2014have you had a chance to try the new malasada flavor at the shop in Hau'oli City? Hau mentioned it last week."
         }
       ]
@@ -50,7 +50,7 @@
             "character_name": "lillie",
             "expression": "joy"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "It's such a lovely afternoon. I took Nebby for a walk along the beach earlier\u2014well, as much as one can 'walk' a Solgaleo. He mostly floated beside me, but he seemed to enjoy the sea breeze."
         }
       ]
@@ -68,7 +68,7 @@
             "character_name": "lillie",
             "expression": "amusement"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "Professor Kukui tried to teach me how to Mantine surf yesterday. Let's just say my dignity survived, but my balance... did not. I think I'll stick to research for now."
         }
       ]
@@ -86,7 +86,7 @@
             "character_name": "lillie",
             "expression": "caring"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "I made some herbal tea earlier\u2014Mallow's recipe with Alolan mint and a touch of honey. Would you like a cup? It's perfect for a quiet moment like this."
         }
       ]
@@ -104,7 +104,7 @@
             "character_name": "lillie",
             "expression": "focus"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "I've been cataloguing the different Z-Crystal colors we've documented so far. There are eighteen confirmed types, but the distribution across Alola's islands is uneven. I wonder if there's a geological reason."
         }
       ]
@@ -122,7 +122,7 @@
             "character_name": "lillie",
             "expression": "approval"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "Gladion sent me a message this morning. He's been training with Silvally near Poni Canyon. He didn't say much\u2014just 'making progress'\u2014but knowing him, that means something significant."
         }
       ]
@@ -140,7 +140,7 @@
             "character_name": "lillie",
             "expression": "neutral"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "Do you remember the tradition of leaving a small offering at the Tapu statues before a journey? My mother used to insist we do it before every trip, even short ones. I still do it sometimes, out of habit."
         }
       ]
@@ -158,7 +158,7 @@
             "character_name": "lillie",
             "expression": "curiosity"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "I've been reading about ancient Alolan festivals. There was one called the 'Luminous Procession' where people carried lanterns shaped like Z-Crystals. I wonder if it was connected to the Tapu's power somehow."
         }
       ]
@@ -176,7 +176,7 @@
             "character_name": "lillie",
             "expression": "embarrassment"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "I attempted to make malasadas myself last weekend. They were... edible. Barely. Hau was very polite about it, but I saw him exchange a look with Professor Kukui. I think I'll leave the frying to the experts."
         }
       ]
@@ -194,7 +194,7 @@
             "character_name": "lillie",
             "expression": "caring"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "How have you been sleeping lately? I know the Battle Tree events keep you busy, and Mantine surfing can't be easy on your schedule. I worry sometimes."
         }
       ]
@@ -212,7 +212,7 @@
             "character_name": "lillie",
             "expression": "amusement"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "There's a Meowth that visits the lab's windowsill every afternoon. Professor Burnet says it's the same one from when we first moved in. It just sits there, watching us work like a tiny supervisor."
         }
       ]
@@ -230,7 +230,7 @@
             "character_name": "lillie",
             "expression": "focus"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "I've been comparing notes with a researcher in Kalos about Mega Evolution energy signatures versus Z-Power. The theoretical frameworks are completely different, but there are tantalizing parallels in the wavelength data."
         }
       ]
@@ -248,7 +248,7 @@
             "character_name": "lillie",
             "expression": "neutral"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "My mother used to host an annual garden party at the Aether Foundation. It was... elaborate. Hundreds of guests, rare Pok\u00e9mon on display, speeches about conservation. I hated the crowds, but I loved the kakig\u014dri they served."
         }
       ]
@@ -266,7 +266,7 @@
             "character_name": "lillie",
             "expression": "sadness"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "Sometimes I think about the room I grew up in at Aether Paradise. It was large, filled with books and plush Pok\u00e9mon. After everything, I never went back to retrieve my things. Some parts of the past are better left where they are."
         }
       ]
@@ -284,7 +284,7 @@
             "character_name": "lillie",
             "expression": "joy"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "I've started a small tradition of my own\u2014every Friday evening, I cook dinner for myself and whichever Pok\u00e9mon are staying at the lab. Nothing fancy, just a proper meal shared together. It feels... right."
         }
       ]
@@ -302,7 +302,7 @@
             "character_name": "lillie",
             "expression": "curiosity"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "What's a typical day like for you now? Between the Battle Tree, training, and everything else? I realize we talk about my research often, but I'd love to hear about your routine."
         }
       ]
@@ -320,7 +320,7 @@
             "character_name": "lillie",
             "expression": "amusement"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "Gladion and I have an unspoken agreement: we never discuss our childhood before 8 PM. It started as a joke, but it actually works. Some conversations are better had when the day's weight has settled."
         }
       ]
@@ -338,7 +338,7 @@
             "character_name": "lillie",
             "expression": "focus"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "I've been drafting a paper on Z-Crystal degradation over time. The crystals lose resonance if not periodically exposed to a Trainer's Z-Power. It suggests a symbiotic relationship we don't fully understand yet."
         }
       ]
@@ -356,7 +356,7 @@
             "character_name": "lillie",
             "expression": "caring"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "I visited the altar on Poni Island last week. Just to sit quietly for a while. The Tapu's presence there is... subtle, but palpable. It helps me remember why I chose this path."
         }
       ]
@@ -374,7 +374,7 @@
             "character_name": "lillie",
             "expression": "neutral"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "My mother sent a brief letter last month. Just a few lines about her health and the Foundation's new conservation initiative. No expectations, no pressure. I replied. It felt... manageable. That's progress, I think."
         }
       ]
@@ -392,7 +392,7 @@
             "character_name": "lillie",
             "expression": "optimism"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "Sometimes I imagine what it would be like to have a family of our own someday. Not in a rushed way\u2014just... the thought of building something gentle and steady, with traditions we choose ourselves. It's a nice thought."
         }
       ]
@@ -410,7 +410,7 @@
             "character_name": "lillie",
             "expression": "amusement"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "Professor Kukui challenged me to a battle last week\u2014'for research purposes,' he said. I used Clefairy. He used Lycanroc. I lost spectacularly, but Clefairy got a Metronome move that turned the battlefield into a flower field. Worth it."
         }
       ]
@@ -428,7 +428,7 @@
             "character_name": "lillie",
             "expression": "curiosity"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "Do you have any family traditions from your childhood that you'd want to continue? Or maybe ones you'd deliberately leave behind? I find myself thinking about that more lately."
         }
       ]
@@ -446,7 +446,7 @@
             "character_name": "lillie",
             "expression": "focus"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "I've been collaborating with a researcher in Galar on Dynamax energy readings. The phenomenon shares mathematical similarities with Z-Power resonance, but the scaling mechanics are entirely different. It's a puzzle I enjoy."
         }
       ]
@@ -464,7 +464,7 @@
             "character_name": "lillie",
             "expression": "caring"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "I've learned to recognize when you've had a difficult day before you even say anything. The way you pause at the door, or how your Primarina's cry changes pitch. I'm glad I know you well enough to notice."
         }
       ]
@@ -482,7 +482,7 @@
             "character_name": "lillie",
             "expression": "sadness"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "There are days when the weight of what happened at Aether Paradise feels heavier than usual. Not because I regret leaving\u2014never that\u2014but because healing isn't linear. Some mornings I just need a little more time."
         }
       ]
@@ -500,7 +500,7 @@
             "character_name": "lillie",
             "expression": "joy"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "I've been teaching a young neighbor girl how to identify Alolan Pok\u00e9mon by their cries. She brings me drawings every week. Yesterday it was a Rowlet that looked suspiciously like a round potato. I treasure every one."
         }
       ]
@@ -518,7 +518,7 @@
             "character_name": "lillie",
             "expression": "optimism"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "Gladion and I talked about possibly visiting Kanto together next year\u2014just the two of us, no research agenda, no family obligations. A proper sibling trip. It's the first time we've planned something purely for ourselves."
         }
       ]
@@ -536,7 +536,7 @@
             "character_name": "lillie",
             "expression": "love"
           },
-          "speaker": "character",
+          "speaker": "lillie",
           "dialogue": "You know, the ordinary days are my favorite now. Waking up in my own room, walking to the lab, sharing tea with you in the evening. After everything, the mundane feels like a miracle. I'm grateful for every one of them."
         }
       ]

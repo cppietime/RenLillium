@@ -1,0 +1,287 @@
+{
+  "pool_id": "gift_trinkets_flowers",
+  "responses": [
+    {
+      "id": "gift_trinkets_flowers_009",
+      "weight": 10,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "surprise"
+          },
+          "speaker": "lillie",
+          "dialogue": "This is... a Gracidea flower."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They're extremely rare. The petals only open fully when the flower receives enough sunlight and... gratitude, the old texts say."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "In the Sinnoh region, they're associated with Shaymin. The flower's pollen allows it to transform into its Sky Forme during the day."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've read about them in botanical journals, but I've never actually held one. Where did you even find this?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. This means a great deal more than you might realize."
+        }
+      ]
+    },
+    {
+      "id": "gift_trinkets_flowers_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 3,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, how lovely! Thank you for thinking of me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "These are... hibiscus, aren't they? The yellow ones with the red centers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They grow all over Melemele. I used to see them on my walks to the lab."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's very kind of you to bring them. I'll find a vase for them right away."
+        }
+      ]
+    },
+    {
+      "id": "gift_trinkets_flowers_002",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Flowers! You didn't have to, but I appreciate it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Let me see... these pink ones look like Alolan roses. And the white ones with the sweet scent..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Plumeria? No, something similar. The petals are slightly different."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You have a good eye for arrangements. They complement each other nicely."
+        }
+      ]
+    },
+    {
+      "id": "gift_trinkets_flowers_003",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "A bouquet! How unexpected. Thank you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "These deep red ones... they remind me of the flowers Nebby used to float around when it was happy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Cosmog didn't understand bouquets, of course. It would just nuzzle the petals and make little chirping sounds."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think I'll put these on my desk. They'll brighten up the research notes."
+        }
+      ]
+    },
+    {
+      "id": "gift_trinkets_flowers_004",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Flowers again? You're going to spoil me at this rate."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Five dollars for a bouquet this nice... either you found a remarkable deal or the shopkeeper likes you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "These orange ones are marigold variants, I think. They're often used in Alolan festival decorations."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Well, I'm not complaining. They'll look lovely on the kitchen table."
+        }
+      ]
+    },
+    {
+      "id": "gift_trinkets_flowers_005",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You brought flowers. That's... really sweet of you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The white lilies in the center... they have a quiet elegance to them. I've always liked that."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's nice having something living in the apartment besides my research papers and the occasional visiting Pok\u00e9mon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. For remembering the small things."
+        }
+      ]
+    },
+    {
+      "id": "gift_trinkets_flowers_006",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, these are beautiful. Bird of paradise, heliconia... and are those orchids tucked in the back?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, in some Alolan traditions, heliconia represents pride and bird of paradise means freedom."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm not sure I'd go so far as to call it a language of flowers, but the symbolism is interesting."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Did you choose them for that reason, or did you just think they looked nice together?"
+        }
+      ]
+    },
+    {
+      "id": "gift_trinkets_flowers_007",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Another bouquet? You're making a habit of this."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've started pressing a few petals from each one you bring. Tucked between the pages of my field notebook."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a small thing, but... it's nice to have a record. Something tangible from ordinary days."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "These pink proteas are new, though. I don't think I've seen this variety before."
+        }
+      ]
+    },
+    {
+      "id": "gift_trinkets_flowers_008",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embrace"
+          },
+          "speaker": "lillie",
+          "dialogue": "Flowers. You remembered."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Years ago, when we first met, I wouldn't have known what to do with a gift like this. I would have overthought it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I just... appreciate it. The thought. The fact that you noticed the shop on your way over."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Come here. Let me put these in water, and then I'd like to hear about your day."
+        }
+      ]
+    }
+  ]
+}

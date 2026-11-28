@@ -1,0 +1,545 @@
+{
+  "pool_id": "chat_personal_aspirations",
+  "responses": [
+    {
+      "id": "chat_personal_aspirations_001",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about what I'd like to accomplish in my research this year. There's still so much we don't understand about Z-Crystals and how they resonate with Pok\u00e9mon and trainers alike."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If I could make even a small contribution to that understanding... I think that would mean a great deal to me."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_002",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, I never really had the chance to think about my own dreams when I was younger. Everything was about what my mother wanted, or what the Foundation needed."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Being able to choose my own path now... it still feels a little strange sometimes. In a good way."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_003",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd love to hear what your goals are these days. You've accomplished so much already\u2014Champion, Battle Tree, all of it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Is there something new you're working toward? Or are you taking time to figure that out?"
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_004",
+      "weight": 9,
+      "min_level": 3,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "One of my quieter aspirations is to get better at cooking. I can follow recipes well enough, but there's a difference between following instructions and actually understanding flavors."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet makes it look effortless. I keep telling myself I'll ask her for lessons properly one of these days."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_005",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I think about writing a proper research paper someday. Not just notes for the professors, but something that could be published and shared with other regions."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The peer review process intimidates me a little, honestly. But that's probably a sign it's worth doing."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_006",
+      "weight": 7,
+      "min_level": 4,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion once told me I should try battling more seriously. He said it would help me understand Pok\u00e9mon from a different angle."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I appreciate the suggestion, but I don't think competitive battling is where my strengths lie. I'd rather support the research that helps trainers understand their partners better."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_007",
+      "weight": 9,
+      "min_level": 4,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a small personal goal I've been working on: learning to identify every Alolan Pok\u00e9mon by its call alone. Some of them are remarkably distinct once you know what to listen for."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not exactly groundbreaking research, but it makes fieldwork more enjoyable. And it feels good to recognize a Pok\u00e9mon before I even see it."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_008",
+      "weight": 8,
+      "min_level": 4,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "What about you? Is there something you've always wanted to try but haven't gotten around to yet? Something completely unrelated to training or battling?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I ask because I think those quiet aspirations say a lot about a person."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_009",
+      "weight": 9,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been considering whether to apply for a formal research fellowship. It would mean more structure, more expectations... but also access to resources and collaborators I don't have right now."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui encouraged me to think about it. I'm still weighing whether the trade-offs feel right for where I am."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_010",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about what kind of home I'd like to have someday. Not in a grand sense\u2014just a place with good light for reading, space for Pok\u00e9mon to visit comfortably, and maybe a small garden."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a simple thing to want. But after moving around so much, the idea of putting down roots feels meaningful."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_011",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd like to get better at sharing my work with people outside academia. Research papers are important, but they don't always reach the trainers and caretakers who might benefit most from the findings."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui has a real gift for that\u2014making complicated ideas feel accessible without losing their depth. I admire it."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_012",
+      "weight": 7,
+      "min_level": 6,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a part of me that wonders if I should try mentoring a student someday. Not in any official capacity\u2014just... being available for someone who's where I was a few years ago."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Uncertain, looking for direction. I remember how much it meant when people took the time to listen."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_013",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You've seen me at my most uncertain and at my most determined. I'm curious\u2014what do you think I'm capable of that I haven't tried yet?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not because I need you to set my goals for me. But sometimes an outside perspective helps me see possibilities I'd overlook."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_014",
+      "weight": 7,
+      "min_level": 7,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been learning a little about traditional Alolan navigation\u2014reading currents, star positions, bird flight patterns. It's not directly related to my research, but there's something satisfying about it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Knowing how to find your way without technology. It feels like a kind of independence I didn't have before."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_015",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "One thing I've been thinking about more seriously: I'd like to organize a small symposium here in Alola. Bringing together researchers from different regions to share findings on Z-Power and related phenomena."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It would be a lot of work. But I think Alola has a unique perspective to offer, and we don't always make space for that kind of exchange."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_016",
+      "weight": 6,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you ever think about what your life might look like in five or ten years? Not in a planning sense\u2014just... imagining possibilities?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I find myself doing it more often lately. Picturing different versions of the future. Some of them surprise me."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_017",
+      "weight": 7,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've started keeping a separate notebook for ideas that don't fit my current projects. Observations, questions, half-formed hypotheses that might become something later."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It helps me stay curious without getting distracted. And sometimes, flipping back through it, I see connections I missed the first time."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_018",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a research trip to Poni Island I've been hoping to propose. The ruins there might hold clues about ancient Z-Crystal use that we haven't properly documented."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It would mean being away for a few weeks. I'm still working out how to balance that with everything else."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_019",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I think one of my deepest aspirations is simply to keep growing. To not become complacent or settle into a version of myself that stops asking questions."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It sounds abstract when I say it out loud. But after everything, the ability to choose growth feels like the most important thing I have."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_020",
+      "weight": 6,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "What's a goal you had when you were younger that you've since let go of? Not because you failed, but because you realized it wasn't yours anymore?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think there's something important in recognizing when a dream has served its purpose and it's time to make room for a new one."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_021",
+      "weight": 7,
+      "min_level": 11,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about learning a second language properly. Not for research\u2014just for the challenge of it, and the way it opens up different ways of thinking."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Kanto's language would be practical given my history there. But there's something appealing about something completely unfamiliar too."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_022",
+      "weight": 6,
+      "min_level": 11,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I imagine what it would be like to have a small research group of my own someday. Not a large lab\u2014just a few people who share a focus and trust each other's instincts."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The professors have built something like that. I'd want to understand how they did it before trying anything similar."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_023",
+      "weight": 7,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, when I was little, I wanted to be a librarian. Not a researcher, not a trainer\u2014just someone surrounded by books who helped people find what they needed."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It makes me smile now. In a way, research isn't so different. You're still helping people find answers. The books are just... more specific."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_024",
+      "weight": 6,
+      "min_level": 12,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd like to get better at resting without feeling guilty about it. That sounds trivial, but for a long time, doing nothing felt like I was wasting time I didn't have."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I understand that rest is part of the work. But the habit of feeling guilty about it... that takes longer to unlearn."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_025",
+      "weight": 7,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a long-term project I've barely mentioned to anyone: compiling a comprehensive study of how Z-Crystals affect Pok\u00e9mon behavior and physiology across different species and environments."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It would take years. Decades, maybe. But I think it's the kind of foundational work that makes other discoveries possible."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_026",
+      "weight": 6,
+      "min_level": 13,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "What's something you're working toward right now that you haven't told many people about? Not because it's a secret\u2014just because it's still taking shape?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I ask because those quiet, unformed goals are often the ones that matter most."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_027",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been considering whether to reach out to researchers in other regions more actively. Kalos has done fascinating work on Mega Evolution parallels. Hoenn has its own traditions around ancient stones."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Collaboration across regions is complicated logistically. But the science doesn't care about borders, and neither should we."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_028",
+      "weight": 6,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "One aspiration I don't talk about often: I'd like to write something for Gladion someday. Not a paper\u2014a letter, maybe. Or just a proper conversation where I say everything I've never found the right moment for."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We're good at practical support. Less good at the sentimental stuff. But I think we both deserve that from each other."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_029",
+      "weight": 7,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "When I think about the future, I don't see a single fixed destination anymore. I see a series of choices\u2014some about work, some about home, some about the people I want to build a life alongside."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That flexibility used to terrify me. Now it feels like the most honest way to live."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_aspirations_030",
+      "weight": 6,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose my biggest aspiration right now is deceptively simple: to keep becoming someone I'm proud of. Not perfect. Not finished. Just... someone who meets each day with honesty and care."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And to share that journey with people who matter. You included, obviously."
+        }
+      ]
+    }
+  ]
+}

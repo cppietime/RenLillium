@@ -1,0 +1,185 @@
+{
+  "pool_id": "do_touch_hair",
+  "responses": [
+    {
+      "id": "do_touch_hair_001",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh... you're doing that again."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm not... I don't mind. It's just a little surprising when you do it out of nowhere."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "It feels nice, actually. Your hands are gentle."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hair_002",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mm... that's really nice."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You have a way of finding exactly the right spot, you know."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I could sit here for a while if you don't have anything urgent to do."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hair_003",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're messing up my hair, you know."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining. It's... pleasant."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though if you keep doing that, I might fall asleep on your shoulder. And then you'll be stuck."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hair_004",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You always know when I need this, don't you?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was... overthinking something. Research data. A paper I'm reviewing."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "relief"
+          },
+          "speaker": "lillie",
+          "dialogue": "But it's hard to hold onto complicated thoughts when you're stroking my hair like that. Thank you."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hair_005",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh? Starting something?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm objecting. I'm definitely not objecting."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "desire"
+          },
+          "speaker": "lillie",
+          "dialogue": "But if you're going to make me all relaxed and sleepy, you should probably be prepared to carry me to bed."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hair_006",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Your hands are warm."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange... I used to be so uncomfortable with anyone touching me. Even brushing my hair myself was difficult some days."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Now I can't imagine not having this. Not having you. Thank you for being patient with me."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "pool_id": "chat_food_tea",
+  "responses": [
+    {
+      "id": "chat_food_tea_008",
+      "weight": 11,
+      "min_level": 1,
+      "max_level": 4,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been meaning to ask \u2014 do you take your tea with anything? Milk, sugar, lemon, honey?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I only started paying attention to how people prepare theirs after I moved back. Everyone has such different habits."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_009",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Mother used to insist on these terribly formal tea gatherings when I was small."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion would hide behind the curtains and make faces at me until I nearly laughed into my cup. It was the only part I enjoyed."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_010",
+      "weight": 12,
+      "min_level": 2,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a shop in Hau'oli City that sells a mango-infused white tea. It sounds strange, but it's actually wonderful chilled."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I bought a tin on a whim last week. Would you like to try some? I have more than I can drink alone."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_011",
+      "weight": 9,
+      "min_level": 3,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I find I read differently depending on what I'm drinking. Green tea makes me feel sharp and precise."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Something herbal and floral feels more... contemplative. Like I'm supposed to be thinking about bigger questions."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_012",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Nebby used to try stealing sips from my cup whenever I set it down too close to the edge of the desk."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now it's Solgaleo, and the cup is simply... gone. Along with the saucer. Sometimes the whole tray."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_013",
+      "weight": 8,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When the research gets frustrating \u2014 when the data just won't make sense \u2014 I make a pot of jasmine tea."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The waiting helps. Steeping, cooling, that first sip. It's a forced pause. Usually the problem looks different afterward."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_014",
+      "weight": 9,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I once tried to learn proper tea ceremony etiquette from a book Professor Burnet lent me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I practiced the bowing and the turning of the bowl for three days before realizing I'd been holding the whisk backwards the entire time."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_015",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion drinks his tea black, scalding hot, and looks personally offended if anyone offers him milk."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I once put a splash in his cup as a joke. He stared at it for a full minute before drinking it anyway. Didn't say a word."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_016",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been experimenting with blending my own teas lately. Dried roselle petals, a little lemongrass, some local mint."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The first batch was far too tart. The second was bland. The third... the third was actually quite good. Would you like to taste it?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_017",
+      "weight": 9,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've gotten used to mornings where there's already a cup waiting on the kitchen counter when I wake up."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You never make a fuss about it. You just... do it. Like it's the most natural thing in the world."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_018",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We should invite Hau over for a proper tea party. With the tiny sandwiches and the little cakes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He'd probably eat everything in three minutes and then ask where the malasadas are. But watching him try to lift his pinky would be worth it."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_019",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about how many cups of tea we've shared now. Across regions, across years."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Kanto hotel rooms. The lab bench. This kitchen. Each one tastes a little different, but the feeling is the same."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_020",
+      "weight": 9,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sit with me for a moment. Just... quiet tea. No research, no planning, nothing that needs deciding."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The steam rises either way. But it's nicer when there's someone to watch it with."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_001",
+      "weight": 12,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you have a favorite kind of tea? I've been trying to learn more about the different varieties grown here in Alola."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a small plantation near Heahea City that produces a lovely oolong, but I haven't had the chance to visit it properly yet."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_002",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember trying to have a proper tea party with Nebby once, back when it was still a Cosmog."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It kept floating into the teacups instead of sitting at the table. Professor Kukui found the whole scene rather amusing."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_003",
+      "weight": 11,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Oh! We should have a proper afternoon tea sometime. With those little sandwiches and scones and everything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I have a tea set Professor Burnet gave me that I've barely used. It would be nice to actually put it to good use."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_004",
+      "weight": 9,
+      "min_level": 5,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When I was in Kanto, I developed a habit of making tea late at night when I couldn't sleep."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It became a quiet ritual. Something familiar in an unfamiliar place. I still do it sometimes, even now that I'm home."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_005",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui keeps trying to convince me that coffee is better for late research nights."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've tried to explain that tea helps me think, but he just grins and says I'll understand when I'm older. As if three years makes that much difference."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_006",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I like that you know how I take my tea without me having to say anything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a small thing, but... it makes me feel known. Cared for. Thank you."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_tea_007",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, for someone who claims to prefer coffee, you seem to drink an awful lot of tea when we're together."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm not saying you're secretly a tea person, but... well, the evidence is rather mounting, isn't it?"
+        }
+      ]
+    }
+  ]
+}

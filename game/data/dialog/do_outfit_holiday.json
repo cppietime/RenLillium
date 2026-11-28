@@ -1,0 +1,133 @@
+{
+  "pool_id": "do_outfit_holiday",
+  "responses": [
+    {
+      "id": "do_outfit_holiday_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... I hope this is alright. It's not something I'd normally choose for myself, but you asked, so..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "It feels a little strange, wearing something like this around the house. I'm not used to... dressing up without a reason."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_holiday_002",
+      "weight": 12,
+      "min_level": 4,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You have very specific taste, don't you? First the sundress, now this... I'm starting to think you have a whole wardrobe planned out for me."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's cute, though. In a slightly ridiculous way. The colors remind me of the festival decorations in Hau'oli City."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you for picking it out. I wouldn't have thought to try something like this on my own."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_holiday_003",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Let me guess \u2014 you've been waiting for an excuse to see me in this since you bought it, haven't you?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "Well, you got your wish. Though I should warn you, if this becomes a regular thing, I'm going to start requesting outfit changes from you too."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Imagine you in a matching holiday sweater. Now that's a research project I'd actually volunteer for."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_holiday_004",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, when I first came back to Alola, I never would have imagined moments like this. Just... ordinary, silly things."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Putting on an outfit because you wanted to see me in it. Laughing about it together. It's the kind of normal I used to think was impossible for me."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "So thank you. For this, and for all the other ordinary moments. They mean more than I can say."
+        }
+      ]
+    }
+  ]
+}

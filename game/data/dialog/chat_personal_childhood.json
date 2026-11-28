@@ -1,0 +1,655 @@
+{
+  "pool_id": "chat_personal_childhood",
+  "responses": [
+    {
+      "id": "chat_personal_childhood_001",
+      "weight": 12,
+      "min_level": 2,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "When I was very small, I used to sit in the garden at Aether Paradise and watch the Butterfree migrate. They'd pass through in huge numbers every spring."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I thought they were carrying wishes on their wings. I'd make one every time a flock flew over."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Looking back, it was probably just pollen season, but I still smile when I see Butterfree now."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_002",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion once tried to teach me how to skip stones on the pond near the Foundation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He was very patient about it, actually. Demonstrated the wrist motion at least a dozen times."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I never managed more than two skips. He got three every time. I'm convinced he was cheating somehow."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_003",
+      "weight": 11,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I remember the first time I saw a Z-Crystal up close. Professor Kukui had brought one to show my mother."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was a Normalium Z. It caught the light in a way that made it look like it was glowing from inside."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I asked if it was a Pok\u00e9mon's heart turned to stone. Mother said that was fanciful nonsense, but Professor Kukui laughed and said I had a researcher's intuition."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_004",
+      "weight": 9,
+      "min_level": 3,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "My tutor used to give me books about Pok\u00e9mon biology instead of fairy tales."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I read every single one. Multiple times. The one about how Drifloon form from lost spirits' regrets kept me awake for nights."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "What about you? Did you have a favorite book or story growing up?"
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_005",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "There was a stray Pichu that used to come to the Foundation's outer wall. I'd save pieces of my lunch for it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Wicke found out eventually. She didn't scold me. She just started packing extra portions in my bag."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That Pichu evolved into a Pikachu and stayed around for years. I like to think it's still there, waiting for someone to share their sandwich."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_006",
+      "weight": 8,
+      "min_level": 4,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... this is rather silly, but I used to practice my 'serious researcher face' in the mirror."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I thought if I looked solemn enough, people would take me seriously despite being a child."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion walked in once. He didn't say anything. Just raised an eyebrow and left. I was mortified for weeks."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_007",
+      "weight": 9,
+      "min_level": 5,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "The hardest birthdays were the ones Mother missed. She'd send a gift\u2014always something expensive, always chosen by an assistant."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion would stay with me. We'd eat cake in the library and read Pok\u00e9mon journals until late."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Those quiet evenings meant more to me than any present. I think he knew that."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_008",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I once tried to hatch an egg by sitting on it like a bird Pok\u00e9mon. I was six."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was just a regular egg from the kitchen. The cook found me on the pantry floor, very determined, very confused."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She made me an omelet instead. Best one I've ever had, honestly."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_009",
+      "weight": 11,
+      "min_level": 6,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Did you have a place you'd go when you needed to be alone? A secret spot, maybe?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Mine was a small alcove behind the bookshelves in the west library. Nobody ever looked there."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd bring a flashlight and a notebook and pretend I was documenting a new species. Sometimes I still visit when I'm back at the Foundation."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_010",
+      "weight": 9,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion and I had a code. If one of us tapped three times on a shared wall, it meant 'come to my room, I need you.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "No questions asked. No explanations required. Just... presence."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We still use it sometimes. Though now it's usually because one of us found an interesting research paper at three in the morning."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_011",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I used to write letters to Nebby before I even knew what Nebby was."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Just... notes to a friend I hadn't met yet. I'd describe the clouds, or a flower I'd seen, or how the light looked through the window."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When Cosmog appeared in my bag, the first thing I thought was: *you're the one I've been writing to.*"
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_012",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Alolan Vulpix in the Foundation's conservation area used to follow me during my lessons."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "One particularly bored afternoon, I may have taught a small group of them to 'sing' along with my recorder practice."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The tutor was not amused. The Vulpix, however, seemed quite proud of their performance."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_013",
+      "weight": 9,
+      "min_level": 8,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a memory I keep returning to. Mother reading to me\u2014really reading, not just reciting from a report."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She'd do voices for the Pok\u00e9mon. A gruff voice for Garchomp, a tiny squeak for Joltik."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It stopped around the time I turned eight. But sometimes, when she's having a good day, she'll still do the Joltik voice if I ask."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_014",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "nervousness"
+          },
+          "speaker": "lillie",
+          "dialogue": "I was terrified of the dark as a child. Not the dark itself, I think\u2014what might be *in* it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion gave me a small lantern shaped like a Morelull. Said its light kept 'the bad things' away."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I still have it. It sits on my desk now. The bulb's been replaced three times, but the shell is original."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_015",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "What's a childhood memory that makes you laugh now, but was absolutely mortifying at the time?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Mine involves a very public declaration that I would marry a Lucario when I grew up. I was five. I had a whole ceremony planned."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion still has the invitation I made him sign as 'witness.' He brings it out when he wants to embarrass me."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_016",
+      "weight": 9,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "The last time our family ate dinner together without tension... I was nine. Gladion was twelve."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Mother had just returned from a trip. She made pancakes herself\u2014badly. We laughed until we cried."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I didn't know it was the last one. If I had, I would have memorized every detail. The smell. The sound of her laugh. The way Gladion stole the burnt one so I wouldn't have to eat it."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_017",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder what the child I was would think of me now."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She wanted to be brave. She wanted to protect Pok\u00e9mon. She wanted her family to be whole."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Two out of three isn't bad. And the third... well. I'm still working on what 'whole' means."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_018",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I used to 'rescue' Pok\u00e9mon from the Foundation's labs. Mostly just carrying Pikipek fledglings back to their nests when they fell during windstorms."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd wrap them in my cardigan and sneak them to the aviary. Wicke always knew. She'd have warm towels ready."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She never told Mother. I think that was her way of rescuing *me*."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_019",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Did anyone ever tell you a story that shaped how you see the world? A legend, a family tale, something small?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My grandmother told me that every Pok\u00e9mon carries a piece of the stars. That's why they shine when they use certain moves."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not scientific. But when I see a Z-Move light up the sky... part of me still believes her."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_020",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a photograph on my nightstand. Three children sitting on a beach at sunset, arms around each other."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's the only one where all three of us are genuinely smiling. No posed expressions. No tension."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I don't remember the day it was taken. But I keep it because it proves that moment existed. That we *were* that, once."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_021",
+      "weight": 8,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I used to think research was about finding answers. Now I understand it's about learning to ask better questions."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The questions I asked as a child\u2014*Why does Mother cry at night? Why does Gladion leave? Why do Pok\u00e9mon get hurt?*"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm still asking them. The difference is I have tools now. And people I trust to help me search."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_022",
+      "weight": 7,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "When I left for Kanto, I packed a small box of things from my room. Not clothes or books."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A pressed flower from the garden. The Morelull lantern. A feather from the Pikipek I rescued. Gladion's signed witness form."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I needed to carry proof that I came from somewhere. That I was loved, even if imperfectly. Even if it was complicated."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_023",
+      "weight": 6,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I never told you this. The night before I left for Kanto, I stood outside your house for a long time."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Just... memorizing the sound of the waves. The smell of salt and plumeria. The light in your window."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I wanted to take you with me. Not physically\u2014you had your own path. But I took a piece of you anyway. It's what kept me going."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_024",
+      "weight": 5,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embrace"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I still wake up expecting to be in my old room at the Foundation. The walls humming with machinery. The silence heavy with things unsaid."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Then I feel you next to me. Hear your breathing. Smell the ocean air through our window."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And I remember: I'm not that child anymore. I'm here. I chose this. *We* chose this. That's the difference."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_childhood_025",
+      "weight": 5,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "If I could speak to that frightened girl in the library alcove... I'd tell her: *You survive. You grow. You learn to ask for help.*"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "*You find a brother who stays. A mother who tries, in her way. A partner who waits for you across an ocean.*"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "*You become a researcher who studies the light between worlds. And you are loved deeply, truly, by someone who sees all of you.*"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1815 @@
+{
+  "pool_id": "chat_personal_family",
+  "responses": [
+    {
+      "id": "chat_personal_family_030",
+      "weight": 9,
+      "min_level": 4,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mother had this habit of naming her research projects after constellations. Project Orion, Project Cassiopeia, Project Lyra..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion and I used to make up our own ridiculous names for them. Project Burnt Toast. Project Why Is The Coffee Machine Making That Noise."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "She caught us once. Just sighed and said, 'At least you're exercising creativity.' As if that was the intended outcome."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_031",
+      "weight": 8,
+      "min_level": 4,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Aether Foundation has an annual founder's day celebration. Speeches, presentations, a truly excessive amount of finger sandwiches."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion and I would hide in the archives and read about Pok\u00e9mon migration patterns until it was over. Mother knew. She never made us attend the speeches after the first year."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I suppose that was her version of compromise. We got our books, she got her ceremony, and the sandwiches got eaten by Wicke's team."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_032",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion's Type: Null - Silvally now - was originally meant to be a partner for me. A protector, Mother said."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "He took that responsibility so seriously. He named it, trained it, bonded with it... and then he left with it to keep it away from her."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I didn't understand the full weight of that until years later. He gave up his home, his name, his safety - for a promise he made to a Pok\u00e9mon."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_033",
+      "weight": 8,
+      "min_level": 5,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "What's a smell that instantly takes you back to childhood? For me, it's the salt air mixed with that specific floral detergent Mother insisted on."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion's uniforms always smelled like it. Mine too. Even now, when I catch that scent somewhere unexpected, I'm five years old again, standing on the balcony at Aether Paradise."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Memory is strange like that. The mind holds onto the smallest sensory details while the big things blur."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_034",
+      "weight": 7,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau's grandfather Hala has this tradition where he makes everyone share a 'lesson learned' at the New Year's feast."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Last year Gladion said, 'Never bet against Hau in an eating contest. The malasada incident of 2019 proved this conclusively.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hala nodded with complete seriousness and declared it 'wisdom worthy of the ancestors.' Hau was mortified. I laughed until my sides hurt."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_035",
+      "weight": 6,
+      "min_level": 6,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mother used to read to us. Not children's books - scientific journals, abridged. 'The Migration Patterns of Pelipper,' 'Z-Crystal Resonance Frequencies.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion fell asleep within ten minutes every time. I stayed awake, trying to understand words twice my reading level, because she looked so *alive* when she talked about research."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "That love for discovery... it's the one thing she gave me that I don't have to untangle. I'm grateful for it, even now."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_036",
+      "weight": 7,
+      "min_level": 7,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you think siblings are the only people who truly know your childhood? Not the version you tell people - the actual one."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion knows which floorboard creaked outside my room. He knows the sound of Mother's heels on the hallway tiles at 2 AM. He knows because he listened for it too."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "No one else has that map. Not even you. And I think... that's okay. Some witnesses are assigned by circumstance."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_037",
+      "weight": 6,
+      "min_level": 7,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "I visited Aether Paradise last week. Just the conservation wing - the labs are still... difficult."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Wicke showed me the new Mareanie rehabilitation tanks. They're beautiful. Thoughtful. The kind of work the Foundation was *supposed* to do."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "relief"
+          },
+          "speaker": "lillie",
+          "dialogue": "She didn't ask when I'm coming back. She just said, 'The door's always open, Lillie. No pressure.' I think she knows pressure is exactly what makes me stay away."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_038",
+      "weight": 7,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion texted me a photo yesterday. His Silvally asleep on the couch, all four legs twitching, tongue out."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Caption: 'She dreams of chasing Zubats. I have video evidence.' He treats that Pok\u00e9mon like a daughter. It's the softest thing I've ever seen from him."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I sent back: 'Does she inherit your terrible taste in music?' He replied with a single middle-finger emoji. Progress."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_039",
+      "weight": 6,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a concept in research - 'baseline measurements.' You need to know what normal looks like before you can identify anomalies."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I realize I don't have a baseline for 'normal family.' The Sunday breakfasts, the festivals, the reading sessions - those were real. So was the fear, the control, the silence."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "Maybe normal isn't a single state. Maybe it's a range. And I'm finally building my own dataset."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_040",
+      "weight": 6,
+      "min_level": 9,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Have you ever kept something - a ticket stub, a dried flower, a rock - because throwing it away felt like erasing a memory?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I have a box. Sea glass from Melemele. A feather from Rowlet's first molt. The ticket from the ferry to Kanto. Gladion's first email address, written on a napkin."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's not hoarding. It's... evidence. That good things happened. That I was there. That they mattered."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_041",
+      "weight": 5,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mother called last month. Not a letter - a call. Her voice was stronger than I expected."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "She asked about my Z-Crystal research. Actually asked. Follow-up questions. 'How's the resonance mapping progressing?' 'Any new data on the Tapu connections?'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "For twenty minutes, we were just two researchers. No mother, no daughter, no history. Then she said, 'Take care, Lillie,' and hung up."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "relief"
+          },
+          "speaker": "lillie",
+          "dialogue": "I don't know what to do with that. But it happened. And it wasn't terrible."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_042",
+      "weight": 6,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui tried to adopt Gladion and me into his 'extended research family' last weekend. Complete with matching lab coats."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion's face when Kukui handed him a coat embroidered with 'Senior Researcher - Type: Null Division.' He wore it. He *wore it*."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Burnet took a photo. 'For the institutional archives,' she said, grinning. I have a copy. It's pinned above my desk."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_043",
+      "weight": 5,
+      "min_level": 10,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about inheritance. Not money or titles - the things you carry forward without choosing to."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mother's precision. Her obsession with documentation. The way she separates emotion from analysis. I do all of it."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "But I also have Gladion's stubbornness. Hau's ability to find joy in small things. Burnet's patience. Kukui's enthusiasm. *Your* steady presence."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm not just her daughter. I'm a composite. And for the first time, I like the composition."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_044",
+      "weight": 5,
+      "min_level": 11,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "What's a family story you've never told anyone? Not a secret - just a moment that never came up in conversation."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mine: The night before I left for Kanto, Gladion came to my room. Didn't say goodbye. Just handed me a Pok\u00e9 Ball. 'For when you're ready.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Inside was a Moon Ball. He'd tracked one down in Johto. Knew I'd want to catch my own team properly. Never mentioned it again."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "I still have it. Unused. Waiting for the right Pok\u00e9mon. Some promises don't have expiration dates."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_045",
+      "weight": 5,
+      "min_level": 12,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a voice message on my phone from three years ago. Mother, slurring slightly - medication adjustment, the doctors said."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "She sang a lullaby. One she used to sing when Gladion and I couldn't sleep. 'The stars watch over Alola's children...'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've listened to it forty-seven times. Counted. I still don't know if she knew I'd hear it, or if she was just... recording it for herself."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'll never delete it. Even if I never listen again. It exists. That matters."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_046",
+      "weight": 4,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion and I have a disagreement about the 'proper' way to eat a malasada. He says: one bite, savor the filling. I say: tear it open, eat the filling first, then the dough."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "He calls it 'structural vandalism.' I call it 'strategic resource allocation.' Hau thinks we're both insane and just inhales them whole."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's the stupidest argument we've ever had. We've been having it for six years. I hope we never stop."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_047",
+      "weight": 4,
+      "min_level": 14,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've started writing letters I don't send. To Mother. To the girl I was at ten. To the version of Gladion who thought he had to save me alone."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "They're not angry. They're... witnessing. 'I see what you carried. I see what it cost. You did the best you could with what you had.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Burnet calls it 'narrative integration.' I call it making peace with ghosts. Either way, the drawer's getting full."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_048",
+      "weight": 4,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Last week, Mother asked if you and I were 'serious.' Her word. Clinical, like she was reviewing a grant proposal."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "I said yes. She nodded. 'Good. He's stable. Reliable. That's... important.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "She didn't ask if you make me happy. If you listen. If you stay when things are hard. Just 'stable. Reliable.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "But she *asked*. She acknowledged you exist. She used the word 'important.' I'll take the vocabulary she has."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_049",
+      "weight": 3,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know what I never had growing up? Someone who asked 'how are you' and waited for the real answer."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mother asked 'how is your research.' Gladion asked 'are you safe.' Hau asks 'want a malasada.' All valid. All loved, in their way."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "But you ask 'how are you' like you mean it. Like you have nowhere else to be. Like the answer matters more than the question."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "That's not nothing. That's... everything, actually. Thank you for being the person who waits."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_005",
+      "weight": 8,
+      "min_level": 4,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mother used to insist on these elaborate Sunday breakfasts. Pancakes shaped like Pok\u00e9mon, fresh fruit arranged in perfect patterns, the works."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion would eat his in about thirty seconds flat while I was still arranging my berries into a little row. She'd sigh and say, 'At least one of you appreciates the presentation.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I still cut my fruit into neat pieces sometimes. Old habits, I suppose."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_006",
+      "weight": 8,
+      "min_level": 4,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Did your family have any holiday traditions? The kind that seemed perfectly normal at the time but sound completely absurd when you explain them to someone else?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "We had this thing where Mother would hide small gifts around the house on New Year's Eve. Not expensive things - just little tokens. A pretty stone, a pressed flower, a handwritten note."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion always found his first. He treated it like a tactical exercise. I liked taking my time, pretending it was a proper adventure."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_007",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion and I used to communicate through a code we invented. Mostly just silly substitutions - 'the moon is bright' meant 'Mother's in a good mood,' 'the tide is rough' meant 'avoid the main hallway.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Looking back, it was remarkably unsophisticated. But at the time, it felt like the most clever thing in the world. Our own secret language."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "We still use a few of the phrases sometimes. Shorthand, I suppose. Less about secrecy now and more about... shared history."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_008",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mother's birthday is next month. I've been debating whether to send something. A book, perhaps. She used to enjoy reading about marine biology before... everything."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "It feels strange, buying a gift for someone who lives twenty minutes away but might as well be on another planet."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'll probably send it anyway. Not because I expect anything to change, but because *I* want to. That distinction matters to me."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_009",
+      "weight": 9,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "What's your earliest memory of a family meal? Not a special occasion - just an ordinary dinner."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mine is surprisingly mundane. I must have been four or five. Gladion knocked over a glass of water, and Mother didn't scold him. She just handed him a napkin and said, 'Accidents happen. We clean them up.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "That moment stands out precisely because it was so ordinary. Before the pressure, the expectations, the... complications. Just a mother and her children."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_010",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion called me last week. His Silvally apparently decided that his laundry basket was an acceptable nesting site."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "He was trying to sound exasperated, but I could hear the smile in his voice. 'She shredded three socks, Lillie. Three. Matching pairs.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's nice. Hearing him complain about ordinary things. Laundry. Socks. A Pok\u00e9mon being difficult. Normal sibling things."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_011",
+      "weight": 7,
+      "min_level": 7,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder what our family would look like if things had gone differently. Not the dramatic version - just... if Mother's research had taken a different direction. If the pressure had never built up."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Would we have Sunday breakfasts still? Would Gladion still pretend he doesn't care about lantern festivals? Would I have become a researcher anyway, or was that path shaped entirely by what happened?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's no point in dwelling on it, really. But the question visits sometimes. Usually late at night when I can't sleep."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_012",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you think families are defined by blood, or by the people who show up? I've been turning that question over in my head lately."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet and Professor Kukui... they're not related to me. But they've offered more guidance, more patience, more genuine interest in my wellbeing than certain blood relatives have in years."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "And you. You've been there through things no one should have to face alone. That counts for something. It counts for *everything*, really."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_013",
+      "weight": 6,
+      "min_level": 8,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "I ran into Wicke at the market yesterday. She asked about Mother. She always asks about Mother."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I gave her the usual answer - 'She's managing. The doctors are optimistic.' Which is true, as far as it goes."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "But Wicke knows. She was there. She sees the things I don't say. The way I still flinch when someone mentions the Foundation. The visits I don't make."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "relief"
+          },
+          "speaker": "lillie",
+          "dialogue": "She didn't press. She never does. Just smiled and said, 'Take care of yourself, Lillie.' As if that's the part that matters."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_014",
+      "weight": 7,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion tried to teach me how to cook a proper curry last month. Emphasis on *tried*."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "He has this very specific technique. 'Toast the spices *exactly* until the aroma changes.' 'Stir counterclockwise, it distributes the heat better.' He treated it like a battle strategy."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mine turned out... edible. He ate three helpings and declared it a tactical victory. I'm fairly certain he was humoring me."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "We should invite you next time. You can be the neutral judge."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_015",
+      "weight": 6,
+      "min_level": 9,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a photograph in my room. The three of us - Mother, Gladion, me - at the Melemele Meadow festival. I must have been six."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mother's smiling in that way she used to. Gladion's scowling because his lantern got tangled. I'm beaming, holding mine up like it's the most precious thing in the world."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "I don't know why I keep it. It's not as if looking at it changes anything. But sometimes I need the reminder that there *were* good moments. Real ones."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_016",
+      "weight": 7,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Have you ever thought about what kind of family you'd want to build someday? Not in a pressure sense - just... as a thought experiment."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I used to think I'd want the opposite of everything I grew up with. No pressure. No secrets. No eggshells."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "But lately I think it's not about opposites. It's about *presence*. Showing up. Listening. Admitting when you're wrong. The small things that add up to safety."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_017",
+      "weight": 6,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mother sent a letter last week. Handwritten, which is rare for her now. Her handwriting has changed - the tremor from the envenomation makes the letters shaky."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "She wrote about a new conservation initiative the Foundation is funding. Coral restoration in the Hanauma Bay area. Asked if I'd seen the recent paper on Politoed population dynamics."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "No 'how are you.' No 'I miss you.' Just... science. Research. The language she's always been most fluent in."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "relief"
+          },
+          "speaker": "lillie",
+          "dialogue": "I wrote back about the paper. Didn't answer the question she didn't ask. I'm not sure if that was cowardice or self-preservation."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_018",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau invited both of us to a family barbecue at his grandfather's place next month. Gladion's already complaining about the 'mandatory socialization.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "He'll go, though. He always goes. He'll bring some elaborate dessert he pretends he bought but actually spent six hours perfecting."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hala's family... they're loud and chaotic and wonderfully warm. It's the kind of gathering where nobody asks permission to hug you. I think we both need that sometimes."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_019",
+      "weight": 6,
+      "min_level": 11,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about the concept of 'chosen family' more lately. Not as a replacement - as an expansion."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "The professors. Hau. Wicke, in her way. You. The people who've seen me at my worst and stayed anyway."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "It doesn't erase the complicated parts. But it creates something else. A network. A net, I suppose. Something to catch you."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_020",
+      "weight": 5,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a part of me that still waits for the other shoe to drop. For Mother to revert. For the progress to prove illusory."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "The doctors say the venom's long-term neurological effects are unpredictable. Some days she's lucid, present, almost the woman I remember from before. Other days..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "Other days she talks about Ultra Beasts like they're old friends. She asks if Nebby is eating properly. She doesn't remember that Nebby *is* Solgaleo now. That I'm not a child anymore."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion handles it better than I do. Or maybe he just hides it better. We're both still learning how to be her children without losing ourselves."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_021",
+      "weight": 6,
+      "min_level": 12,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could tell your younger self one thing about family - just one - what would it be?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mine would be: 'You're allowed to have boundaries. You're allowed to protect your peace. That doesn't make you ungrateful, or cold, or a bad daughter.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "It took me a long time to believe that. Some days I still need the reminder."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_022",
+      "weight": 5,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion and I have a standing tradition now. First Friday of every month, we meet at that little caf\u00e9 in Hau'oli. No parents. No Foundation business. Just... siblings."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "We talk about research, mostly. His Type: Null work. My Z-Crystal studies. Sometimes we complain about Hau's terrible taste in music. Sometimes we don't talk much at all."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's the most consistent relationship I've had with him since childhood. I'm... quietly proud of us. For building something new from the wreckage."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_023",
+      "weight": 5,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I imagine a future where things are... not *fixed*, exactly. But softer. Where a phone call doesn't require three days of mental preparation."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Where Mother meets someone important to me and asks genuine questions. Where Gladion and I can reminisce without the shadow of 'before' darkening every memory."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I don't know if we'll get there. But I've learned that hope isn't the same as expectation. Hope is just... leaving the door unlocked. In case."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_024",
+      "weight": 5,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I found one of Gladion's old journals while helping him move some boxes. He'd written about me - pages and pages, from when we were children."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "surprise"
+          },
+          "speaker": "lillie",
+          "dialogue": "'Lillie laughed today. Really laughed. At a Wingull stealing Hau's malasada. Must protect this.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "He was twelve. *Twelve*. Carrying that weight. Documenting my happiness like it was a fragile species he needed to conserve."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "I didn't tell him I read it. Some things are too big for words. But I bought his favorite tea the next time I saw him. He noticed."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_025",
+      "weight": 4,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a conversation I've never had with Mother. The one where I tell her exactly what her choices cost. Not in accusations - in truth."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "What it did to Gladion. What it did to me. The years of flinching. The therapy. The way I still apologize when someone opens a door too loudly."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Maybe I never will. Maybe she couldn't hear it even if I did. But the conversation exists in my head, complete and clear."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're the only one I've told that to. The fact that it *exists* - that matters."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_026",
+      "weight": 4,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've started a small tradition of my own. Every solstice, I release a single lantern at Melemele Meadow. Just one."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not for Mother. Not for the family we were. For the family we're *becoming* - me, Gladion, the people who've chosen to stay."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Last year, you came with me. You didn't ask why. You just stood beside me in the dark and watched it rise."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "That lantern... it didn't fix anything. But it felt like a promise. To myself. To us. That we're building something worth keeping."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_027",
+      "weight": 4,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion asked me recently if I thought we'd ever have a 'normal' family dinner again. The four of us. Mother, him, me, and..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "He trailed off. Didn't say 'and you.' But the space was there. He meant it."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I told him I didn't know. That 'normal' was never really our word. But that I'd like to cook for them someday. Curry. His way, with the counterclockwise stirring."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "He snorted and said, 'You'll burn the spices.' I said, 'Then you can teach me again.' He didn't say no."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_028",
+      "weight": 3,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think the hardest part isn't the past. It's the present. The fact that Mother is *here*, alive, trying in her limited way, and I still don't know how to bridge the gap."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "Forgiveness would be easier if she were a monster. Or if she were gone. The messy middle - where she's a diminished, aging woman who loves her children in the only language she knows, which happens to be the one that broke us - that's the part with no script."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm learning to be okay with not having answers. With visiting once a month and talking about coral restoration. With sending books and not asking if she read them."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's not closure. It's... coexistence. A fragile truce. And for now, that's enough."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_029",
+      "weight": 3,
+      "min_level": 20,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know what I appreciate most about you? You never push. You never say 'but she's your mother' or 'family is everything' or any of the things people say when they don't understand."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You listen. You hold my hand when I talk about the hard things. You celebrate the small victories - a civil phone call, a letter answered, a Friday with Gladion that ends in laughter."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You've become family in the way that matters most. Not by blood, not by obligation. By choice. By showing up, again and again, without keeping score."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. For all of it. For being the safe place I can bring the complicated things."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_001",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion once tried to teach his Silvally how to fetch a stick, just to see if it would work."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "He spent an entire afternoon at it, completely serious about the whole thing, while Silvally just watched him with this look of utter confusion."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm not sure which was funnier - the fact that he actually thought it might work, or that he refused to admit defeat until Hau offered to buy him a malasada."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_002",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "When we were younger, before everything changed, Mother used to take us to the Melemele Meadow festival every year."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a tradition where families release lanterns shaped like Butterfree at sunset. Gladion always pretended he was too old for it, but he'd still help me tie mine."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I haven't been in years. Part of me wonders if they still do it, or if the tradition faded along with everything else."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you have any family traditions from your childhood that you still remember fondly?"
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_003",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about how strange it is - Mother is still there, in the same house, holding the same title, and yet..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "We might as well be in different regions. The distance isn't measured in miles anymore. It's in all the things we don't say, the visits that never get scheduled, the silence that stretches between phone calls."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I don't hate her. I know she's trying, in her own way, and that she's not well. But forgiveness isn't a switch you flip. It's a path, and I'm still figuring out if I want to walk it."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "relief"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you for listening. I don't burden Gladion with this - he carries enough of his own. But with you... it feels different. Safer."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_family_004",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I realize I've talked quite a bit about my family lately. What about yours?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You've mentioned your mother before, but I don't think I've ever asked - do you have siblings? What were family gatherings like for you growing up?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'd like to know more about the people who shaped you, if you're comfortable sharing. The ordinary moments, the traditions, even the disagreements - they all matter."
+        }
+      ]
+    }
+  ]
+}

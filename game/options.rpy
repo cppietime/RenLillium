@@ -1,4 +1,4 @@
-﻿## This file contains options that can be changed to customize your game.
+## This file contains options that can be changed to customize your game.
 ##
 ## Lines beginning with two '#' marks are comments, and you shouldn't uncomment
 ## them. Lines beginning with a single '#' mark are commented-out code, and you
@@ -12,39 +12,37 @@
 ##
 ## The _() surrounding the string marks it as eligible for translation.
 
-define config.name = _("Pocket Lillie Simulator")
+define config.name = _("Simulation")
 
 
 ## Determines if the title given above is shown on the main menu screen. Set
 ## this to False to hide the title.
 
-define gui.show_name = True
+define gui.show_name = False
 
 
 ## The version of the game.
 
-define config.version = "1.0"
+define config.version = renpy.version_string
+define build.version = renpy.version_only
 
+## Text that is placed on the game's about screen. To insert a blank line
+## between paragraphs, write \n\n.
 
-## Text that is placed on the game's about screen. Place the text between the
-## triple-quotes, and leave a blank line between paragraphs.
-
-define gui.about = _p("""
-""")
+define gui.about = _("")
 
 
 ## A short name for the game used for executables and directories in the built
 ## distribution. This must be ASCII-only, and must not contain spaces, colons,
 ## or semicolons.
 
-define build.name = "PocketLillieSimulator"
+define build.name = "simulillie"
 
 
 ## Sounds and music ############################################################
 
-## These three variables control, among other things, which mixers are shown
-## to the player by default. Setting one of these to False will hide the
-## appropriate mixer.
+## These three variables control which mixers are shown to the player by
+## default. Setting one of these to False will hide the appropriate mixer.
 
 define config.has_sound = True
 define config.has_music = True
@@ -75,11 +73,6 @@ define config.has_voice = True
 
 define config.enter_transition = dissolve
 define config.exit_transition = dissolve
-
-
-## Between screens of the game menu.
-
-define config.intra_transition = dissolve
 
 
 ## A transition that is used after a game has been loaded.
@@ -120,7 +113,7 @@ define config.window_hide_transition = Dissolve(.2)
 ## Controls the default text speed. The default, 0, is infinite, while any other
 ## number is the number of characters per second to type out.
 
-default preferences.text_cps = 0
+default preferences.text_cps = 45
 
 
 ## The default auto-forward delay. Larger numbers lead to longer waits, with 0
@@ -143,7 +136,7 @@ default preferences.afm_time = 15
 ## This generally should not be changed, and if it is, should always be a
 ## literal string, not an expression.
 
-define config.save_directory = "PocketLillieSimulator-1795669061"
+define config.save_directory = "simulillie"
 
 
 ## Icon ########################################################################
@@ -158,6 +151,11 @@ define config.window_icon = "gui/window_icon.png"
 ## This section controls how Ren'Py turns your project into distribution files.
 
 init python:
+
+    ## Add SDK Fonts.
+    config.searchpath.append(config.renpy_base + "/sdk-fonts")
+    build.classify_renpy("sdk-fonts/**", "all")
+    build._sdk_fonts = True
 
     ## The following functions take file patterns. File patterns are case-
     ## insensitive, and matched against the path relative to the base directory,
@@ -195,10 +193,9 @@ init python:
     build.documentation('*.html')
     build.documentation('*.txt')
 
-
-## A Google Play license key is required to perform in-app purchases. It can be
-## found in the Google Play developer console, under "Monetize" > "Monetization
-## Setup" > "Licensing".
+## A Google Play license key is required to download expansion files and perform
+## in-app purchases. It can be found on the "Services & APIs" page of the Google
+## Play developer console.
 
 # define build.google_play_key = "..."
 
@@ -207,3 +204,23 @@ init python:
 ## by a slash.
 
 # define build.itch_project = "renpytom/test-project"
+
+
+init python hide:
+    import datetime
+
+    today = datetime.date.today()
+    if (today.month == 3) and (today.day == 19):
+
+        # A cat, not a mouse.
+        config.mouse = { 'default' : [
+            ("gui/mouse0.png", 0, 0),
+            ("gui/mouse1.png", 0, 0),
+            ("gui/mouse2.png", 0, 0),
+            ("gui/mouse1.png", 0, 0),
+        ] * 2 + [
+            ("gui/mouse0.png", 0, 0),
+        ] * (10 * 20)
+}
+
+define config.defer_tl_scripts = True

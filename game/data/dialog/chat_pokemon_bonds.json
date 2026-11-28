@@ -1,0 +1,525 @@
+{
+  "pool_id": "chat_pokemon_bonds",
+  "responses": [
+    {
+      "id": "chat_pokemon_bonds_001",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 4,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been reading about how different Pok\u00e9mon species form attachments to their trainers. Some bond through shared battles, others through simple daily routines like grooming or walking together."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's fascinating how a Pok\u00e9mon's natural behavior in the wild translates into those expressions of trust. A Growlithe's pack instincts, for instance, or a Butterfree's migratory patterns."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you notice particular patterns with your own team? I'd love to hear what you've observed."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_002",
+      "weight": 12,
+      "min_level": 2,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet mentioned a study about Pok\u00e9mon that choose to stay near their trainers even outside their Pok\u00e9 Balls. Not because they're commanded to, but simply from preference."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The researchers called it 'voluntary proximity,' which sounds terribly clinical for something so sweet."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've seen Nebby do that. Well, Solgaleo now. He'll settle nearby while I'm working, perfectly content just to be in the same space."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_003",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I watched a Skitty at the lab yesterday kneading a researcher's lab coat for twenty minutes. The researcher was trying to write a paper and kept pausing to laugh."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It reminded me that affection isn't always grand gestures. Sometimes it's a small Pok\u00e9mon deciding your sleeve is the most comfortable place in the world."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Has your Primarina ever done something similar? Claimed something of yours as a nesting spot, perhaps?"
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_004",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a theory that Z-Power resonates more strongly when a trainer and Pok\u00e9mon share a deep emotional bond. Not just battle experience, but genuine mutual understanding."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm still reviewing the data, but the preliminary findings are intriguing. The crystals seem to respond to something beyond technical proficiency."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It makes me wonder what we're really measuring when we study Z-Moves. Partnership, perhaps, in its purest form."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_005",
+      "weight": 11,
+      "min_level": 4,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "My Ribombee has a habit of bringing me tiny flowers she finds around the lab. Pollen puffs, mostly, but sometimes actual blossoms tucked into my notebook."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The first time it happened, I didn't realize it was intentional. I thought she'd just gotten distracted while foraging."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I keep a small vase on my desk for them. She seems pleased when I replace the wilted ones with fresh water."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_006",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been curious about how Pok\u00e9mon express concern when their trainers are unwell or upset. Some become visibly agitated, others grow unusually gentle."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a documented case of a Lucario refusing to leave a trainer's hospital room for three days. The staff eventually set up a bed for it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Have you ever had a Pok\u00e9mon react to you that way? Not in battle, but in a quiet moment of distress?"
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_007",
+      "weight": 9,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion's Umbreon has developed a very specific routine. Every evening, it waits by the door at precisely the time Gladion usually returns from his patrols."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If he's late, it paces. If he's early, it looks almost offended that its internal schedule was disrupted."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion insists it's just a territorial behavior. I've pointed out that it only does this for him, but he's remarkably stubborn about acknowledging affection."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_008",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think one of the most overlooked aspects of trainer-Pok\u00e9mon bonds is how they navigate disagreement. A Pok\u00e9mon refusing a command isn't always disobedience."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes it's protection. Sometimes it's a difference in risk assessment. And sometimes, I suspect, it's simply a Pok\u00e9mon having a bad day."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Learning to distinguish between those possibilities takes patience. But it's also where real trust gets built."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_009",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui says the best trainers he's studied all share one trait: they talk to their Pok\u00e9mon constantly. Not commands, but narration. Observations. Nonsense, even."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He calls it 'maintaining the conversational thread.' The Pok\u00e9mon learn the rhythm of their trainer's voice, the emotional undertones."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I caught myself doing it the other day \u2014 explaining my research frustrations to Ribombee while she ate her pollen puffs. She didn't understand the words, but she listened."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_010",
+      "weight": 9,
+      "min_level": 8,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "When I first returned to Alola, I was nervous about resuming research after so long in Kanto. My team didn't hesitate \u2014 they simply fell back into our old routines."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "No grand reunion, no dramatic moments. Just Ribombee settling on my shoulder, Vulpix curling at my feet while I read."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That quiet constancy meant more than any celebration could have. They remembered me, and they waited."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_011",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been wondering about the differences in how Pok\u00e9mon bond with multiple people. A family Pok\u00e9mon versus a competition partner versus a research subject."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do they categorize relationships differently than we do? Or is it all variations on the same theme of trust and familiarity?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Your team has been with you through so many contexts \u2014 island challenge, league, Battle Tree. Do you sense different dynamics with different members?"
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_012",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau's Raichu has developed a remarkably specific vocabulary of gestures for requesting malasadas. There's the 'polite sit,' the 'dramatic faint,' and my personal favorite, the 'collaborative distraction' where it recruits other Pok\u00e9mon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Hau insists he doesn't encourage it. His wallet and the local malasada shop would disagree."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's manipulation, certainly. But it's also communication. A Pok\u00e9mon learning that specific behaviors yield specific results from a specific person."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_013",
+      "weight": 9,
+      "min_level": 11,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a quiet moment I've come to cherish \u2014 when a Pok\u00e9mon chooses to rest against you not for warmth or safety, but simply because your presence is where they want to be."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "No treats involved. No training session ending. Just the weight of trust settling beside you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think about that when I'm analyzing bond metrics in the lab. How do you quantify the decision to stay?"
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_014",
+      "weight": 7,
+      "min_level": 12,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've started keeping a small notebook separate from my research logs. Just observations \u2014 the way Vulpix's ears twitch when she's dreaming, the specific pitch Ribombee hums when she's content."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not scientific data. There's no hypothesis, no control group. But I find myself noticing more since I began writing them down."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Perhaps the act of recording is its own form of attention. And attention, I've learned, is how bonds deepen."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_015",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "Your Primarina \u2014 I've watched her during Battle Tree matches. She doesn't just execute commands; she anticipates. There's a fluidity that only comes from years of shared intuition."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's the kind of partnership that can't be taught or rushed. Every battle, every practice, every quiet moment between them builds that language."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm a little envious, honestly. Not of the victories, but of the history written in those movements."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_016",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder what Nebby \u2014 Solgaleo \u2014 remembers of our earliest days. The fear, the uncertainty, the nights I couldn't sleep because I was so afraid of failing him."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He's a Legendary Pok\u00e9mon now, with powers I'll never fully understand. But when he rests his head near mine, he's still the same small Cosmog who needed someone to believe he was worth protecting."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That continuity amazes me. Power changes form, but the bond remains recognizable."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_017",
+      "weight": 6,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about how our own relationship parallels what I study. The gradual building of trust. Learning each other's rhythms. The quiet moments that matter more than grand declarations."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When we were apart in Kanto, I used to write you letters describing ordinary days \u2014 what I ate, what the professors said, a funny thing a Pikachu did at the lab."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Looking back, those letters were my way of maintaining the conversational thread. Like Professor Kukui's trainers talking to their Pok\u00e9mon. Keeping you close through the small things."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_018",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Ribombee has decided your hat is a valid perch. She's attempted it three times now, and each time you've just... let her."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You didn't shoo her away or make a fuss. You adjusted your posture so she'd be more comfortable."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That's the kind of thing that doesn't show up in bond metrics. But it's exactly what I mean when I say trust lives in the small accommodations."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_019",
+      "weight": 7,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could ask your team one question and receive a genuine answer \u2014 not through moves or gestures, but actual words \u2014 what would you ask?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've posed this to several trainers in my research. The answers vary wildly. 'Are you happy?' 'Do you forgive me for that loss?' 'What do you dream about?'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think I'd ask Ribombee if the flowers she brings me are gifts or tax payments for desk space. She's very businesslike about it."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_bonds_020",
+      "weight": 6,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a concept in Alolan tradition \u2014 'ho'ohana,' roughly 'to make use of with care.' It describes a relationship where neither party is merely a tool for the other."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think that's what the best trainer-Pok\u00e9mon bonds achieve. Not ownership, not even partnership exactly. A mutual choosing, renewed daily."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When I watch you with your team, I see it. Not perfection \u2014 just two sides consistently choosing each other. That's rare. And it's beautiful."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "pool_id": "chat_pokemon_comfey",
+  "responses": [
+    {
+      "id": "chat_pokemon_comfey_001",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Comfey has been spending a lot of time near the research lab's garden lately. It seems particularly drawn to the rare Alolan flowers Professor Burnet planted last season."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've noticed it carefully selecting specific blossoms and arranging them into its lei with surprising precision. There's a definite methodology to which flowers it chooses and in what order."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's fascinating how Comfey instinctively understands the chemical properties of different flowers and combines them for specific effects. Almost like a tiny botanist."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_comfey_002",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You should see Comfey when it decides someone needs cheering up. It will float right up to them and gently drape its lei over their head like a crown."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui was the recipient last week. He was in the middle of explaining a battle strategy and suddenly had a fragrant flower necklace placed on him by a very determined Fairy-type."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He didn't miss a beat, just kept lecturing while wearing it. I think Comfey has adopted him as an honorary flower arrangement."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_comfey_003",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been observing how Comfey's floral oils change composition depending on the situation. When it's battling, the mixture becomes more invigorating. When it's comforting a stressed Pok\u00e9mon, the scent shifts to something distinctly calming."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It suggests a level of conscious control over its biochemistry that we don't fully understand yet. Most Pok\u00e9mon produce fixed secretions, but Comfey seems to adjust its output intentionally."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If we could document this properly, it might offer insights into how Fairy-type physiology interfaces with emotional states. Though getting Comfey to hold still for measurements is... its own challenge."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_comfey_004",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Comfey has a habit of checking on the other Pok\u00e9mon in the lab. Especially the ones recovering from injuries or illness."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It will hover beside them and release small puffs of its healing aroma. Nothing dramatic, just... quiet support. Like it knows exactly what each one needs."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've seen it spend hours with a nervous Pichu that was separated from its mother, just keeping it company until the little one fell asleep. That kind of empathy isn't something you can teach."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_comfey_005",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a Comfey that visits the lab regularly \u2014 not mine, a wild one \u2014 and it has developed a very specific opinion about my research notes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If I leave a notebook open, it will inevitably land on the page and rearrange the corner with a flower petal. Always the same corner. Always a yellow petal."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm not sure if it's marking territory, offering a bookmark, or critiquing my handwriting. But I've started leaving that corner blank for it. Seems only polite."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_comfey_006",
+      "weight": 7,
+      "min_level": 11,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "My Comfey and Nebby have an understanding. Solgaleo, I mean. The size difference is comical \u2014 a legendary Pok\u00e9mon that can create wormholes, and a tiny floral Fairy-type that insists on weaving flowers into its mane."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Nebby tolerates it with infinite patience. I've seen Comfey perched on its head, carefully selecting which strand of mane to decorate next, while Nebby just... watches the clouds go by."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It reminds me that strength and gentleness aren't opposites. They can exist in the same moment, in the same friendship. Even across species that shouldn't logically interact."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_comfey_007",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been wondering about Comfey's flower selection process. It doesn't just pick the most fragrant or colorful blooms. Sometimes it chooses flowers with no obvious scent at all."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet suggested it might be detecting compounds we can't perceive \u2014 trace minerals, microbial signatures, things that indicate the flower's health or origin."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If that's true, Comfey isn't just making pretty leis. It's curating a pharmacopeia. A living, floating apothecary with standards."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_comfey_008",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Comfey tried to mediate a disagreement between Rowlet and Rockruff yesterday. They were squabbling over a sunny napping spot, as usual."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Comfey didn't take sides. It just floated between them, releasing alternating puffs of lavender and mint \u2014 calming and focusing scents \u2014 until they both yawned and curled up on opposite ends of the same cushion."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm half-convinced it understands conflict resolution better than most diplomats. Though I suppose 'float between angry parties smelling nice' is a strategy with limited applications in international relations."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_comfey_009",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I bring Comfey with me when I'm doing fieldwork in the mountains. The altitude makes me a little lightheaded, and the air is thin."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It hovers near my shoulder and releases a specific blend \u2014 eucalyptus, rosemary, something minty \u2014 that clears my head almost immediately. It learned to do that on its own."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "No training, no commands. It just... noticed I was struggling, and adapted. That's the thing about Comfey. It pays attention. To everyone."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_comfey_010",
+      "weight": 6,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, Comfey was one of the first Pok\u00e9mon that made me feel like I could be a trainer. Not because it's powerful in battle \u2014 it's a support specialist, after all."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But because it chose to stay with me. It could have joined any number of researchers or trainers who wanted a Fairy-type healer. Instead, it followed me back from the flower fields on Melemele."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think about that sometimes. How a Pok\u00e9mon's trust isn't earned through strength or commands. It's earned by showing up, day after day, and proving you'll care for them properly. Comfey taught me that."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_comfey_011",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a research paper I've been drafting about Comfey's symbiotic relationship with Alolan flora. The way it disperses seeds and pollinates rare species while gathering its materials."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a perfect mutualism. The flowers get propagation; Comfey gets its toolkit. But the paper keeps stalling because every time I try to write the conclusion, Comfey lands on my keyboard and adds a flower petal to the manuscript."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've started wondering if that's its way of peer review. 'This section needs more empirical data. Also, a yellow petal.'"
+        }
+      ]
+    }
+  ]
+}

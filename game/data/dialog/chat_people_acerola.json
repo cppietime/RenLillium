@@ -1,0 +1,191 @@
+{
+  "pool_id": "chat_people_acerola",
+  "responses": [
+    {
+      "id": "chat_people_acerola_001",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Acerola's been doing well, from what I've heard. She's still at the Thrifty Megamart most days, helping with the trial when trainers come through."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She mentioned Mimikyu's been keeping her company more than usual lately. Something about it wanting to help with the ghost-type research she's been looking into."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_acerola_002",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you remember when we first met her at the Abandoned Thrifty Megamart? She popped out from behind a shelf like a ghost herself."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was so startled I nearly dropped Nebby's bag. You just laughed and introduced yourself like it was completely normal."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Looking back, that was very much Acerola. She has a way of making unusual entrances feel perfectly ordinary."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_acerola_003",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been reading some of Acerola's notes on ghost-type Pok\u00e9mon behavior. She has a surprisingly methodical approach beneath all the playful presentation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Her observations on how Mimikyu interacts with other species are actually quite thorough. Professor Burnet was impressed when I shared them."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's easy to overlook because she frames everything so casually, but she's genuinely perceptive."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_acerola_004",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Acerola stopped by the lab last week. She brought malasadas from the shop in Malie City \u2014 the ones with the custard filling you like."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We talked for a while about the trial system and how it's been adjusting since the league was established. She has thoughtful things to say about it, even if she delivers them with a joke."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She asked about your Mantine surfing, by the way. Said she still can't believe you do it for fun."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_acerola_005",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about how young Acerola was when she became a Trial Captain. She's Nanu's niece, you know \u2014 he took her in after her parents passed."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She doesn't talk about it directly, but there's a resilience there that reminds me a little of... well, of people who've had to grow up faster than they should."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She masks it with cheerfulness, but I notice the moments when she goes quiet. I think she appreciates when people see past the performance."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_acerola_006",
+      "weight": 7,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Acerola sent me a message yesterday \u2014 a photo of her Shiny Mimikyu wearing a tiny ribbon she made. The caption was just 'New research assistant. Very professional.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It made me laugh. She has this way of sharing small, strange moments that somehow feels like a real conversation, even through text."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I sent back a picture of Nebby \u2014 Solgaleo, now \u2014 attempting to fit into the lab's reading chair. She replied with about twenty ghost emojis."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's nice. Having friends where the connection doesn't need to be profound every time. Just... there."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_acerola_007",
+      "weight": 6,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I never properly thanked you for introducing me to her. Not just as a fellow traveler, but as someone I could actually talk to."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When we first met, I was so focused on Nebby and... everything with my mother... that I didn't really let myself make friends my own age."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Acerola was patient. She never pushed, but she was consistently, quietly present. And you made the space for that to happen without making it feel like an obligation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "So thank you. For that, and for so many other things you probably don't even realize you did."
+        }
+      ]
+    }
+  ]
+}

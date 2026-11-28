@@ -1,0 +1,513 @@
+{
+  "pool_id": "chat_food_coffee",
+  "responses": [
+    {
+      "id": "chat_food_coffee_008",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I never developed much of a taste for coffee growing up. The Aether Foundation always had excellent tea service, so that became my default."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It wasn't until I started staying up late analyzing Z-Crystal data that I even considered it seriously."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_009",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "How do you take your coffee? I've noticed people can be surprisingly particular about it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Some of the researchers at the lab have very specific routines. Professor Kukui insists on a particular blend from Melemele, though I suspect it's partly nostalgia."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_010",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I tried one of those iced coffee drinks with the flavored pearls at the bottom once. Hau bought it for me during the festival in Iki Town."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was... an experience. I spent more time trying to figure out how to drink it properly than actually enjoying it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He found the whole thing hilarious, naturally."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_011",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a noticeable difference between coffee brewed from Alolan beans versus imported ones. The volcanic soil gives them a distinct mineral quality."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm not an expert by any means, but I've learned enough to recognize when something's been sitting on a warmer too long."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Freshly ground makes all the difference, if you have the patience for it."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_012",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I'll bring a thermos when I'm doing field observations on Melemele. It's nice to have something warm while waiting for Pok\u00e9mon to appear."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The smell seems to attract some curious ones, too. A few Cutiefly kept hovering around my cup last week."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose the aroma carries farther than I expected."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_013",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, Gladion once tried to convince me that instant coffee was 'practically the same thing' to save time."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I made him do a blind taste test. He still insists the results were inconclusive, but I saw his face when he tasted the real one first."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Some battles are worth fighting, even the small ones."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_014",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been reading about different brewing methods lately. Pour-over, French press, cold brew \u2014 each one extracts different compounds."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a bit like how different Z-Crystals resonate with different move types. The underlying principles vary, but the fundamentals remain consistent."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose I analyze everything that way now. Occupational hazard."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_015",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a vending machine near the lab's east entrance that dispenses coffee in a can. Hot or cold, your choice."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've seen Professor Kukui buy three in a row during particularly long grading sessions."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I won't say I haven't considered it on difficult days. But I'd rather walk to the caf\u00e9."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_016",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've noticed you tend to drink more coffee when you're preparing for Battle Tree events."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm counting. But the mug on your desk gets refilled more often during those weeks."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Just... try to remember to eat something too. You get focused and forget."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_017",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sunday mornings have become my favorite. No early meetings, no urgent data to process."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We make coffee together, and you read the battle summaries while I catch up on research notes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's ordinary, I know. But that's exactly why I value it."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_018",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You've started buying the beans I like. The ones from the Akala farm with the chocolate notes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I noticed because the bag you usually get ran out, and this one appeared in its place."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You don't have to pretend you didn't do it on purpose. I'm not going to complain."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_019",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've cut back to one cup most days. The research on Z-Power resonance requires steady hands for the calibration equipment."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It took me a while to accept that limitation. I used to think I could push through anything with enough caffeine."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I just plan my most delicate work for the morning. Simple adjustment, really."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_020",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about how different things were when we first met. I couldn't have imagined sitting here discussing coffee preferences."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was so focused on just... getting through each day. Keeping Nebby safe. Not knowing what tomorrow would bring."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now my biggest dilemma is whether to try the seasonal blend or stick with the usual. It's a good problem to have."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, coffee? I don't drink it all that often, but I do enjoy a cup when I'm working late on research."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's something comforting about the smell of it brewing in the lab, even if I only have one or two cups a week."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I never really understood the appeal of those incredibly elaborate coffee orders until I saw someone request a drink with five different syrups and three types of milk."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "At that point, isn't it just a dessert that happens to contain coffee?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose everyone has their own preferences."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_003",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I prefer mine black, usually. It's simpler, and I can actually taste the coffee that way."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When I was in Kanto, I tried a few different regional blends. Some of them were quite distinct."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you have a favorite kind, or do you just drink whatever's available?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_004",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Caffeine affects me more than I'd like to admit. One strong cup in the afternoon and I'm still mentally cataloguing Z-Crystal lattice structures at midnight."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's useful when I need to finish a paper, but less so when I'm trying to sleep at a reasonable hour."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've learned to stop drinking it after lunch. Most days, anyway."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_005",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a small caf\u00e9 near the research lab that makes a surprisingly good cold brew."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've started going there on Tuesdays when Professor Burnet has her seminar. It's become a bit of a routine."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You should come with me sometime. It's quiet, and they don't mind if you bring a notebook."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_006",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I remember the first time you made me coffee after I moved back. You put in exactly the amount of milk I like without me saying anything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think you've memorized my preferences better than I have."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a small thing, but... it's nice. Being known like that."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_coffee_007",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Some mornings I wake up and the coffee's already waiting on the kitchen counter."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You don't have to do that, you know. I'm perfectly capable of making my own."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I'd be lying if I said I didn't appreciate it. Especially on the days when the research isn't going well."
+        }
+      ]
+    }
+  ]
+}

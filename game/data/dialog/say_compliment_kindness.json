@@ -1,0 +1,381 @@
+{
+  "pool_id": "say_compliment_kindness",
+  "responses": [
+    {
+      "id": "say_compliment_kindness_001",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "elio",
+          "dialogue": "You know, one of the things I've always admired about you is how genuinely kind you are. Not just to Pok\u00e9mon, but to everyone."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "That's... very kind of you to say. I try to be considerate, but I don't always know if it comes across the way I intend."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you for noticing, though. It means a lot coming from you."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_kindness_002",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "elio",
+          "dialogue": "I was watching you earlier with that research assistant who was struggling with the data. You didn't have to help, but you did anyway."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, that. Well, they seemed overwhelmed, and I remembered what it was like when I first started. It didn't feel like much of a choice."
+        },
+        {
+          "speaker": "elio",
+          "dialogue": "That's exactly what I mean. You make it look effortless, but it's not. That kindness is rare."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... wouldn't call it rare. But I appreciate you saying so. Even if I think you're overestimating me a little."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_kindness_003",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "elio",
+          "dialogue": "You have this way of making people feel heard. Even when you're busy or tired, you still give them your full attention."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do I? I suppose I've just always felt that if someone's taking the time to talk to me, the least I can do is actually listen."
+        },
+        {
+          "speaker": "elio",
+          "dialogue": "Most people don't think that way. It's one of the many reasons I fell for you."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "W-Well... that's... I'm not sure what to say to that. Thank you. I'm glad you feel that way."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_kindness_004",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "elio",
+          "dialogue": "Remember that injured Wingull we found on Route 8? You spent hours making sure it was okay before we could move on."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I remember. Its wing was caught in some discarded fishing line. It was frightened and in pain."
+        },
+        {
+          "speaker": "elio",
+          "dialogue": "You refused to leave it. That's the kind of kindness I'm talking about \u2014 the kind that costs you something."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "It didn't feel like a cost. It was just... the right thing to do. But I'm glad you remember. And that you were there with me."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_kindness_005",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "elio",
+          "dialogue": "Sometimes I think you're secretly a saint. The way you worry about everyone's comfort before your own."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "A saint? Oh, hardly. I have plenty of moments where I'm impatient or frustrated. I just... try not to let those moments define how I treat people."
+        },
+        {
+          "speaker": "elio",
+          "dialogue": "See? Even your modesty is kind. You can't win."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Now you're teasing me. That's not very kind of you, is it?"
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_kindness_006",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "elio",
+          "dialogue": "Your kindness isn't just something you do. It's who you are. And it's one of the things that makes me feel... safe. With you."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Safe. That's... that's a wonderful thing to hear. I've spent so much of my life feeling the opposite."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If I can give that to you, even a little, then... I'm glad. More than I can say."
+        },
+        {
+          "speaker": "elio",
+          "dialogue": "You do. Every day."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Then I'll keep trying. For you."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_kindness_007",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "elio",
+          "dialogue": "I've known you for years now. And somehow, you've never lost that gentleness. Even after everything you've been through."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There were times I thought I might. Times when being gentle felt like being weak, or when anger would have been easier."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I chose not to let those things harden me. It wasn't always a conscious choice, but... I'm glad I didn't."
+        },
+        {
+          "speaker": "elio",
+          "dialogue": "It's one of the bravest things about you."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Brave. I don't often think of it that way. But... thank you. For seeing it."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_kindness_008",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "elio",
+          "dialogue": "You know what I love? How you always save the last malasada for me, even when you're starving."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "That's... oddly specific. And I don't *always* do that. Sometimes I really want that malasada."
+        },
+        {
+          "speaker": "elio",
+          "dialogue": "But you still give it to me. That's kindness in its purest form \u2014 malasada-based kindness."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Malasada-based kindness. I suppose that's a new category for my research notes. \"Subject demonstrates altruism via fried dough distribution.\""
+        },
+        {
+          "speaker": "elio",
+          "dialogue": "Exactly. Nobel Prize material."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'll be sure to list you as a co-author on the paper."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_kindness_009",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "elio",
+          "dialogue": "Sometimes I just watch you. The way you talk to Pok\u00e9mon, the way you treat your colleagues, how you are with me."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "That sounds... slightly unsettling when you put it like that. Should I be concerned?"
+        },
+        {
+          "speaker": "elio",
+          "dialogue": "Only if you're concerned about being appreciated. You have a rare heart, Lillie. Don't ever lose it."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I don't intend to. And... thank you. For seeing me. For *choosing* to see me like that."
+        },
+        {
+          "speaker": "elio",
+          "dialogue": "Always."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Always. That's a word I've come to trust when you say it."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_kindness_010",
+      "weight": 10,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "elio",
+          "dialogue": "Your kindness is quiet. It doesn't announce itself. But it's there in everything you do."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Quiet. Yes, I suppose that's accurate. I've never been one for grand gestures."
+        },
+        {
+          "speaker": "elio",
+          "dialogue": "The quiet ones are the ones that last."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "They are. And I hope... I hope mine lasts. For a very long time."
+        },
+        {
+          "speaker": "elio",
+          "dialogue": "It will. I'll make sure of it."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Together, then."
+        }
+      ]
+    }
+  ]
+}

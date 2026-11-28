@@ -1,0 +1,233 @@
+{
+  "pool_id": "chat_alola_battle_tree",
+  "responses": [
+    {
+      "id": "chat_alola_battle_tree_001",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Battle Tree has been busier than usual lately. I've noticed more visiting trainers from other regions stopping by to challenge it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's interesting to see how Alola's become a destination for competitive battlers. Professor Kukui mentioned the international tournaments are drawing quite a crowd."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_battle_tree_002",
+      "weight": 12,
+      "min_level": 3,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Have you been spending much time at the Battle Tree recently? I know you're involved with its events and operations."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm curious what it's like from your perspective. You've seen it grow from the beginning, after all."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_battle_tree_003",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Battle Tree's become surprisingly important for Alola's research community too. Professor Burnet's been studying the battle data patterns for her dimensional research."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "High-level battles produce unique energy signatures. It's not something I'd have thought to connect before, but the correlations are compelling."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_battle_tree_004",
+      "weight": 9,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I watched a match last week where a trainer's Alakazam and their opponent's Gengar kept trading Psychic and Shadow Ball for nearly twenty turns."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The audience was completely silent. Then someone in the front row sneezed and both Pok\u00e9mon lost focus at the same time. It was... unexpectedly human."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_battle_tree_005",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you ever miss the simpler battles from the island challenge? The ones where it was just about the journey and the Pok\u00e9mon you met along the way?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The Battle Tree is impressive, but sometimes I think the stakes change something fundamental about why people battle."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_battle_tree_006",
+      "weight": 7,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "admiration"
+          },
+          "speaker": "lillie",
+          "dialogue": "I heard about that exhibition match you did against the visiting Kalos champion. The way your Primarina adapted to that Gardevoir's Fairy Lock strategy..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion mentioned it too, actually. He doesn't compliment battling styles often. That meant something coming from him."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_battle_tree_007",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "When you're preparing for Battle Tree tournaments, how do you decide which team to bring? Is it purely strategic, or do you have favorites you prefer to battle with?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I ask because my research touches on trainer-Pok\u00e9mon synchronization during Z-Move execution. The bond matters more than raw statistics sometimes."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_battle_tree_008",
+      "weight": 6,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Battle Tree's role has shifted subtly over the years. It started as Kukui's vision for a competitive landmark, but it's become a kind of cultural crossroads."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Trainers from every region pass through. They battle, yes, but they also trade stories, techniques, even recipes. Alola absorbs a little of everywhere."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think that matters more than the win records, in the long term."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_battle_tree_009",
+      "weight": 5,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, Hau insists he's going to beat your Battle Tree streak one of these days. He's been practicing his malasada-eating technique for 'endurance training.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I told him that's not how stamina works. He said the sugar rush counts as a Z-Power boost. I... didn't have a counterargument ready."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_battle_tree_010",
+      "weight": 5,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I come here just to sit in the stands when no matches are running. The arena's quiet, but you can still feel the energy from all the battles that happened."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's peaceful in a way my lab isn't. No data to record, no hypotheses to test. Just... the echo of Pok\u00e9mon and trainers giving everything they had."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm glad you built this place. Even if you'd rather I didn't say it so directly."
+        }
+      ]
+    }
+  ]
+}

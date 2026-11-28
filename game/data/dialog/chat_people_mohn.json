@@ -1,0 +1,527 @@
+{
+  "pool_id": "chat_people_mohn",
+  "responses": [
+    {
+      "id": "chat_people_mohn_007",
+      "weight": 10,
+      "min_level": 19,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Father had a habit of naming the wild Pok\u00e9mon that visited the lab grounds. Not the ones in the conservation program\u2014the random ones. A Pikipek that nested near the ventilation shaft became 'Professor Peck.' A Yungoos that stole his sandwich was 'Inspector Whiskers.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mother found it unprofessional. He said giving them names reminded him that research was about living creatures, not just data points."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think about that sometimes when I'm cataloguing Z-Crystal resonance patterns. It's easy to forget the Pok\u00e9mon behind the numbers."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_008",
+      "weight": 12,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Before the Ultra Wormhole research consumed everything, Father and Mother used to take Gladion and me to the tide pools at Heahea Beach during low tide."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "Father would point out the tiny ecosystems in each pool\u2014hermit crabs, juvenile Corsola, the way Alomomola would shelter smaller Pok\u00e9mon in their fins."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He called them 'nature's research stations.' Said every tide pool was a complete world waiting to be understood."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you have a place like that? Somewhere that made you see the world differently?"
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_009",
+      "weight": 11,
+      "min_level": 19,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Father's handwriting was terrible. Truly awful. His research papers went through three rounds of editorial correction before publication."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "But his field sketches? Exquisite. He could capture a Pok\u00e9mon's posture, the angle of a wing, the tension in a coiled tail with a few confident lines."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui laughed when he saw them. Said Father had the soul of an artist trapped in a scientist's career."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "I inherited the handwriting, unfortunately. But I've been practicing sketching. It helps me notice details I'd otherwise miss."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_010",
+      "weight": 13,
+      "min_level": 20,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion once asked me if I thought Father would be proud of us. Not of the research, or the titles, or any of the things people usually measure."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "Just... of who we became. Whether we turned out to be good people."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I told him Father's pride was never the point. He loved us before we accomplished anything. That was the whole gift."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "But I understand why Gladion asked. When someone disappears before they can tell you, the silence becomes a question you spend years trying to answer."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_011",
+      "weight": 9,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Father kept a running list of questions he wanted to answer. Not hypotheses\u2014just questions. 'Why do Z-Crystals resonate with specific Pok\u00e9mon?' 'What determines a wormhole's destination?' 'Can Pok\u00e9mon communicate across Ultra Space?'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "He'd cross them off when he found answers, but two more would appear for each one. The list grew longer every year."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I found the last page he wrote on. The final entry wasn't a question. It said: 'If I don't return, tell Lillie and Gladion the questions matter more than the answers. Keep asking.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "So I do. Even the ones that scare me."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_012",
+      "weight": 10,
+      "min_level": 19,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a photograph on my desk. Father, Mother, Gladion, and me at the Aether Foundation's opening ceremony. Father's holding a ceremonial shovel like it's a conductor's baton."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mother looks radiant. Gladion looks like he'd rather be anywhere else. I'm hiding behind Father's leg, clutching a stuffed Clefairy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Father wrote on the back: 'The beginning of something wonderful. Even if we don't know what it is yet.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "He didn't know. None of us did. But I think he meant it\u2014whatever happened, the attempt was worth something."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_013",
+      "weight": 11,
+      "min_level": 20,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Father taught me to make malasadas. Not the recipe\u2014anyone can follow a recipe. He taught me how to feel when the oil is ready without a thermometer, how the dough should resist your fingers, when to flip them so the centers stay light."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "He said cooking was applied chemistry with immediate feedback. 'If you're wrong, you taste it. If you're right, everyone smiles.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Mine still come out lopsided sometimes. But when I bring them to the lab, Professor Burnet always takes two."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think Father would have liked that. The sharing part, I mean. Not the lopsidedness."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_014",
+      "weight": 12,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Before the Ultra Wormhole work, Father studied Pok\u00e9mon migration patterns. He tracked a group of Mantyke that traveled between Alola and Kanto every year."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "He tagged them with tiny, harmless markers and waited. For years. Most researchers would have published preliminary data and moved on."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But he wanted to understand the *why*, not just the *where*. What cues they followed. How they taught the route to their offspring."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "admiration"
+          },
+          "speaker": "lillie",
+          "dialogue": "That patience... I try to bring it to my Z-Crystal research. Some days I succeed better than others."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_015",
+      "weight": 10,
+      "min_level": 19,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Father had a theory that Z-Crystals weren't just tools for battle\u2014that they were keys to something older. A language Pok\u00e9mon and humans once shared."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "He never published it. Said the evidence was too fragmentary, too speculative. But his private notes... they're extensive."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been comparing his hypotheses with the resonance data from the Altar of the Sunne. Some of his intuitive leaps align with patterns we're only now able to measure."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "excitement"
+          },
+          "speaker": "lillie",
+          "dialogue": "It feels like collaborating across time. Like he left breadcrumbs for me to follow."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_016",
+      "weight": 11,
+      "min_level": 20,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder what Father would make of... us. Of me, now. The researcher, the sister, the person standing here."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not in a grand sense. Just\u2014would he have liked the tea I drink? Would he have laughed at the same terrible puns Professor Kukui tells?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Would he have seen the parts of Mother in me that I fight against, and the parts I'm grateful for?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think he'd have asked me questions. Listened to the answers. And then made malasadas while we talked about whatever came next."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_017",
+      "weight": 9,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Father once rescued a wounded Wingull on the lab's landing pad. Spent three weeks rehabilitating it in a modified incubator he built from spare parts."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "When it was ready, he didn't just release it. He took it to the highest point on the island and waited until it caught the thermal currents."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion said it was sentimentality masquerading as science. But I watched Father's face when that Wingull caught the updraft and rose."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "He looked like a child seeing snow for the first time. Pure, uncomplicated wonder. That's the Father I choose to remember."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_001",
+      "weight": 10,
+      "min_level": 19,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Father's research notes were always meticulous. Even his margin annotations followed a consistent system\u2014cross-references in blue ink, speculative hypotheses in pencil, confirmed findings in black."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet once remarked that his organizational method alone would have merited publication. She wasn't exaggerating."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been digitizing his field journals from the Aether archives. The handwriting becomes more compressed after the Ultra Wormhole research intensified, as though he was trying to record everything before something interrupted him."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_002",
+      "weight": 12,
+      "min_level": 19,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember he used to bring me smooth stones from the beaches near the lab. Not gems or anything valuable\u2014just ordinary stones worn smooth by the tide."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "He'd say each one held a story about the currents that shaped it, if you knew how to read the patterns. Gladion thought it was foolish sentimentality. I think he understood better than either of us."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I still have them in a wooden box on my desk. Twenty-three stones. I counted them again last week."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_003",
+      "weight": 15,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Mother's obsession with Ultra Beasts didn't begin with Nihilego's venom. It began the night Father disappeared."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "The official report called it a lab accident\u2014an unstable wormhole collapse during a solo observation. But Mother never accepted that. She became convinced he had been *taken* somewhere, that Ultra Space held the answer to bringing him back."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "In a way, she wasn't wrong about the connection. She was wrong about what it would cost to pursue it. And wrong about who would pay the price."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_004",
+      "weight": 13,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion has Father's old Z-Ring. He never wears it\u2014keeps it in a drawer in his room at the Aether Foundation, wrapped in the cloth Mother gave him for his birthday one year."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "He told me once that wearing it would feel like pretending Father's absence was something that could be filled by an object. As though the ring could substitute for the person."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I didn't understand at the time. Now I think he was protecting himself from the same hope that consumed Mother. Hope can be... corrosive, when it has nowhere to go."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_005",
+      "weight": 11,
+      "min_level": 20,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I dream about him. Not the dramatic scenarios\u2014Ultra Wormholes, Legendary Pok\u00e9mon, the research that consumed his final years."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "Just ordinary moments. Him reading at the kitchen table while Mother graded papers. The sound of his pen scratching against paper. The way he'd look up and smile when Gladion and I argued over who got the last malasada."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Those dreams hurt more than the nightmares. The nightmares at least have monsters I can name. The ordinary ones remind me of what we lost before any of the extraordinary things happened."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mohn_006",
+      "weight": 9,
+      "min_level": 20,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Father had a terrible habit of leaving half-finished cups of tea everywhere. The lab, his office, the living room, even the greenhouse once."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mother used to leave passive-aggressive notes on them. 'Mohn, this has been here since Tuesday.' 'Mohn, the mold is developing its own ecosystem.' He'd laugh and drink them anyway."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I found one of his mugs in the archives last month. Still had the tea stain at the bottom. I almost left it there\u2014seemed wrong to disturb it. But then I thought he'd probably want it clean for the next cup he never got to finish."
+        }
+      ]
+    }
+  ]
+}

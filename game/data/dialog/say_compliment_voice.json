@@ -1,0 +1,225 @@
+{
+  "pool_id": "say_compliment_voice",
+  "responses": [
+    {
+      "id": "say_compliment_voice_001",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "My voice? That's... a little unexpected. Thank you, though. I've never really thought about it one way or another."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose I've been told I speak politely. It's just how I was raised, I think."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_voice_002",
+      "weight": 12,
+      "min_level": 3,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh? What about it do you like, exactly? The tone? The way I phrase things?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm genuinely curious. It's not something people usually comment on."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_voice_003",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "That's... very kind of you to say. I feel a bit silly being complimented on something so ordinary."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I appreciate it. Truly."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_voice_004",
+      "weight": 8,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You have a habit of noticing the strangest things, you know that?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining. It's... nice. Being noticed."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_voice_005",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "I used to be much quieter. Hardly spoke at all, really."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It took a long time to feel comfortable using my voice. Hearing you say something like that... it means more than you might think."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_voice_006",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Careful. Keep saying things like that and I might start reading you my research notes just so you can listen longer."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They're terribly dry, by the way. Z-Crystal lattice structures don't exactly make for thrilling bedtime stories."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_voice_007",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder if you realize how grounding your voice is, too."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When things feel overwhelming\u2014research deadlines, family things, whatever\u2014it helps. Just... hearing you."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_voice_008",
+      "weight": 6,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "There was a time I didn't think I had a voice worth hearing. Not really."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You were one of the first people who made me feel like what I had to say mattered. I haven't forgotten that."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_voice_009",
+      "weight": 5,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "Is that so? Well, if you like my voice this much..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose I could read you that paper on Z-Power resonance frequencies after all. You did ask so nicely."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_voice_010",
+      "weight": 5,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. For saying it, and for meaning it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's easy to forget, sometimes, that the small things you say can stay with someone for a long time. This is one of those things."
+        }
+      ]
+    }
+  ]
+}

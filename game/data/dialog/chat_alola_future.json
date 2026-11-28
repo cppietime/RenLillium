@@ -1,0 +1,343 @@
+{
+  "pool_id": "chat_alola_future",
+  "responses": [
+    {
+      "id": "chat_alola_future_001",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Have you noticed how much busier the ferry routes have gotten lately? I was at the Heahea docks last week and there were tour groups lined up before sunrise."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's good for the local economy, certainly. The malasada shops in Malie City have never been busier."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I do wonder sometimes whether we're prepared for what that kind of growth means for the Pok\u00e9mon habitats along the coastlines."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_002",
+      "weight": 12,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui was telling me about a proposal to expand the research station on Poni Island. Something about monitoring the Canyon's ecosystem more closely."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He gets so animated when he talks about it. You'd think he was describing a championship battle rather than a grant application."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Still, it would be valuable work. There's so much we don't understand about how the island's unique geology affects Pok\u00e9mon behavior."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_003",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I was walking through Route 8 the other day and saw a family of Drifloon teaching their young ones to ride the thermal currents."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It reminded me of when we first traveled that path together. The landscape hasn't changed, but I see it differently now."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose that's what growing up means. The islands stay the same, but you stop simply passing through them and start really seeing them."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_004",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a community meeting in Iki Town next week about the new visitor center they're planning near the Ruins of Conflict."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Some residents are worried about increased foot traffic disturbing the Tapu's traditional spaces. Others say the education opportunities outweigh the risks."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm not sure where I stand yet. Preservation and accessibility don't always sit comfortably together."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_005",
+      "weight": 9,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet and I were discussing the coral restoration project off Akala's coast yesterday."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The recovery has been remarkable since the conservation zones were established. Corsola colonies are returning to areas that were barren five years ago."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's one of the few environmental stories that feels genuinely hopeful. Patient work, consistent policy, and time can actually heal things."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_006",
+      "weight": 11,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you ever think about what Alola might look like in twenty years? Not just the buildings or the tourism numbers, but the spirit of the place?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I hope the festivals still feel like community gatherings rather than performances for visitors. The Akala lantern festival last year had more tour groups than locals in some sections."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But then I see children learning the traditional chants from their grandparents at the community center, and I think... maybe the important things are more resilient than I give them credit for."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_007",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Z-Crystal research has some interesting implications for sustainable energy, actually. Not the battle applications \u2014 the energy storage properties."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If we could adapt the crystalline lattice structure for civilian use... remote communities on the smaller islands could have reliable power without diesel generators."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's still theoretical. Years of work away. But it's the kind of research that makes me feel like I'm contributing to something beyond academic curiosity."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_008",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion and I were talking about the Aether Foundation's role in conservation lately. He's more skeptical than I am about their current leadership."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But he also funded that habitat corridor project on Ula'ula without telling anyone it was him. I only found out because Wicke mentioned it in passing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "People are complicated. Organizations even more so. I'm learning to judge by outcomes rather than assumptions."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_009",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about applying for that joint research fellowship with the Kalos institute. Professor Sycamore's team does fascinating work on mega evolution energy signatures."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It would mean spending six months away. The longest I'd be gone since Kanto."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I haven't decided yet. The work here matters too. But sometimes I think growth requires stepping out of the familiar, even when the familiar is exactly where you want to be."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_010",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know what I miss sometimes? The simplicity of just... walking. No research objectives, no data collection, no mental cataloging of every Pok\u00e9mon behavior I observe."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Just the rhythm of footsteps on a trail and whatever conversation happens to unfold."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We should do that more often. Pick a route we haven't visited in ages and see what's changed. No agenda."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_011",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Melemele Meadow preservation society sent me their annual report. They've documented three new Cutiefly pollination patterns since the pesticide restrictions took effect."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's such a small thing in the grand scheme. A meadow. Some insects. A local ordinance."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But it's also everything. Proof that when communities choose to protect something, the effects ripple outward in ways you can't always predict."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_012",
+      "weight": 8,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Hau invited me to the Big Wave Beach cleanup next month. He's organizing it with the Kahuna's office now \u2014 official capacity and everything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He takes the responsibility seriously, even if he jokes through the planning meetings. \"Chief of Sand Removal Operations\" was his proposed title."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's good to see him growing into his role. We all found our paths eventually, didn't we?"
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_013",
+      "weight": 9,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I lie awake thinking about Necrozma. Not the research questions \u2014 the sheer scale of what we don't know."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A being that consumes light itself, dormant for ages, connected to the very phenomenon I study every day. And we have... fragments. Hypotheses. Beautiful mathematics describing shadows."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's humbling. And strangely comforting, too. There will always be mysteries larger than our certainty. That means there will always be work worth doing."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_014",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I was going through old field notes from our island challenge the other day. The ones I kept in that battered notebook."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My handwriting was so cramped. Like I was trying to make myself smaller on the page. And every entry about you was... carefully measured. Calculated."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I write in the margins of research papers and leave sticky notes on the refrigerator. \"Pick up malasadas.\" \"Meeting at 3.\" \"Love you.\" Simple things. Honest things."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Alola's future matters. But this \u2014 us, here, ordinary \u2014 this matters too."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_future_015",
+      "weight": 8,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The kahunas are discussing a formal inter-island conservation council. Regular meetings, shared resources, coordinated policy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's been proposed before. Never quite materialized. But this time feels different. The younger kahunas have grown up seeing what fragmentation costs."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I offered to provide research support. Data synthesis, mostly. Unpaid. They accepted without hesitation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not a grand legacy. Just... showing up. Doing the work. Believing that Alola's future is built in the quiet rooms where decisions get made."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "pool_id": "chat_pokemon_polteageist",
+  "responses": [
+    {
+      "id": "chat_pokemon_polteageist_001",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Polteageist is one of the more unusual Pok\u00e9mon on my team. It evolved from a Sinistea I found in an antique shop in Stow-on-Side."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The shopkeeper insisted it was just a very old teacup, but I could sense something... watching me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When I brought it home and gave it a proper tea set, it evolved almost immediately."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_polteageist_002",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sinistea and Polteageist are fascinating from a biological perspective. They're essentially animated tea that inhabits ceramic vessels."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The vessel matters enormously. A Sinistea in a cracked cup behaves differently from one in a pristine antique."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been documenting how the quality of the ceramic affects their development. It's a rare example of a Pok\u00e9mon whose 'body' is technically manufactured."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_polteageist_003",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You've probably heard about the forged and authentic forms. It's quite the topic among collectors."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My Polteageist is an authentic form \u2014 the stamp on the bottom of its cup is genuine."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The forged ones are far more common. Some unscrupulous sellers even try to pass them off as the real thing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose it's fitting that a Pok\u00e9mon based on tea would have its own authentication issues."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_polteageist_004",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Polteageist has a surprisingly distinct personality for something that lives in a teacup."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's quite particular about brewing temperatures. If the water is even a few degrees off, it refuses to come out."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And it has strong opinions on tea blends. I once tried a herbal infusion and it sulked for three days."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I never expected to be negotiating with my own Pok\u00e9mon about steeping times."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_polteageist_005",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet and I have been studying the chemical composition of Polteageist's tea."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not ordinary tea \u2014 the compounds shift depending on the Pok\u00e9mon's emotional state and health."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When Polteageist is content, the tea has a remarkable calming effect. When it's distressed... well, let's just say I've learned to read the signs."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a unique intersection of Pok\u00e9mon biology and chemistry. I'm hoping to publish a paper on it eventually."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_polteageist_006",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "There was a night early on when Polteageist wouldn't settle. Its tea kept turning bitter no matter what I tried."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I stayed up with it for hours, trying different cups, different temperatures, different blends."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Turned out the cup had a hairline fracture I couldn't see. Once I found it a replacement, it was fine by morning."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It reminded me that caring for Pok\u00e9mon sometimes means noticing the smallest details."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_polteageist_007",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Polteageist has an odd friendship with Nebby. Well, Solgaleo now, but the dynamic is the same."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A massive legendary Pok\u00e9mon and a ghost in a teacup. They share afternoon tea sometimes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Solgaleo is incredibly gentle with it \u2014 lets Polteageist perch on its mane while they drink."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I never would have predicted that particular friendship, but it's rather sweet."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_polteageist_008",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think Polteageist chose that particular cup because it reminded me of home."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The pattern is similar to the tea set my mother used for formal occasions. Not the same, but... familiar."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange how a Pok\u00e9mon can pick up on something like that without ever being told."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Or maybe I'm reading too much into it. It is just a teacup, after all."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_polteageist_009",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Polteageist has developed a habit of offering you tea before me when we're all together."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's quite deliberate about it too \u2014 brews a fresh cup, presents it to you with a little flourish."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm not jealous, exactly. Just... observant. My own Pok\u00e9mon showing preference for my partner."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose it could be worse. At least it's not stealing your hat."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_polteageist_010",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Having a Ghost-type partner has taught me things I didn't expect."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Polteageist doesn't have a heartbeat or breath in the traditional sense. Its warmth comes from the tea inside."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But it feels joy, frustration, affection \u2014 all the same things. Just expressed differently."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a reminder that life takes so many forms. And that caring for someone means learning their language, whatever it may be."
+        }
+      ]
+    }
+  ]
+}

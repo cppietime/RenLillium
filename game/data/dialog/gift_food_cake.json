@@ -1,0 +1,113 @@
+{
+  "pool_id": "gift_food_cake",
+  "responses": [
+    {
+      "id": "gift_food_cake_001",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, thank you! That's very thoughtful of you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I haven't had cake in quite a while. Research keeps me busy enough that I don't often think to treat myself."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "What kind is it? It smells wonderful."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_cake_002",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Cake! You really do know the way to a researcher's heart."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet always says sugar helps the thinking process. I'm inclined to agree with her."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose I should share a piece with Nebby if he's around. He has a terrible sweet tooth."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. This really does make the afternoon better."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_cake_003",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You didn't have to bring me anything, but I'm glad you did."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's been one of those days where the Z-Crystal data just won't cooperate. A break with something sweet is exactly what I needed."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sit with me for a bit? I'd like the company while I eat this."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_cake_004",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mm. You're spoiling me, you know."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining. It's... nice. Being thought of like this."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Save me a forkful? I'd rather share it with you than eat the whole thing alone."
+        }
+      ]
+    }
+  ]
+}

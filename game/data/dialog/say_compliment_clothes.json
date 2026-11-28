@@ -1,0 +1,284 @@
+{
+  "pool_id": "say_compliment_clothes",
+  "responses": [
+    {
+      "id": "say_compliment_clothes_001",
+      "weight": 15,
+      "min_level": 9,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Oh, thank you. That's very kind of you to say."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I wasn't sure about this combination when I put it together this morning, so it's nice to hear it works."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_clothes_002",
+      "weight": 12,
+      "min_level": 9,
+      "max_level": 14,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "has_sundress",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "You like the sundress? I've had it for a while, but I don't wear it as often as I probably should."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's comfortable for walking around the lab or the island paths. Practical, but still... nice, I suppose."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_clothes_003",
+      "weight": 14,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. I try to keep things practical for research work, but I don't want to look like I've forgotten how to dress like a person."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet once told me that presentation matters even in a lab. I think she was mostly teasing, but the habit stuck."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_clothes_004",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 16,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "has_purple_dress",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "The purple dress... that was a gift, actually. For our anniversary."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember you picked it out yourself. You said the color reminded you of Nebby's nebula form."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's one of my favorites. Not just because it's lovely, but because you chose it."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_clothes_005",
+      "weight": 11,
+      "min_level": 12,
+      "max_level": 17,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "has_kimono",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "The kimono? That was... an experience. Gladion helped me pick it out during a festival last year."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He complained the entire time, but he has surprisingly good taste. Don't tell him I said that."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not something I'd wear every day, but for special occasions... it feels right."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_clothes_006",
+      "weight": 13,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're very observant today. Is there something specific you liked, or are you just being thorough?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining. It's... nice. Being noticed."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Even if it is just my cardigan."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_clothes_007",
+      "weight": 9,
+      "min_level": 14,
+      "max_level": 19,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "has_swimsuit",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "The swimsuit... w-well, yes. That was for the beach outing with Hau and the others."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I spent far too long deciding on it. Gladion said I overthink everything. He's not wrong."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But... I'm glad you liked it. That makes the overthinking feel worth it."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_clothes_008",
+      "weight": 7,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "has_wedding",
+          "value": true
+        },
+        {
+          "type": "flag",
+          "flag": "married",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "That dress holds... a lot of memories. The most important day of my life, really."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I still can't believe we're here. Married. Building a life together in Alola."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you for choosing me. Every day, still choosing me."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_clothes_009",
+      "weight": 11,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, you've complimented my clothes enough times that I'm starting to wonder if you have a mental catalog."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"Lillie, 14th of Third Month: wore blue cardigan. Very soft. 9/10.\""
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Should I be flattered or concerned about your attention to detail?"
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_clothes_010",
+      "weight": 8,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "It means more than you probably realize. Not just the compliment, but that you notice."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There was a time I dressed to disappear. To not draw attention. To be... smaller."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I dress for myself. And for you. Because I want to share that person with you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "So thank you. For seeing me."
+        }
+      ]
+    }
+  ]
+}

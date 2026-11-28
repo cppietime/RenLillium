@@ -1,0 +1,665 @@
+{
+  "pool_id": "chat_alola_island_life",
+  "responses": [
+    {
+      "id": "chat_alola_island_life_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The mornings here are really something special. I wake up to the sound of Wingull calling outside my window, and the light through the palm fronds is so gentle."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It took me a while to get used to it after Kanto. The rhythm of the day is just... different here. Slower, in a good way."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you have a favorite time of day on the islands?"
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been trying to learn more about traditional Alolan cooking lately. The way they use local ingredients like breadfruit and coconut in everything is fascinating."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet gave me a recipe for poi that's been in her family for generations. I'm... a little nervous to attempt it, honestly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Cooking wasn't exactly something I had much practice with growing up."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_003",
+      "weight": 8,
+      "min_level": 2,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The way communities here organize around the island kahunas and trial captains is interesting. It's not just about Pok\u00e9mon battles\u2014it's a whole social structure."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Each island has its own character, too. Melemele feels so lively and welcoming, while Poni has this quiet gravity to it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose you know that better than anyone, having completed the island challenge."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_004",
+      "weight": 9,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I love how the markets here spill right out onto the streets. The one in Konikoni City especially\u2014there's always something new to see."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Last week I found a vendor selling dried starters from Hoenn. Little Torchic and Mudkip shapes. They were adorable."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I bought a few for the lab. Professor Kukui pretended not to notice, but I saw him snacking on one later."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_005",
+      "weight": 7,
+      "min_level": 3,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The ferry routes between islands are such a practical part of daily life here. I take the Melemele-Akala route most weeks for research meetings."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's something peaceful about watching the water from the deck. Sometimes a pod of Wailmer will surface alongside the boat."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It reminds me that even ordinary travel can be an encounter with Pok\u00e9mon in Alola."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_006",
+      "weight": 8,
+      "min_level": 4,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been attending the festivals at the Hano Grand Resort more regularly since I came back. The fire dancing during the Wela Volcano Festival was incredible."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a depth to the traditions here that I didn't fully appreciate during the island challenge. I was too focused on... other things."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I find myself wanting to understand the stories behind each celebration."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_007",
+      "weight": 6,
+      "min_level": 5,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I still catch myself comparing things to Kanto. The seasons there are so distinct\u2014here it's more like a long, gentle summer with subtle shifts."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I missed the cherry blossoms at first. But then I saw the first bloom of the Alolan blossom trees near the Altar of the Sunne, and..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was different, but just as beautiful in its own way. Home isn't about sameness, I suppose."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_008",
+      "weight": 9,
+      "min_level": 2,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Pok\u00e9mon Center on each island has its own personality, did you notice? The one on Ula'ula has that wonderful little caf\u00e9 attached."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I go there sometimes when I need a change of scenery for writing up field notes. The malasadas are dangerously good, though."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've developed a system. One malasada per completed report section. It's... moderately effective."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_009",
+      "weight": 7,
+      "min_level": 6,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion and I were talking about this recently\u2014how the trial system teaches responsibility alongside battling skill."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You don't just prove you're strong. You prove you understand the island, its Pok\u00e9mon, and your place in that relationship."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a philosophy that extends beyond the trials, really. The way people here approach conservation, research, even tourism."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_010",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've started keeping a small garden behind the lab. Nothing ambitious\u2014just some herbs and a few berry bushes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Watching things grow here is... different. The soil, the rain, the sunlight\u2014they all have their own character."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a small thing, but it makes me feel more rooted. Like I'm actually *living* here, not just staying."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_011",
+      "weight": 6,
+      "min_level": 7,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The relationship between the guardian deities and the islands is something I've been researching more deeply lately."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not just from a Z-Crystal perspective, but culturally. The way Tapu Koko, Tapu Lele, Tapu Bulu, and Tapu Fini are woven into daily life..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Offerings at the ruins, festivals tied to their movements, even the way people speak about luck and protection. It's a living theology."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_012",
+      "weight": 9,
+      "min_level": 1,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Hau took me to this little shave ice stand in Hau'oli City last week. The kind with the hand-cranked machine and real fruit syrup."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He ordered the 'Rainbow Special'\u2014every flavor they had. I went with just mango and lilikoi."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We sat on the seawall eating them while the sun set. It was... a perfectly ordinary afternoon. I liked that."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_013",
+      "weight": 7,
+      "min_level": 8,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about how the concept of 'ohana works here. It extends beyond blood family\u2014it's the research community, the trial-goers, the neighbors."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui and Professor Burnet embody that. Their lab feels like a second home to so many people, not just a workplace."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's something I'm still learning how to be part of, after so long keeping to myself."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_014",
+      "weight": 8,
+      "min_level": 4,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The night markets in Malie City are wonderful. Lanterns strung between the buildings, the smell of grilled corn and sweet potato..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a stall run by an elderly woman who makes the most incredible manju. She remembers everyone's usual order."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I go there sometimes when I can't sleep. The walk back along the beach clears my head."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_015",
+      "weight": 6,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a quiet cove on the western side of Melemele I've grown fond of. The tide pools there are full of Corsola and Mareanie."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I bring my field notebook and just... watch. No agenda, no data collection. Just observation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It reminds me why I fell in love with research in the first place. Not the papers or the presentations\u2014just the wonder."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_016",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Alolan Pok\u00e9dex project has been bringing researchers from all over together. Professor Burnet's been coordinating a lot of it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's fascinating seeing how different regional perspectives approach the same Pok\u00e9mon. A Kanto researcher looks at Exeggutor and sees an anomaly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "An Alolan researcher sees a perfectly adapted native species. Context changes everything."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_017",
+      "weight": 8,
+      "min_level": 2,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been learning to surf. Well, *attempting* to surf. Mantine surfing is... a different beast entirely from board surfing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The first time I managed to stay on for more than ten seconds, Professor Kukui cheered so loudly I think they heard him in Heahea City."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm still terrible at the tricks, but there's something freeing about being out on the water like that."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_018",
+      "weight": 6,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about how different my life would be if I'd never left Aether Paradise. If I'd never met you, never gone on the island challenge."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I wouldn't know the smell of rain on hot sand, or the taste of fresh-picked starfruit, or the sound of a festival drum circle at midnight."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Alola gave me a life I didn't know was possible. I'm grateful for that. For all of it."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_019",
+      "weight": 9,
+      "min_level": 1,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The public libraries here are surprisingly lovely. The one in Hau'oli has a whole section on regional variants with original sketches."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I spent an entire afternoon there last month reading about Alolan Raichu's psychic adaptation. The leading theory involves their diet of fluffy pancakes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Which sounds made up, but the pancake connection is genuinely documented. Alola is full of things like that."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_020",
+      "weight": 7,
+      "min_level": 6,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The way the islands handle Pok\u00e9mon rehabilitation is something I admire. The Aether Foundation's conservation work on Ula'ula..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not perfect, and the history is complicated. But seeing injured Pok\u00e9mon recover and return to the wild\u2014it matters."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I volunteer there sometimes when my schedule allows. It keeps me grounded in why I do this work."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_021",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've noticed something about the rain here. It doesn't feel like an interruption\u2014it feels like part of the conversation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "People don't rush for cover the same way. They just... adjust. Pull up a hood, move under an awning, keep talking."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a small thing, but it says something about how life flows here. You work *with* the environment, not against it."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_022",
+      "weight": 6,
+      "min_level": 9,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion and I have a standing lunch date at the Konikoni City restaurant every other Thursday. It's become a tradition."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We don't talk about anything heavy usually. Just... life. Work. The strange thing a colleague said. A new recipe one of us tried."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's nice. Simple. The kind of ordinary sibling relationship I wasn't sure we'd ever have."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_023",
+      "weight": 7,
+      "min_level": 4,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Battle Tree has become quite the international hub. I see trainers from Galar, Paldea, Hisui\u2014regions I've only read about."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They bring their own training philosophies, their regional variants, their stories. The lobby caf\u00e9 is basically a cultural exchange program."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You've probably met more of them than I have, though. Champion privileges and all."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_024",
+      "weight": 8,
+      "min_level": 1,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I love the sound of the language here. The way Hawaiian words are woven into everyday speech\u2014'ohana, mahalo, aloha, pau hana."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm trying to learn properly, not just pick up phrases. Professor Burnet has been helping me with pronunciation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It feels respectful. This is my home now. I should speak its language."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_025",
+      "weight": 6,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a research symposium on Melemele next month. Professor Kukui insisted I present my preliminary findings on Z-Crystal resonance patterns."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm nervous, obviously. But also... excited. A few years ago I couldn't have imagined standing in front of peers and sharing my own work."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Alola gave me the space to become a researcher. Now I get to contribute back."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_026",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The star-gazing here is incredible. Especially from the summit of Mount Lanakila on a clear night."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I went up there with a few colleagues last month. We brought tea and blankets and just... watched. No telescopes, no instruments."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes the most important observations are the ones you make without equipment."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_027",
+      "weight": 8,
+      "min_level": 2,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been experimenting with Alolan ingredients in Kanto recipes. My attempt at curry rice with local sweet potatoes and turmeric was... edible."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The texture was wrong. Too soft. But the flavor combination actually worked."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Cooking is like research, I suppose. Failed experiments still teach you something. And occasionally you get to eat the results."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_028",
+      "weight": 6,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I think about the future differently now. Not as something to survive, but as something to *build*."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A career here. A community. Maybe someday... a family. In this place that's become home."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That's a strange thing to say out loud. But it feels true. Alola makes the future feel possible."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_029",
+      "weight": 9,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The stray Meowth population in Hau'oli has a whole social hierarchy. I've been watching the group near the marina."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's one big Persian who acts like a neighborhood watch captain. He chases off the Murkrow but shares his food with the kittens."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Pok\u00e9mon societies are so much more complex than people give them credit for. Even the 'common' ones."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_island_life_030",
+      "weight": 7,
+      "min_level": 8,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, I never properly thanked you for showing me Alola. Not the trials or the battles\u2014just... the *place*."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The hidden beaches. The best malasada stands. The view from the cliff at sunset. The way you'd point things out like they were secrets."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You made me fall in love with this region before I even knew I could stay. That matters."
+        }
+      ]
+    }
+  ]
+}

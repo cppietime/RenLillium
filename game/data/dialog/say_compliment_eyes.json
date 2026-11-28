@@ -1,0 +1,285 @@
+{
+  "pool_id": "say_compliment_eyes",
+  "responses": [
+    {
+      "id": "say_compliment_eyes_001",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh... thank you. That's... that's very kind of you to say."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've never really thought about my eyes being anything special, but I appreciate the compliment."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_eyes_002",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "My eyes? Well, they're green, if that's what you're asking."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose I got them from my mother's side of the family. Gladion has them too, though his are a slightly different shade."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's funny\u2014people used to say I had my mother's eyes all the time when I was younger. I didn't always know how to feel about that."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_eyes_003",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're staring. Is there something on my face?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Oh, my eyes. Right. You said that already."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. I think. You have a habit of catching me off guard with things like this."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_eyes_004",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "That's a lovely thing to say. Thank you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, when we first met, I could barely make eye contact with anyone. I was always looking down, or away..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It took me a long time to feel comfortable being seen. So hearing you say that... it means more than you might realize."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_eyes_005",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "My eyes? What about them?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They're green. Fairly ordinary, as far as eyes go. No special powers, no hidden depths."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose they've seen quite a lot, haven't they? Ultra Wormholes, Legendary Pok\u00e9mon, a few too many malasada crumbs on your shirt..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You're smiling. That usually means you're about to say something ridiculous."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_eyes_006",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You have a way of noticing things that other people don't."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Or maybe you just say the things other people think but don't voice. Either way..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. For seeing me. Really seeing me."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_eyes_007",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I used to hate having my picture taken. I'd always close my eyes or look away at the last second."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a photo somewhere of me at Aether Paradise\u2014must have been fourteen or fifteen\u2014where I'm deliberately hiding behind Nebby's bag."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I have dozens of photos you've taken where I'm actually looking at the camera. Smiling, even."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Funny how one person's patience can change something like that."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_eyes_008",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a paper I read once about how eye contact activates the same neural pathways in humans and Pok\u00e9mon\u2014trust pathways, essentially."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was about partner Pok\u00e9mon specifically. How sustained eye contact correlates with oxytocin release in both trainer and Pok\u00e9mon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember thinking it was a bit reductive at the time. Reducing something that feels meaningful to simple biochemistry."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But then you look at me like that, and I think... maybe there's something to it after all."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_eyes_009",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "admiration"
+          },
+          "speaker": "lillie",
+          "dialogue": "Your eyes are brown, did you know that? Warm brown, like... like the sand at Hano Beach in the late afternoon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've spent years noticing details for my research. Cataloging, measuring, recording."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But the things I remember about you aren't in any of my field notes. They're just... known."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "So thank you. For the compliment. And for letting me notice you back."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_eyes_010",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embrace"
+          },
+          "speaker": "lillie",
+          "dialogue": "Come here."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When you say things like that, I want to memorize the moment. The light through the window. The expression on your face. The way my chest feels a little too full for words."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I used to write letters to you in Kanto. Pages and pages, trying to capture everything I couldn't say in person."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now you're here. And you tell me my eyes are beautiful like it's the simplest thing in the world."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It is simple, isn't it? Being here. With you."
+        }
+      ]
+    }
+  ]
+}

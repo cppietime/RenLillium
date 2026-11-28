@@ -1,0 +1,109 @@
+{
+  "pool_id": "gift_food_tea",
+  "responses": [
+    {
+      "id": "gift_food_tea_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, thank you. That's very kind of you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been meaning to take a break from my notes anyway. This is perfect timing."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_tea_002",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "You remembered I like tea. That's... surprisingly thoughtful."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Most people assume I'd want coffee for late research nights, but tea helps me focus without the jitters."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. I'll enjoy this while I finish comparing these Z-Crystal resonance readings."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_tea_003",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Tea? You're spoiling me. I might start expecting this every afternoon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though knowing you, you'd probably bring it anyway, whether I asked or not."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sit with me for a bit? I could use the company while I drink it."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_tea_004",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know exactly what I need after a long morning of failed calibration attempts."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "This blend... it's the one from that little shop in Hau'oli, isn't it? The one we found together last spring."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You remembered. Even after all this time."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. For this, and for... everything else, too."
+        }
+      ]
+    }
+  ]
+}

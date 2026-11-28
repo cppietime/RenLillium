@@ -1,0 +1,287 @@
+{
+  "pool_id": "say_phrases_hello",
+  "responses": [
+    {
+      "id": "say_phrases_hello_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 4,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hello. It's nice to see you."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Have you been keeping well?"
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_hello_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, hello there."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I wasn't expecting to run into you today. Is there something you needed?"
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_hello_003",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Well, hello."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You have a habit of appearing right when I'm in the middle of something, don't you?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining."
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_hello_004",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hey."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Good timing, actually. I was just about to take a break from my notes."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "What brings you by?"
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_hello_005",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hello."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "You look like you've had a long day."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "Would you like to sit for a while? I can make tea."
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_hello_006",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hey."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm glad you're here. I was hoping we'd cross paths today."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "How have things been?"
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_hello_007",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embrace"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hello."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Come here for a moment?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've missed you, even if it's only been a few hours."
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_hello_008",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, it's you."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I suppose I should say hello, since you've gone to the trouble of walking over."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hello, then. Now, what did you actually want?"
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_hello_009",
+      "weight": 15,
+      "min_level": 1,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hi!"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Good to see you. How's your day going?"
+        }
+      ]
+    }
+  ]
+}

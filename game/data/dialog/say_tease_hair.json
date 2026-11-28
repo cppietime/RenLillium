@@ -1,0 +1,253 @@
+{
+  "pool_id": "say_tease_hair",
+  "responses": [
+    {
+      "id": "say_tease_hair_001",
+      "weight": 12,
+      "min_level": 7,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Wh-What? Is something wrong with my hair? I... I brushed it this morning, I'm certain of it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You're just saying that to fluster me, aren't you?"
+        }
+      ]
+    },
+    {
+      "id": "say_tease_hair_002",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "Honestly, you're impossible. My hair is perfectly fine."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If you keep tugging at it like that, it's actually going to become a mess."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_hair_003",
+      "weight": 11,
+      "min_level": 8,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh? And what exactly is so entertaining about my hair today?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Is there a leaf stuck in it? A stray curl? Do tell."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_hair_004",
+      "weight": 9,
+      "min_level": 9,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, for someone who spends half his time with his hat backwards, you have a lot of opinions about my hair."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Perhaps I should start commenting on yours in return."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_hair_005",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Is this your way of telling me I should try a different style?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've considered cutting it shorter, actually. Less trouble during fieldwork."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But then you'd have nothing to tease me about, and where would the fun in that be?"
+        }
+      ]
+    },
+    {
+      "id": "say_tease_hair_006",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mm, keep running your fingers through it like that and I might not want to let you stop."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose I should pretend to protest for the sake of appearances."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_hair_007",
+      "weight": 9,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're impossible. Absolutely impossible."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Here I am trying to discuss Z-Crystal resonance patterns, and all you can focus on is whether my hair looks 'especially soft today.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "For the record, I used a new conditioner. It *is* softer. Happy now?"
+        }
+      ]
+    },
+    {
+      "id": "say_tease_hair_008",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You've been fidgeting with the ends of my hair for the last five minutes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Is something on your mind, or are you just... grounding yourself?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Either way, I don't mind. Not at all."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_hair_009",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "My mother used to brush my hair every night when I was small."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She'd hum something under her breath. I never learned the tune."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange... the things you remember when someone plays with your hair."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. For this, I mean. For being gentle."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_hair_010",
+      "weight": 6,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I used to be so self-conscious about my hair."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Too blonde. Too long. Too much like hers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But you've never once made me feel like I needed to change it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You just... like it. Like *me*. And that's enough."
+        }
+      ]
+    }
+  ]
+}

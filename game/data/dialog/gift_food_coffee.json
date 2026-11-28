@@ -1,0 +1,113 @@
+{
+  "pool_id": "gift_food_coffee",
+  "responses": [
+    {
+      "id": "gift_food_coffee_001",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, thank you! That's very thoughtful of you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was just about to make a cup myself, actually. Professor Burnet and I have been going over some Z-Crystal resonance data until rather late."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "This will help more than you know. I appreciate it."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_coffee_002",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Coffee? You're a lifesaver. I've been staring at the same spectral analysis charts for three hours."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's something about the way the light refracts through a Z-Crystal at certain angles that just... refuses to make sense today."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A break and a warm drink might be exactly what I needed to look at it with fresh eyes. Thank you."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_coffee_003",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I'm starting to think you have a sixth sense for when I'm about to fall asleep at my desk."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui caught me dozing over a stack of field reports last week. He just smiled and said something about 'building character.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm not sure character is what I need at two in the morning, but this coffee certainly is. Thank you."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_coffee_004",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You remembered I prefer it with just a little milk, no sugar."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a small thing, but... it means a lot that you notice. That you remember."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I have a thermos on my desk from the last time you brought me one. I kept it because the lid has a little dent from when Nebby knocked it over."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Silly, I know. But it makes the long research nights feel a little less lonely."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "pool_id": "gift_trinkets_ring",
+  "responses": [
+    {
+      "id": "gift_trinkets_ring_001",
+      "weight": 10,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "surprise"
+          },
+          "speaker": "elio",
+          "dialogue": "Lillie's breath catches in her throat. Her hands rise instinctively to cover her mouth, eyes widening as they settle on the small velvet box in your palm."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh... Elio. You\u2014 I didn't... I never imagined..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "elio",
+          "dialogue": "Tears well in her eyes, spilling over before she can stop them. She doesn't try to hide them, letting them trace paths down her cheeks as she steps closer, one hand finding yours."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Yes. Yes, of course. A thousand times, yes."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embrace"
+          },
+          "speaker": "elio",
+          "dialogue": "She presses her forehead against yours, laughing softly through her tears, the sound wet and wonderfully alive."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. For this. For everything. For being the person who made me believe I could have a future this beautiful."
+        }
+      ]
+    }
+  ]
+}

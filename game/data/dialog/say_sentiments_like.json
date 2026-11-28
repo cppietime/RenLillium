@@ -1,0 +1,265 @@
+{
+  "pool_id": "say_sentiments_like",
+  "responses": [
+    {
+      "id": "say_sentiments_like_001",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh... well, that's... that's very direct of you. Not that I'm complaining! I just... wasn't expecting you to say it quite like that."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I like you too, Elio. Very much. It's just... sometimes I still get a little flustered when you put it into words so plainly."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_like_002",
+      "weight": 9,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Is that so? And here I thought you were going to tell me something about your research at the Battle Tree."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm glad, though. Truly. It's... nice to hear you say it out loud sometimes, even if I already know."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_like_003",
+      "weight": 11,
+      "min_level": 7,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I like you too. I've liked you for a long time now, since well before we figured out what to call any of this."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's strange, isn't it? How something that felt so complicated back then feels so simple now."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_like_004",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you for saying that. Especially on days when my research isn't going well, or I'm overthinking something ridiculous..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Knowing you feel that way makes everything feel a little more manageable. Even the Z-Crystal data that refuses to make sense."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_like_005",
+      "weight": 9,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh? Just *like*? I was rather hoping for something a bit stronger than that after all this time."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm teasing. Mostly. ...Alright, entirely. I like you too, Elio. Very, very much."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_like_006",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I've been thinking about this lately. How we used to communicate through letters and holographic calls, carefully choosing every word..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "And now you can just walk into the lab and tell me you like me while I'm staring at a spectrometer reading. I think I prefer this version."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_like_007",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's funny. For the longest time, I was so afraid of being a burden to people. Of asking for too much."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "And here you are, telling me you like me like it's the most natural thing in the world. Like it's... obvious. I think I needed to hear that more than I realized."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_like_008",
+      "weight": 9,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I like you too. ...Though I should warn you, I've been told I'm rather stubborn about my research schedule."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "And I have opinions about malasada flavors that I refuse to compromise on. Just so you know what you're signing up for."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_like_009",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "admiration"
+          },
+          "speaker": "lillie",
+          "dialogue": "I like you, Elio. Not just for the big things \u2014 the island challenge, Nebby, everything we've been through."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "But for the small things too. How you make tea when I'm working late. How you listen to me ramble about crystal lattice structures. How you're just... *here*. That matters more than I can say."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_like_010",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I like you. And I think... I think I've stopped waiting for something to go wrong."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not that I expect things to be perfect. They won't be. But I trust us to figure it out together. That's a feeling I never had before you."
+        }
+      ]
+    }
+  ]
+}

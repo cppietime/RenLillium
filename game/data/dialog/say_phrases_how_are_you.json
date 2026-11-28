@@ -1,0 +1,235 @@
+{
+  "pool_id": "say_phrases_how_are_you",
+  "responses": [
+    {
+      "id": "say_phrases_how_are_you_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 4,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm doing well, thank you for asking. My research has been keeping me busy lately, but it's good work."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "How about you? Have you been keeping well?"
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_how_are_you_002",
+      "weight": 12,
+      "min_level": 2,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Oh, I'm fine! Professor Burnet gave me some new data on Z-Crystal resonance patterns to review, so I've been occupied with that."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's fascinating, really. The way the crystals respond to different wavelengths..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I'm rambling. I'm doing well. How are things with you?"
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_how_are_you_003",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Well, I had a bit of a long morning. Nebby decided the research papers on my desk made an excellent nap spot."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "He's gotten so large that moving him is... a production. But he looked so peaceful that I just worked around him."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Aside from that, everything's going smoothly. How about yourself?"
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_how_are_you_004",
+      "weight": 15,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Good, good. I finished that analysis on the Tapu Koko feather sample earlier, so I'm feeling accomplished."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's the small victories, isn't it? Professor Kukui brought malasadas to the lab this afternoon too, so that certainly didn't hurt."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I hope your day's been treating you well."
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_how_are_you_005",
+      "weight": 12,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Honestly? A little tired. I was up late comparing the new Z-Crystal lattice measurements with the old datasets."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "But it's the good kind of tired, if that makes sense. The kind that comes from being absorbed in something you care about."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm glad you asked, though. It's nice to pause for a moment."
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_how_are_you_006",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, I was just thinking about you before you walked in."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "Wondering when you'd finally show up so I could take a proper break."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm doing wonderfully now. How are you?"
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_how_are_you_007",
+      "weight": 12,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Same as always, I suppose. Research, paperwork, Nebby shedding on the furniture..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion texted me this morning asking if I'd seen his latest battle strategy notes. He forgets I'm not his personal archive sometimes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But really, things are good. Quiet. Comfortable. How about you?"
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_how_are_you_008",
+      "weight": 8,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange, isn't it? Years ago I could barely answer that question without overthinking it."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "Now I just... I'm doing well. Genuinely. The work is meaningful, the people around me are kind, and I have you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That's more than I ever expected. How are things on your end?"
+        }
+      ]
+    },
+    {
+      "id": "say_phrases_how_are_you_009",
+      "weight": 15,
+      "min_level": 5,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Pretty good! I tried that new tea blend Professor Burnet recommended \u2014 the one with the Alolan mint."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's actually quite nice. Not too bitter, and it doesn't keep me up when I'm reading late."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Small things, right? But they make the day better. How have you been?"
+        }
+      ]
+    }
+  ]
+}

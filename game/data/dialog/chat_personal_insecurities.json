@@ -1,0 +1,445 @@
+{
+  "pool_id": "chat_personal_insecurities",
+  "responses": [
+    {
+      "id": "chat_personal_insecurities_001",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "nervousness"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I still think about the time I forgot to thank Professor Burnet for letting me use her lab equipment. It was such a small thing, but I felt terrible about it for days."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you ever have those moments? Where something minor just... lingers?"
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_002",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I once wore mismatched socks to a research presentation. Nobody noticed, but I spent the entire time convinced everyone was staring at my feet."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's silly, isn't it? The things we let ourselves worry over."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_003",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been wondering... how do you handle regrets? The ones that stay with you, I mean."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you try to fix them, or do you learn to live with them?"
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_004",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "There was a Pok\u00e9mon I couldn't help during my journey. A Pichu that had gotten separated from its mother. I was so focused on my own fears that I hesitated... and by the time I acted, it was gone."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I still think about it. Wonder if I could have done more."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_005",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "remorse"
+          },
+          "speaker": "lillie",
+          "dialogue": "I regret not writing to Gladion more often while I was in Kanto. I told myself he was busy, that he didn't need me checking in... but really, I was afraid of intruding."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We're better at it now. But those months of silence... I wish I'd reached out anyway."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_006",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder if I'm actually good at this research thing, or if I'm just... pretending. The professors are kind, but I can't help comparing my work to theirs."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Does that ever happen to you? Feeling like you're waiting to be found out?"
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_007",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I once bought a cookbook because the cover looked nice. I've made exactly one recipe from it. A very sad omelet."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It sits on my shelf now, judging me. A monument to aspirational cooking."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_008",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "disappointment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I turned down a chance to present at a symposium in Unova last year. I told myself my research wasn't ready... but honestly? I was terrified of speaking in front of that many people."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I still don't know if it was the right choice. Maybe I'll never know."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_009",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "What about you? Is there something you wish you'd done differently? Something that still tugs at you?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You don't have to share if you don't want to. I just... I'd like to understand."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_010",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think regrets are strange. They're proof we cared about something, but they also weigh us down."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Maybe the goal isn't to have no regrets, but to learn something from each one."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_011",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "There are things I said to my mother during the worst of it... things I can't take back. I was hurting, and I wanted her to hurt too."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I don't regret standing up for myself. But I regret the cruelty. Some words don't fade."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_012",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "I almost didn't come back to Alola. Part of me wanted to stay in Kanto where things felt... safer. Where I didn't have to face certain memories."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm glad I returned. But I still wonder what that other version of my life would have looked like."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_013",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "How do you decide when a regret is worth acting on? When to reach out, or apologize, or try again... versus when to let it be?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I overthink it. Always have. I'd value your perspective."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_014",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I used to practice conversations in the mirror. Before meeting new people, before difficult talks... even before our first date."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I still do, sometimes. It feels ridiculous, but it helps me feel prepared."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_015",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "remorse"
+          },
+          "speaker": "lillie",
+          "dialogue": "I regret not telling you sooner. About how I felt. I was so afraid of ruining what we had that I almost lost the chance entirely."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you for waiting. For giving me the space to figure it out."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_016",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder if I'm too cautious. If I've missed opportunities because I wanted everything to be perfect first."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But then I think... maybe that caution is also why I'm still here, doing work I care about."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_017",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I once spent three hours researching which tea kettle to buy. Read reviews, compared specifications, watched demonstration videos."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It whistles too loudly. I still use it. I refuse to admit it was a mistake."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_018",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a part of me that worries I'll become like her. My mother. That the obsession, the tunnel vision... that it's somehow inevitable."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I know it's not rational. I'm not her. But the fear doesn't always listen to reason."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_019",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "relief"
+          },
+          "speaker": "lillie",
+          "dialogue": "Talking like this... it helps. Saying things out loud makes them smaller somehow. Less like monsters under the bed."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you for listening. For not trying to fix everything."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_insecurities_020",
+      "weight": 10,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "My biggest regret? Letting fear make my choices for me. All those years.\n\nBut I'm here now. With you. Doing work that matters.\n\nMaybe that's enough."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "What's yours? The one you'd tell me, if you could only pick one?"
+        }
+      ]
+    }
+  ]
+}

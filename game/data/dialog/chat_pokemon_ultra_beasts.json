@@ -1,0 +1,335 @@
+{
+  "pool_id": "chat_pokemon_ultra_beasts",
+  "responses": [
+    {
+      "id": "chat_pokemon_ultra_beasts_001",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Ultra Beasts... they're not something I like to think about often. But I suppose it's important that we remember what happened."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When they first appeared through the wormholes, the disruption they caused across the islands was unlike anything Alola had ever experienced."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember Professor Kukui and Professor Burnet working around the clock to coordinate the response efforts with the Island Kahunas."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You were right in the middle of it all, weren't you? Helping contain the situation before it could escalate further."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ultra_beasts_002",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been reviewing some of the data Professor Burnet collected during the Ultra Beast incident. The energy signatures from the wormholes are... fascinating, in a disturbing way."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Each Ultra Beast seems to emit a distinct frequency when it passes through. Nihilego's was particularly unstable \u2014 fluctuating between something almost organic and something entirely synthetic."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It makes me wonder if they're truly Pok\u00e9mon at all, or something else entirely that we simply lack the framework to categorize."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Have you ever wondered what they're like in their own world? Ultra Space, I mean. Whether they have societies, or families, or anything we'd recognize."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ultra_beasts_003",
+      "weight": 8,
+      "min_level": 14,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "discomfort"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I still dream about Nihilego. Not the battles \u2014 the way it moved. The way it didn't seem to *move* so much as... unfold."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Its tentacles drifting through the air like it was swimming through something thicker than atmosphere. And that sound it made \u2014 not a cry, exactly. More like a resonance."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Mother used to say it was beautiful. That its translucent bell caught the light like something sacred."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I never saw anything sacred about it. Only something hungry wearing a lovely shape."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ultra_beasts_004",
+      "weight": 9,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "The official reports on the Ultra Beast containment effort are... surprisingly clinical, given what actually happened."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They list property damage, displacement statistics, Pok\u00e9mon injury rates. But they don't mention the sound of a Blissey's cry when a Buzzwole smashed through the Pok\u00e9mon Center wall on Melemele."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Or the way the Trial Captains organized evacuations without being asked. Or how you coordinated with Kahuna Hala to lure a Celesteela away from Iki Town using a controlled Z-Move display."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "History tends to flatten things into numbers. I'm glad I was there to remember the parts they left out."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ultra_beasts_005",
+      "weight": 8,
+      "min_level": 15,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion once told me he hated that he couldn't protect me from Mother's obsession. But the truth is, he *did* protect me \u2014 just not in the way he thinks."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Every time he confronted her about the Ultra Beasts, every time he stole Type: Null and ran, he forced her attention onto himself instead of me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Nihilego was the center of it all. Mother called it 'the child of the stars.' She spoke to it more than she spoke to either of us, near the end."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I don't think she ever realized that the thing she worshipped was slowly poisoning her. Or maybe she did, and simply didn't care."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ultra_beasts_006",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet has a theory that the Ultra Beasts aren't inherently aggressive \u2014 just desperately disoriented."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Imagine being pulled from your native dimension into a world where the physics don't quite work the same way. Your biology, your senses, everything you evolved to understand \u2014 suddenly wrong."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She compares it to a deep-sea fish brought to the surface. The pressure change alone would drive anything mad."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It doesn't excuse the damage they caused. But it does make me wonder if the real tragedy wasn't their arrival, but the fact that no one knew how to send them home."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ultra_beasts_007",
+      "weight": 9,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I never properly thanked you for what you did during the Nihilego incident at Aether Paradise."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not just fighting it. The way you reached for me when the venom took hold of Mother \u2014 you didn't hesitate. You didn't calculate the risk."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was frozen. Gladion was frozen. Even Wicke, who's never frozen in her life, seemed paralyzed by the impossibility of it all."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You were the only one who moved. And because you moved, we all found our feet again."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ultra_beasts_008",
+      "weight": 7,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau asked me last week if I thought a Kartana could cut through his malasada without crumbling the filling."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I told him that Kartana's edge is molecularly thin \u2014 it wouldn't 'cut' so much as separate the atoms. The malasada would essentially fall apart into two perfect halves."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He looked genuinely disappointed. Said he was hoping for a clean slice he could share with his Raichu."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I forget how young he still is at heart. Then he says something like that and I remember \u2014 he's always been better at finding wonder in the terrifying things."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ultra_beasts_009",
+      "weight": 8,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Aether Foundation still receives occasional reports of anomalous energy readings near the old wormhole sites."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Most turn out to be equipment malfunctions or natural electromagnetic fluctuations. But we investigate every single one."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Mother insists on personally reviewing each report, even now. Wicke tries to filter the routine ones, but Lusamine... she doesn't trust anyone else to catch what she might miss."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Part of me thinks she's waiting for Nihilego to return. Another part wonders if she's trying to make sure it never does."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ultra_beasts_010",
+      "weight": 8,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "grief"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a research paper circulating in academic circles proposing that Ultra Beasts and Legendary Pok\u00e9mon share a common ancestral lineage."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The genetic markers they cite are compelling. The way Necrozma's prismatic structure echoes the geometric patterns in Nihilego's bell, or Xurkitree's circuitry."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If it's true, then the distinction we draw between 'our' Pok\u00e9mon and 'theirs' is arbitrary. A matter of which side of a wormhole their ancestors happened to evolve on."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I showed the paper to Gladion. He read it silently, then said: 'Doesn't change what they did to her.' He wasn't wrong. But I wish the science could be just science, sometimes."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_ultra_beasts_011",
+      "weight": 9,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui has been talking about establishing a formal Ultra Wormhole monitoring network across all four islands."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Early detection, rapid response protocols, coordinated evacuation routes \u2014 the practical infrastructure we lacked last time."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He asked me to consult on the Z-Power integration. Using resonant Z-Crystal frequencies to stabilize wormhole boundaries long enough for safe passage or closure."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's the first time I've felt like my research might actually *protect* people, rather than just satisfy curiosity. I think Mother would have approved of that. The protective part, I mean. Not the Z-Crystals."
+        }
+      ]
+    }
+  ]
+}

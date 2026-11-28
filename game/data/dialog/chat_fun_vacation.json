@@ -1,0 +1,690 @@
+{
+  "pool_id": "chat_fun_vacation",
+  "responses": [
+    {
+      "id": "chat_fun_vacation_001",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "If we could go anywhere... I think I'd like to visit the Whirl Islands in Johto. I've read about their unique cave ecosystems and the Lugia legends."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose that's more of a research trip than a vacation, isn't it?"
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_002",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Alola's beaches are lovely, but I've always wondered what the seaside resorts in Hoenn are like. Lilycove City, maybe?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The Contest Hall there sounds fascinating from a cultural perspective, even if I wouldn't participate."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_003",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've never been to Sinnoh. The canals of Canalave City or the library there... they both sound appealing in different ways."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "One for the atmosphere, one for the archives. I suppose that tells you something about me."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_004",
+      "weight": 9,
+      "min_level": 3,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I've traveled between regions before, but always with a purpose. Fleeing, researching, visiting."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The idea of going somewhere just to... be there. No agenda. That still feels slightly foreign to me."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_005",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "What about you? Is there a place you've always wanted to go but haven't had the chance?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not for a battle, or a challenge. Just... for yourself."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_006",
+      "weight": 8,
+      "min_level": 4,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been reading about the ancient ruins in Unova. The Relic Castle, the Abyssal Ruins... the history there is remarkable."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I imagine Professor Burnet would insist I take proper excavation equipment. Which rather defeats the relaxation aspect."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_007",
+      "weight": 9,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "A hot springs resort sounds perfectly reasonable. Somewhere quiet, maybe in the mountains."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I could bring a few books. You could... whatever it is you do to relax. Mantine surf, perhaps?"
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_008",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 13,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "has_swimsuit",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "If we went somewhere tropical... I suppose I'd need something appropriate to wear."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm uncomfortable, exactly. It's just... different, when it's *you* who might be looking."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_009",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I wonder if we could take Nebby somewhere. Not for research. Just... to see a new sky."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Solgaleo has seen so much already. But I think he'd enjoy simply traveling with us, without any urgency."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_010",
+      "weight": 9,
+      "min_level": 6,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion once mentioned wanting to visit Orre. Something about the colosseum battles there."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I teased him that he just wanted an excuse to battle more. He didn't deny it."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_011",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "When I was in Kanto, I visited Cerulean Cape a few times. Just to watch the water."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It wasn't a vacation. But it was... peaceful. I think I'd like to go back with you, when there's no crisis driving me there."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_012",
+      "weight": 7,
+      "min_level": 7,
+      "max_level": 17,
+      "predicates": [
+        {
+          "type": "variable",
+          "variable": "level",
+          "operator": "gte",
+          "value": 10
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's something nice about the idea of planning a trip together. Not because we have to, but because we want to."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Choosing the route, the stops... small decisions that become shared memories before we even leave."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_013",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "excitement"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Battle Frontier in Hoenn... or the one in Sinnoh. I know battling isn't my focus, but the *strategies* there are documented extensively."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I could spend days in their archives. You could challenge the facilities. We'd both be happy."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_014",
+      "weight": 9,
+      "min_level": 8,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've never been to Galar. The Wild Area there sounds... overwhelming, honestly. But the libraries in Hammerlocke interest me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And the train system would make travel between cities quite convenient. Less planning required."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_015",
+      "weight": 7,
+      "min_level": 9,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau would probably want to plan an entire trip around malasada shops in every region."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I can't say I'd object to that itinerary. Though Professor Kukui might have something to say about the nutritional balance."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_016",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "What kind of traveler are you, really? The type who plans every hour, or the type who arrives and decides?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I suspect I know the answer. But I'd like to hear you say it."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_017",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "My mother used to take us to private islands. Exclusive, beautiful, and entirely forgettable."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The staff did everything. We barely saw each other. I think... I'd rather go somewhere modest and *be* there together."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_018",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Sevii Islands. I've read they have wonderful hot springs and some rare Pok\u00e9mon habitats."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Close enough to Kanto for a short trip, far enough to feel like a proper getaway. What do you think?"
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_019",
+      "weight": 7,
+      "min_level": 11,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a research conference in Lumiose City next spring. Kalos."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If I submitted a paper on Z-Crystal resonance... and if it were accepted... we could extend the stay. Make it a trip."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_020",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 17,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "married",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "nervousness"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about us traveling when we're older. Not next week. Years from now."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Different regions, different seasons. No deadlines. Just... time. Does that sound strange to say aloud?"
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_021",
+      "weight": 7,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I packed for Kanto with three bags and a detailed itinerary. I still over-prepare."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You, on the other hand... I'm fairly certain you'd show up with a backpack and a Mantine surfboard."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_022",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Orange Islands. Professor Ivy's lab is there, and the climate is mild year-round."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Less tourism infrastructure. More small boats and local knowledge. I think we'd enjoy that pace."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_023",
+      "weight": 7,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "If we went somewhere, I'd want to bring a Pok\u00e9mon or two. Not for battle. For company."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Watching them explore a new environment... it reminds me why I fell in love with this work in the first place."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_024",
+      "weight": 8,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a small island near Poni. Uninhabited. Professor Kukui mentioned it once."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "No facilities. Just tide pools and stars. We'd need to bring everything. I've never camped properly. I think I'd like to try."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_025",
+      "weight": 7,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "has_ring",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "A honeymoon. The word still feels surreal when I apply it to us."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that we need a special trip to be married. But... the idea of marking the beginning of something with a journey. That appeals to me."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_026",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, we've been to so many places *together* during the island challenge. But always moving forward."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Never circling back to just... linger. I think I'd like to revisit some of them. See them differently."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_027",
+      "weight": 7,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "What's the longest you've stayed in one place without a League challenge or research obligation?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I ask because I'm not sure *I* know how to be still for more than a week. I'd want to learn from you."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_028",
+      "weight": 8,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "If we planned something... I'd want it to be *our* plan. Not my mother's connections, not the Foundation's facilities."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Just two people choosing a direction. That simplicity... it means more than any luxury resort."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_029",
+      "weight": 7,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I found a travel guide for the Oblivia region. Old, obscure. The photographs are grainy but the descriptions are poetic."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"Where the sea sings to the sky.\" Absurdly romantic. I bought it anyway. Would you indulge me?"
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_vacation_030",
+      "weight": 8,
+      "min_level": 20,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Wherever we go, whenever we go... the destination matters less than the fact that we're deciding together."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That's the part I never had before. The choosing. I think I'll always cherish that."
+        }
+      ]
+    }
+  ]
+}

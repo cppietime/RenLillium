@@ -1,0 +1,95 @@
+{
+  "pool_id": "say_compliment_determination",
+  "responses": [
+    {
+      "id": "say_compliment_determination_001",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "admiration"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. I've spent a lot of time learning not to give up when something matters... even when I'm not sure I'm capable of it."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_determination_002",
+      "weight": 7,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Determination is one word for it. Professor Burnet once called it 'an alarming refusal to accept inconclusive data.' I'm not sure whether to be flattered or concerned."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_determination_003",
+      "weight": 6,
+      "min_level": 14,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "That means a lot, coming from you. I remember when just speaking up for myself felt impossible. Some days it still does, but... I keep trying anyway."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_determination_004",
+      "weight": 5,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think... loving someone long-distance for years teaches you a certain kind of stubbornness. You don't let go just because it's difficult. You keep choosing each other."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_determination_005",
+      "weight": 7,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's funny. I'll spend three days staring at the same Z-Crystal lattice structure, frustrated and exhausted, and somehow that feels easier than admitting I need a break. Professor Kukui says I have 'poor work-life boundaries.'"
+        }
+      ]
+    }
+  ]
+}

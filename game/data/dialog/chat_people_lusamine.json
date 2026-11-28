@@ -1,0 +1,269 @@
+{
+  "pool_id": "chat_people_lusamine",
+  "responses": [
+    {
+      "id": "chat_people_lusamine_001",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Mother's health has been... stable, as far as I know. Wicke sends occasional updates through the Foundation's official channels."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She's not bedridden or anything so dramatic. Just... diminished. The venom took something from her that medicine can't fully restore."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I try not to read too much into the reports. It's easier that way."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lusamine_002",
+      "weight": 9,
+      "min_level": 13,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Aether Foundation's conservation work continues, apparently. Mother still reviews the major proposals, even if she doesn't attend the meetings in person."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Wicke and the other administrators handle the daily operations. Mother's role is more... ceremonial now, I suppose."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's probably for the best. The Foundation's mission matters more than any one person's involvement."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lusamine_003",
+      "weight": 8,
+      "min_level": 14,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion visited her last month. He doesn't talk about it much, but I could tell it weighed on him."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He's always been more direct about... everything. Confrontation comes more naturally to him than it does to me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think he resents that I don't push harder. But we process things differently. Always have."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lusamine_004",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Nihilego incident... it's not something I discuss often. Even with you, it's difficult to find the right words."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Mother wasn't herself. That much is clear. The venom, the obsession with Ultra Beasts\u2014it changed her fundamentally."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But knowing *why* doesn't erase what happened. The fear, the helplessness... those memories don't vanish just because I understand the cause now."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lusamine_005",
+      "weight": 9,
+      "min_level": 16,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "We speak perhaps three or four times a year. Birthdays. The anniversary of the Foundation's founding. Sometimes a brief call if something significant happens."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The conversations are... polite. Careful. We ask after each other's health. She asks about my research. I ask about the Foundation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Neither of us mentions the things that actually matter. There's an entire architecture of silence between us."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lusamine_006",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "People expect me to either hate her or forgive her completely. As if there's no middle ground."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I don't hate her. I *can't* hate her, not entirely. She's my mother. There are memories\u2014genuine, warm memories\u2014from before everything changed."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I haven't forgiven her either. Forgiveness implies closure, and I'm not sure closure exists for something like this."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lusamine_007",
+      "weight": 7,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Wicke mentioned Mother's been working on a memoir of sorts. Not for publication\u2014just for the Foundation's archives."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A record of the conservation programs she initiated, the research she championed. Her legacy, as she sees it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Part of me wonders if she's trying to rewrite the narrative. Another part thinks she simply wants to be remembered for something other than what happened."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lusamine_008",
+      "weight": 8,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion and I talked about her once. Really talked, I mean. Not the usual careful sidestepping."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He said he visits because someone should. Not out of love, not out of duty\u2014just because the alternative feels like abandonment."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I understood exactly what he meant. I just... haven't found a way to act on that understanding yet."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lusamine_009",
+      "weight": 7,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I catch myself looking at my own research notes and seeing her handwriting in the margins. Metaphorically speaking."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The methodological rigor. The way I structure hypotheses. Even certain phrases I use when I'm deep in concentration."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's ironic. I spent years running from everything she represented, and now I carry pieces of her into my own work."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lusamine_010",
+      "weight": 6,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've imagined reconciliation, you know. Not a dramatic scene\u2014just a quiet conversation where things are finally *said*."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She acknowledges what she did. I acknowledge that she's still my mother. We find some way to exist in the same space without the weight of everything unsaid."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But imagination is easy. Reality is... messier. And I'm not sure either of us is ready for that conversation."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lusamine_011",
+      "weight": 5,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a photograph on my desk. Not displayed\u2014tucked inside a drawer. Mother, Gladion, and me at the beach when I was very small."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She's smiling in a way I don't remember seeing often. Genuine. Unburdened. My brother is building a sandcastle. I'm clutching a stuffed toy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I keep it because it proves that happiness existed. Not because I want to return to it, but because I need to know it was real."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lusamine_012",
+      "weight": 6,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've made peace with the distance between us. Most days, anyway."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not indifference. It's... acceptance. This is what our relationship is right now. Polite calls. Annual visits. The space we both need."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Maybe it changes someday. Maybe it doesn't. But I'm no longer waiting for something to be different in order to be okay."
+        }
+      ]
+    }
+  ]
+}

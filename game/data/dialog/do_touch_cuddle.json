@@ -1,0 +1,161 @@
+{
+  "pool_id": "do_touch_cuddle",
+  "responses": [
+    {
+      "id": "do_touch_cuddle_001",
+      "weight": 12,
+      "min_level": 17,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "This is... really nice. I was a little nervous at first, but now that we're here, it feels completely natural."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think I could get used to this. Just... being close without needing to say anything at all."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_cuddle_002",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're very warm. I hadn't really thought about it before, but it's... comforting."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you ever just... notice things like that? Small details about someone you're close to?"
+        }
+      ]
+    },
+    {
+      "id": "do_touch_cuddle_003",
+      "weight": 11,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I used to think moments like this were something that happened to other people. Not something I'd ever really have."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's strange how much can change in a few years. I'm glad it changed this way."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_cuddle_004",
+      "weight": 9,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, you're remarkably comfortable as a pillow. I might start charging a rental fee."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though I suppose I'd have to waive it for you. Special circumstances and all that."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_cuddle_005",
+      "weight": 8,
+      "min_level": 20,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embrace"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I still catch myself waiting for something to go wrong. For this to be taken away somehow."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "But then you're here, and you're real, and I remember that I don't have to be afraid anymore."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_cuddle_006",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think Nebby would approve of this. She always used to curl up in the strangest places when she wanted attention."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though she was considerably heavier than you are. My arms still remember the weight."
+        }
+      ]
+    }
+  ]
+}

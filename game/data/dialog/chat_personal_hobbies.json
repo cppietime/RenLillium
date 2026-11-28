@@ -1,0 +1,789 @@
+{
+  "pool_id": "chat_personal_hobbies",
+  "responses": [
+    {
+      "id": "chat_personal_hobbies_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been meaning to ask\u2014what do you enjoy doing when you're not training or at the Battle Tree? I realize we've never really talked about hobbies in a normal way."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "For me, it's usually reading. Not just research papers, though I do read plenty of those. I mean actual books. Fiction, poetry, sometimes old Alolan travel journals."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_002",
+      "weight": 12,
+      "min_level": 1,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "One of my quieter hobbies is pressing flowers. I started doing it when I was younger, back when I couldn't go outside much. It was a way to bring a little of the outdoors into my room."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I do it differently. I'll find something interesting on a research trip\u2014a unusual leaf, a tiny blossom from a high meadow\u2014and press it between the pages of a field notebook."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not scientific, really. Just something I enjoy."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_003",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I tried learning to make malasadas once. Professor Burnet gave me a recipe she swore was foolproof."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The first batch came out... well, they were edible. Technically. Hau ate three of them and said they had 'character.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I haven't tried again since. Some hobbies are better left to professionals."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_004",
+      "weight": 11,
+      "min_level": 2,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been learning to identify Alolan bird Pok\u00e9mon by their calls. It started as research\u2014some of them have distinct vocalizations that correlate with Z-Crystal resonance patterns."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But somewhere along the way it became... recreational. I'll sit on the porch in the early morning with a cup of tea and just listen. Try to pick out each species."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's peaceful. And it doesn't require me to write anything down."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_005",
+      "weight": 9,
+      "min_level": 3,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Have you ever tried stargazing at the Altar of the Sunne? Not for research. Just... looking up."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The light pollution is minimal there. On a clear night you can see the Milky Way so clearly it feels like you could reach out and touch it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I go sometimes when the research feels overwhelming. It reminds me that there's so much we don't understand, and that's okay."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_006",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I used to keep a journal when I was in Kanto. Not a research log\u2014a personal one. Just... thoughts. Observations. Things I noticed about people or places."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I stopped when I came back to Alola. Life got busy, I suppose. But I've been thinking about starting again."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you keep one? Or did you ever?"
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_007",
+      "weight": 8,
+      "min_level": 4,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui got me into a peculiar habit\u2014he listens to old battle commentary recordings while he works. Not recent ones, either. Matches from decades ago."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I tried it once out of curiosity. There's something strangely soothing about the rhythm of it. The cadence of the announcers, the rise and fall of excitement."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I have a few favorites saved. It's background noise that doesn't demand anything from me."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_008",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I enjoy visiting the Hau'oli City library on weekends. Not the university one\u2014the public library downtown."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They have a section of old Alolan newspapers on microfiche. I'll spend hours reading letters to the editor from fifty years ago. Complaints about traffic, recipes, announcements for festivals that don't exist anymore."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a different kind of research. The kind that reminds you people have always been people."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_009",
+      "weight": 9,
+      "min_level": 5,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "One thing I've started doing recently is volunteering at the Pok\u00e9mon Center on Melemele. Just a few hours a week, helping with the Pok\u00e9mon that are recovering from minor injuries or illness."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not research. It's not even training. It's just... sitting with them. Making sure they're comfortable. Reading to them sometimes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They don't care about Z-Crystals or data. They just want to feel safe. I think I needed that reminder."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_010",
+      "weight": 11,
+      "min_level": 1,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion once tried to teach me how to skateboard. He said it would be 'good for my balance' or something equally ridiculous."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I lasted about three minutes before I fell into a bush. He stood there with his arms crossed and said, 'Your form is acceptable. Your commitment to the bush is impressive.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I have not skateboarded since. But I still have the board. It leans against my wall. A trophy of sorts."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_011",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been trying to learn the basics of Alolan sign language. Professor Burnet mentioned that some of the older research papers on Pok\u00e9mon communication reference it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's slower going than I expected. My hands don't want to make the shapes as fluidly as the instructors make it look."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But there's something satisfying about learning a language that doesn't rely on sound at all. A different way of thinking."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_012",
+      "weight": 9,
+      "min_level": 3,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I collect sea glass. Not systematically\u2014just when I find a piece that catches the light a certain way."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a cove near the lab that's good for it after storms. The waves tumble the shards until the edges are smooth, frosted. Green and brown are common. Blue is rare. Red is almost unheard of."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I keep them in a glass jar on my windowsill. It's a completely useless collection. I like that about it."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_013",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Have you ever tried writing poetry? Terrible poetry, I mean. The kind you never show anyone."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I started doing it in Kanto. Bad haiku about the weather. Free verse about missing home that was so overwrought it circled back around to being funny."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "No one ever reads them. That's the point. It's a hobby that belongs entirely to me."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_014",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I like going to the Malasada Shop in Hau'oli early on Sunday mornings. Before the rush."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'll get one plain malasada and a cup of their house blend coffee. Sit at the counter and watch the bakers work. They move so efficiently\u2014decades of muscle memory."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a small thing. But it's become a ritual. Everyone deserves at least one ritual that's just for them."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_015",
+      "weight": 9,
+      "min_level": 8,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about learning to play the ukulele. Hau has one he brings to gatherings sometimes, and he makes it look effortless."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I know it's not a serious research pursuit. But there's something appealing about an instrument that's small, portable, and forgiving of mistakes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Maybe I'll ask him for a lesson. If he can teach me to make malasadas, he can probably teach me three chords."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_016",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "When I was little, before everything changed, I used to arrange my stuffed Pok\u00e9mon by type. Not by size or color\u2014by type. Water types together, grass types together."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I had a little notebook where I'd write their 'stats' and 'moves.' Completely made up, of course. But I took it very seriously."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder if that was the first sign I'd end up in research. Or just a child trying to impose order on a world that felt chaotic."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_017",
+      "weight": 8,
+      "min_level": 5,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui and I have a standing arrangement\u2014every few weeks, we go to the Battle Royal Dome and watch a match. Not to analyze. Not to take notes. Just to watch."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We get those terrible stadium hot dogs. Argue about whether the referee made the right call. Act like completely normal spectators."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's one of the few times I turn off the researcher part of my brain. He says it's good for me. He's probably right."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_018",
+      "weight": 9,
+      "min_level": 4,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've started keeping a small sketchbook. Not for research diagrams\u2014just... drawings. A leaf with an interesting vein pattern. The way light hits the lab bench at 3 PM. Nebby sleeping in a sunbeam."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm not good at it. The proportions are always wrong. But it forces me to actually look at things instead of just seeing them."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a difference, I think. Between seeing and looking."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_019",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "One hobby I didn't expect to have: writing letters. Actual letters. On paper. With stamps."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I write to Wicke sometimes. To a few friends from Kanto. To my brother, though his replies are... brief. He prefers the phone."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's something deliberate about it. You can't backspace. You have to choose your words carefully. It slows you down in a good way."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_020",
+      "weight": 9,
+      "min_level": 9,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I tried gardening last spring. Berry plants, mostly. Sitrus, Oran, a few Pecha bushes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The Pecha bushes died. The Oran tree is... stubborn. But the Sitrus plants actually produced fruit. Small, but viable."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion came over and ate three in one sitting. When I asked if he wanted to take some home, he said, 'They're yours. You grew them. I'm just... quality testing.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He took the rest anyway."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_021",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Lately I've been reading old Alolan folklore collections. Not the tourist versions\u2014the academic translations Professor Burnet has in her office."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There are stories about the Tapu that predate any written record. Stories about the stars, about the sea, about why certain Pok\u00e9mon appear where they do."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Some of them reference phenomena we're only now starting to understand through Z-Crystal research. It's... humbling. Our ancestors knew things we're just rediscovering."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_022",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I like puzzles. Logic puzzles, spatial reasoning, the kind you find in the back of newspapers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When I was in Kanto, I'd buy a paper every Saturday just for the puzzle page. Do them over breakfast. It was a way to wake up my brain before the day started."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I have an app on my phone. It's not the same\u2014the ink on fingers, the eraser dust\u2014but it serves the same purpose."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_023",
+      "weight": 9,
+      "min_level": 7,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Have you ever been to the night market in Konikoni? Not the tourist one\u2014the real one, after midnight on Fridays."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Fishermen selling the catch that didn't make the morning auction. Farmers with produce that's slightly misshapen but perfect. An old woman who makes the best grilled corn I've ever tasted."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I go sometimes when I can't sleep. It reminds me that Alola keeps living while I'm in the lab. That there's a whole rhythm I'm not part of, and that's fine."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_024",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been learning to make traditional Alolan flower leis. Not the tourist ones\u2014the old style, with specific flowers for specific occasions."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "An elder in Heahea taught me. She said the knowledge was almost lost, that young people don't have the patience for it anymore."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My fingers cramp after an hour. The ilima blossoms are delicate, and the threading has to be just right. But when it's finished... there's a weight to it. A history."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_025",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau tried to get me into Mantine surfing once. He said, 'Lillie, you're a researcher! You study waves and currents! This is practically field work!'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I lasted two waves. The second one dumped me so thoroughly I found sand in places sand should never be."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He laughed so hard he fell off his own board. I maintain that my contribution to Mantine surfing research was invaluable."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_026",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Something I've started doing recently\u2014cooking proper meals on Sundays. Not just heating something up. Actual recipes. Multiple steps."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Last week I made a curry from a recipe Professor Burnet's grandmother wrote down. It took three hours. The house smelled amazing the entire time."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You're welcome to come over next time. I've been told I make too much food for one person. Or two, apparently."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_027",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been listening to old radio dramas. The kind they broadcast before television was common in Alola."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The audio quality is terrible. The acting is... theatrical. But the sound design\u2014the way they create entire worlds with just footsteps, a creaking door, a distant whale cry\u2014it's remarkable."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I listen while I organize data. It engages a different part of my brain than music does. The narrative part, I suppose."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_028",
+      "weight": 9,
+      "min_level": 5,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I collect field guides. Not just Pok\u00e9mon ones\u2014bird guides, plant guides, geological surveys, tide charts."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I have a shelf in my room dedicated to them. Some are decades old, with handwritten notes in the margins from previous owners."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I don't use most of them for research. I just like knowing they exist. That someone took the time to document the world carefully, one page at a time."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_029",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think the best hobby I have is simply walking. No destination. No data to collect. Just... moving through the islands."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'll start at the lab and three hours later realize I'm at Wela Volcano Park, or the Hano Grand Resort, or a beach I didn't know had a name."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My feet know the way better than my head does. It's the only time I'm not thinking about anything except the next step."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_hobbies_030",
+      "weight": 11,
+      "min_level": 1,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "What about you? Is there something you've always wanted to try but never have? A hobby, a skill, anything at all."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I ask because I've been making a list. Things to try. No pressure, no deadlines. Just... possibilities."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "So far I have: learn to swim properly, make a lei from start to finish, read the complete works of that poet from Akala, and figure out how to grow a decent tomato plant."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Your turn."
+        }
+      ]
+    }
+  ]
+}

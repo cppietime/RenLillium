@@ -1,0 +1,295 @@
+{
+  "pool_id": "chat_people_important_people",
+  "responses": [
+    {
+      "id": "chat_people_important_people_001",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui has this way of making complicated research feel... approachable, I suppose. He never makes you feel small for not knowing something yet."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When I first started working with him properly, I was terrified I'd disappoint him. But he just handed me a notebook and said, 'Write down what you notice. That's how it starts.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It sounds simple, but it changed how I thought about my own work. I stopped waiting to feel ready and just... started paying attention."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "Who was the first person who made you feel like your questions mattered?"
+        }
+      ]
+    },
+    {
+      "id": "chat_people_important_people_002",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Hau has this remarkable ability to make any situation feel less overwhelming. Even during the island challenge, when everything felt impossible, he'd show up with malasadas and some ridiculous story."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember once, I'd been up all night worrying about something Nebby had done. Hau found me in the kitchen at three in the morning and just... sat with me. Didn't try to fix it. Just ate a malasada very loudly until I laughed."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "He doesn't always realize how much that kind of thing matters. But it does. Sometimes the people who help you most are the ones who don't treat it like a grand gesture."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_important_people_003",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet approaches research differently than Kukui does. She's... meticulous in a way that's almost intimidating at first."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But she noticed I was hesitating to publish some early findings on Z-Crystal resonance patterns. She pulled me aside and said, 'Imperfect data shared honestly is worth more than perfect data that never exists.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's a small thing, but I think about it often. Perfectionism can look like rigor from the inside. Do you have someone who challenged how you approach your work?"
+        }
+      ]
+    },
+    {
+      "id": "chat_people_important_people_004",
+      "weight": 9,
+      "min_level": 9,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion and I... we didn't always talk about things directly. For a long time, we communicated through silences and shared glances across dinner tables."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But he was the first person who ever stood between me and something frightening. More than once. He'd pretend it was coincidence, or that he was just passing through."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Now we argue about whose turn it is to visit Mother, or whether his latest team strategy is reckless. It's ordinary. I never thought ordinary would feel this precious."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_important_people_005",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been thinking... you've mentioned your mother a few times, and Professor Kukui of course. But who else shaped how you see things?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Was there a teacher? A rival? Someone who made you question something you took for granted?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I realize I know the broad strokes of your journey, but not the quiet moments. The conversations that stayed with you."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_important_people_006",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, it's strange. For the longest time, I defined myself by what I was running from. My mother's expectations. The Foundation. My own fear."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But the people who actually helped me change... they didn't pull me away from things. They walked toward something with me. You. The professors. Even Gladion, in his stubborn way."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm not sure I would have learned to move toward things instead of just... away. Without all of you. Does that make sense?"
+        }
+      ]
+    },
+    {
+      "id": "chat_people_important_people_007",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Wicke once brought me tea at two in the morning during a particularly disastrous Z-Crystal calibration attempt. The equipment had failed three times, and I was ready to quit for the night."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She didn't say 'don't give up' or 'try again tomorrow.' She just set the tea down and said, 'The data you've gathered tonight is already more than you had this morning. That counts.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I drank the tea, went home, and slept for twelve hours. The next attempt worked. Sometimes the most helpful thing someone can do is remind you that progress isn't always linear."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_important_people_008",
+      "weight": 7,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Both professors have this habit of asking 'what did you notice?' instead of 'what did you find?' It's a subtle difference, but it changed how I conduct research."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "'Find' implies success or failure. 'Notice' just... invites observation. Failed experiments still produce things worth noticing."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I used to discard entire notebooks when a hypothesis didn't pan out. Now I keep them. Some of my most interesting Z-Crystal observations came from 'failed' trials I almost threw away."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_important_people_009",
+      "weight": 8,
+      "min_level": 14,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There was a moment, years ago, when you handed me a Pok\u00e9 Ball and said, 'You decide what happens next.' Not 'I'll protect you.' Not 'Here's what to do.' Just... trust."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I stood there for what felt like hours. Everyone else in my life had been deciding things for me, or telling me what to decide. You were the first person who simply... stepped back."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "That moment lives in me. Every time I make a choice now, even small ones, part of me remembers that you believed I could. Before I believed it myself."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_important_people_010",
+      "weight": 7,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've told you about the people who shaped me. But I realize I don't know... who taught you to be gentle with people who are struggling?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You have this patience. Not just with me, but with Hau, with the professors, with younger trainers at the Battle Tree. Where did that come from?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Was it someone who was patient with you? Or did you have to learn it the hard way, by watching what impatience does?"
+        }
+      ]
+    },
+    {
+      "id": "chat_people_important_people_011",
+      "weight": 6,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about how different everything would be if our paths hadn't crossed. If I'd stayed in that room at the Foundation. If you'd chosen a different starter."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But then I remember... the people who matter don't just change your circumstances. They change how you meet whatever circumstances arrive."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You didn't save me. You walked beside me while I learned to save myself. And now I get to do the same for you, in whatever small ways I can. That's... more than I ever knew to hope for."
+        }
+      ]
+    }
+  ]
+}

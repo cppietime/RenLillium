@@ -1,0 +1,173 @@
+{
+  "pool_id": "do_touch_hug",
+  "responses": [
+    {
+      "id": "do_touch_hug_001",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh! W-Well, this is... this is nice."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I... I'm not sure I'll ever completely get used to you doing things like this without warning."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I'm glad you did. Thank you."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hug_002",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You have a habit of catching me off guard, don't you?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining. It's... it's really nice, actually."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think I needed this more than I realized. Thank you for noticing."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hug_003",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hello there. What's this for?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I need a reason. I'm certainly not going to turn down a hug from you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though if you keep doing this while I'm trying to work, I might never get anything done."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "...Which, I suppose, isn't the worst problem to have."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hug_004",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mm. Yes. This is exactly what I needed right now."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Some days the research just... piles up, you know? And then you show up and remind me that there's more to life than Z-Crystal lattice structures."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Stay for a moment? Just... like this."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hug_005",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, you're in a hugging mood today? I'm not objecting, mind you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's funny. Years ago, I would have frozen up completely if someone hugged me out of nowhere."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I just... lean into it. Because it's you. Because I know you're not going anywhere."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That still feels like something worth appreciating, every single time."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hug_006",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Someone's awfully affectionate today. Did something happen, or are you just... you?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining. I've rather grown accustomed to being the one you come to when you need..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Well. When you need this. And I like that. Being that person for you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Come here, then. Let me hug you back properly."
+        }
+      ]
+    }
+  ]
+}

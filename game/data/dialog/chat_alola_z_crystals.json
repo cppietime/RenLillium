@@ -1,0 +1,265 @@
+{
+  "pool_id": "chat_alola_z_crystals",
+  "responses": [
+    {
+      "id": "chat_alola_z_crystals_001",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been cataloguing the resonance frequencies of different Z-Crystals lately. It's fascinating how each type responds to a specific pose and intention."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The professors think there might be a unifying principle beneath the variation, but we haven't isolated it yet."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Would you like to see some of the spectral data? I find it helps to have a second pair of eyes."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_z_crystals_002",
+      "weight": 12,
+      "min_level": 3,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Electrium Z crystal I've been studying shows an unusual harmonic when exposed to certain sound frequencies."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not something the standard sensors pick up easily. I had to modify the equipment to catch it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes the most interesting findings come from looking where the instruments aren't designed to measure."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_z_crystals_003",
+      "weight": 11,
+      "min_level": 4,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "excitement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been wondering whether Z-Power might be a form of directed empathy rather than pure energy transfer."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The way a trainer's intent shapes the crystal's output... it feels almost conversational, doesn't it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet says I'm anthropomorphizing the physics, but I can't help thinking there's something to it."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_z_crystals_004",
+      "weight": 9,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "disappointment"
+          },
+          "speaker": "lillie",
+          "dialogue": "We hit a dead end with the Fairium Z samples this week. The resonance just... vanishes after the third measurement cycle."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's frustrating when the data refuses to make sense. I keep thinking I'm missing something obvious."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But that's research, isn't it? More questions than answers, most days."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_z_crystals_005",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "The connection between Z-Crystals and Necrozma remains the most tantalizing gap in our understanding."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Every crystal we study bears traces of the same prismatic signature, faint but unmistakable."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's like finding the same rare mineral in rocks from opposite sides of the world. There has to be a common source."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_z_crystals_006",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I accidentally left a Psychium Z crystal next to my tea mug yesterday. The steam condensation formed the most perfect fractal pattern on the surface."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui laughed and said I should write a paper on 'Z-Crystal Ceramics.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes the best discoveries happen when you're not looking for them at all."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_z_crystals_007",
+      "weight": 9,
+      "min_level": 8,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a theory that Z-Moves don't just amplify power\u2014they temporarily rewrite the local rules of physics around the Pok\u00e9mon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The energy signatures we measure during a Z-Move don't match any known discharge pattern. It's more like... a localized reality shift."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been trying to design an experiment that could test whether the effect persists after the move concludes."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_z_crystals_008",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I chose this research partly because Z-Crystals don't hurt anyone. They're a partnership, not a weapon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "After everything with the Foundation... I wanted to study something that brought Pok\u00e9mon and people closer together."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It feels meaningful in a way I couldn't have articulated when I was younger."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_z_crystals_009",
+      "weight": 7,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm hoping we can eventually map the complete resonance network of every known Z-Crystal type."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If we understand the full spectrum, maybe we can predict how undiscovered crystals would behave."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's ambitious, but... I think we have the right team for it. And I'm not doing it alone anymore."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_z_crystals_010",
+      "weight": 6,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I dream about a Z-Crystal that doesn't exist yet\u2014one that resonates with pure protective instinct."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not for battle. Just... the desire to keep someone safe. I wonder what color it would be."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Silly, isn't it? A researcher daydreaming about crystals that don't exist. But the best hypotheses start as dreams, I think."
+        }
+      ]
+    }
+  ]
+}

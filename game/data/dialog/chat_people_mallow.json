@@ -1,0 +1,223 @@
+{
+  "pool_id": "chat_people_mallow",
+  "responses": [
+    {
+      "id": "chat_people_mallow_001",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mallow's restaurant has been doing quite well lately, hasn't it? I saw her advertising a new seasonal menu featuring some of the local Alolan herbs."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She mentioned wanting to experiment more with ingredients that grow near the trial sites. I think it suits her\u2014combining her cooking with her knowledge of the islands' plants."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Steenee seems to enjoy helping her test new recipes, too. Or at least, she enjoys the taste-testing part."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mallow_002",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you remember when Mallow tried to teach us that traditional Alolan dance during the festival at Lush Jungle?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She was so patient with it, even though I think I stepped on her feet at least three times."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She just laughed and said the rhythm comes from moving with the land, not against it. Very Mallow, really."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mallow_003",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I ran into Mallow at the market yesterday. She was showing off a new variety of Miracle Seed she'd cultivated herself."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She's been working on developing strains that thrive in different microclimates across the islands. It's quite impressive, actually."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She offered to send some to the lab for analysis. I told her Professor Burnet would probably be fascinated by the genetic variations."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's nice seeing how she's grown into her role. She takes the trial captain responsibilities seriously, but she still makes it her own."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mallow_004",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mallow and I were discussing the Grassium Z crystal's resonance patterns the other day. She has a surprisingly intuitive grasp of how the energy flows through plant-based Pok\u00e9mon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She described it as 'listening to the rhythm of growth' rather than measuring wavelengths. Not the most scientific phrasing, but..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It actually aligns with some of the theoretical models we've been exploring. Different perspective, same underlying phenomenon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been meaning to ask her to collaborate on a small study. Her practical experience complements the lab work nicely."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mallow_005",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mallow mentioned her father's been having some trouble with his knee again. She's been splitting her time between the restaurant, the trial site, and helping at home."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She doesn't complain about it, but I can tell it weighs on her. She wants to be everywhere at once."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I offered to have some of the lab's research assistants help document the trial site's ecological data so she has one less thing to manage."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She was grateful, though she insisted on making me a special lunch in return. Her family's curry recipe, with extra spice."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's the kind of quiet kindness she doesn't make a fuss about. I admire that about her."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mallow_006",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mallow told me she's thinking about expanding the restaurant into a small culinary school for young trainers. Teaching them to cook with local ingredients, understand Pok\u00e9mon nutrition, that sort of thing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She said it came from watching so many challengers arrive at her trial hungry and unprepared, living on convenience store food."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a wonderful idea. Practical, community-focused, and very much her. She'd be an excellent teacher\u2014patient, encouraging, and she knows the islands intimately."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I told her if she ever needs help designing a curriculum that incorporates some basic botanical science, I'd be happy to assist."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She just grinned and said she'd hold me to that. I believe she will."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_mallow_007",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about how different all of us have become since the island challenge. Mallow especially."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She was always bright and energetic, but there's a steadiness to her now. A quiet confidence in who she is and what she wants to build."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We sat on the restaurant's back porch last week, just talking while Steenee napped beside us. No agenda, no crisis to manage."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She asked about the research, about you, about how I'm really doing. And she listened\u2014really listened\u2014to the answers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a rare thing, to have friends who knew you before you knew yourself. Who can see the thread connecting who you were to who you've become."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm grateful for her. For all of them, really. But Mallow has a way of making the world feel a little more nourishing just by being in it."
+        }
+      ]
+    }
+  ]
+}

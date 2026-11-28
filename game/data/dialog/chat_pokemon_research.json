@@ -1,0 +1,525 @@
+{
+  "pool_id": "chat_pokemon_research",
+  "responses": [
+    {
+      "id": "chat_pokemon_research_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I was reading about how Cutiefly can sense auras from living things. It's fascinating that such a tiny Pok\u00e9mon has such a refined ability."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet mentioned that their antennae might function similarly to how some insects detect electromagnetic fields."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It makes you wonder what other small Pok\u00e9mon have sensory capabilities we haven't fully documented yet."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 4,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Have you ever noticed how Alolan Vulpix tend to form smaller groups than their Kantonian counterparts?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I wonder if the colder mountain habitats influenced their social structure over generations."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a small observation, but those kinds of behavioral differences are exactly what make regional variants so interesting to study."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_003",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui tried to explain Z-Move mechanics using a malasada analogy yesterday."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Something about the filling being the Z-Power and the dough being the trainer's bond with their Pok\u00e9mon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was... surprisingly effective, even if Professor Burnet rolled her eyes the entire time."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_004",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 3,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been comparing the crystalline structures of different Z-Crystals under magnification."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Even within the same type category, there are subtle variations in the lattice patterns."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We're not certain yet whether those differences correspond to anything functionally significant."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_005",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a theory that Miltank's milk composition changes subtly based on the local flora they graze on."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It would explain why some regions produce milk with slightly different nutritional profiles."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd love to set up a comparative study across Alola's islands, but coordinating with that many ranchers would be quite an undertaking."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_006",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "I saw a wild Oricorio practicing its dance near the meadow yesterday."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The way it shifted between styles depending on which nectar flowers were blooming... it was like watching a living adaptation in real time."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Moments like that remind me why I fell in love with field observation in the first place."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_007",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet has been investigating whether Z-Power resonance affects Pok\u00e9mon dreams."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She's using Munna and Musharna as test subjects since they naturally interact with dream energy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The preliminary data is inconclusive, but the methodology is clever \u2014 monitoring brainwave patterns during synchronized Z-Move practice sessions."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_008",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I tried explaining the concept of regional variants to a visiting researcher from Galar."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He kept asking if Alolan Exeggutor was 'just a very tall Exeggutor' and I had to resist the urge to show him the skeletal comparison charts."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I forget that what feels obvious to us here can seem completely absurd to outsiders."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_009",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's something I've been wondering about Pyukumuku's expulsion behavior."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They eject their internal organs to attack, but the organs regenerate remarkably fast."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If we understood the cellular mechanism behind that regeneration, it could have implications for Pok\u00e9mon medicine beyond just Pyukumuku."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_010",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've started keeping a field journal for the Z-Crystal resonance patterns I observe during battles."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's mostly qualitative notes for now \u2014 color shifts, harmonic frequencies, that sort of thing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I'm hoping that over time, patterns will emerge that the instruments aren't sensitive enough to catch on their own."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_011",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui challenged me to a battle using only Pok\u00e9mon I've studied but never trained."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He said it would test whether academic knowledge translates to practical understanding."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My Wishiwashi's School Form lasted exactly three turns before his Lycanroc scattered it. I have... notes to review."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_012",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about how Pok\u00e9mon like Corsola form symbiotic relationships with the reef ecosystems around Alola."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When the reefs are healthy, Corsola colonies thrive. When they're stressed, the Corsola populations decline first."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They're essentially living indicators of environmental health. It makes protecting them feel even more urgent."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_013",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a hypothesis that the Tapu's guardian deities influence the distribution of Z-Crystals across the islands."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not directly creating them, but their presence might affect the geological conditions that allow crystals to form."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's difficult to test empirically, but the correlation between Tapu territories and crystal deposits is statistically significant."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_014",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been reading older research papers about Necrozma's light absorption properties."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The terminology is outdated and some of the assumptions are clearly wrong by modern standards."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But there are observational details in those papers that modern instruments haven't replicated \u2014 descriptions of prismatic dispersion patterns that don't match any known crystal."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_015",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet caught me talking to a Rowlet specimen during behavioral observation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was... narrating my notes aloud, and apparently I slipped into addressing it directly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She didn't say anything, just smiled and brought me tea. I'm choosing to interpret that as supportive rather than judgmental."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_016",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "The way Z-Power interacts with Mega Evolution energy is still poorly understood."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We have theoretical models, but almost no empirical data since the phenomena originate from different regions."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If a trainer ever brought both a Key Stone and a Z-Ring to the lab simultaneously... well, Professor Kukui and I have contingency protocols drafted, just in case."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_017",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I still can't believe I get to do this for a living."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sitting in the lab with sunlight streaming through the windows, surrounded by research papers and crystal samples."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The girl who hid in her mother's lab coats would never have imagined this future. I'm grateful for every ordinary day of it."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_018",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been wondering if the ultra wormholes left any subtle environmental signatures on Alola's ecosystems."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not the obvious Ultra Beast incursions, but perhaps trace energy residues affecting Pok\u00e9mon migration or breeding cycles."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a long-term monitoring project. The kind that might not yield meaningful data for years, but feels important to start now."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_019",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui says my Z-Crystal classification framework is ready for peer review."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been revising the manuscript for weeks \u2014 restructuring the taxonomy, double-checking every spectral analysis."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's terrifying and exhilarating in equal measure. My first first-author paper since returning to Alola."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_research_020",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, the first time we talked about Pok\u00e9mon research was on Route 1, before I'd even chosen a starter."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was so nervous about saying something wrong that I barely managed a complete sentence."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I can't imagine doing this work without you to bounce ideas off of. Even the bad ones. Especially the bad ones."
+        }
+      ]
+    }
+  ]
+}

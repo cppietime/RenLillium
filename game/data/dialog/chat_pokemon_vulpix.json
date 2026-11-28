@@ -1,0 +1,389 @@
+{
+  "pool_id": "chat_pokemon_vulpix",
+  "responses": [
+    {
+      "id": "chat_pokemon_vulpix_001",
+      "weight": 12,
+      "min_level": 5,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Snowy's been practicing her Powder Snow technique lately. She's surprisingly determined about perfecting the spread of the ice crystals."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been reading about how Alolan Vulpix control the temperature of their breath. It's a fascinating adaptation to the mountain environment."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_002",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "She fell asleep in the sunbeam by the window earlier. Alolan Vulpix don't need as much warmth as their Kantonian counterparts, but she still seems to enjoy it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I keep a light blanket nearby just in case. Old habits, I suppose."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_003",
+      "weight": 8,
+      "min_level": 5,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Snowy and I have a routine now. Morning research, afternoon training, evening walk along the shore."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She's become quite good at finding the most interesting shells. I think she prefers the ones with a pearlescent sheen."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_004",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You should see her when Professor Burnet brings over those malasada crumbs. She pretends to be utterly dignified, but her tail gives her away completely."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It wags at a frequency that could probably power a small generator."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_005",
+      "weight": 9,
+      "min_level": 7,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been documenting how Snowy's Aurora Veil responds to different emotional states. The correlation between her confidence and the barrier's density is... notable."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It reminds me that Pok\u00e9mon battles aren't purely mechanical. There's an emotional component we're only beginning to understand."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_006",
+      "weight": 11,
+      "min_level": 8,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Snowy met a wild Sandshrew on Mount Lanakila last week. They played in the snow for hours \u2014 sliding, chasing, completely exhausting themselves."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was... nice. Just watching her be a Pok\u00e9mon without any research agenda or training objective."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_007",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I wonder sometimes what Snowy thinks about. Not in terms of battle strategy or hunger, but... does she have preferences? Dreams?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She stares at the moon sometimes. Just sits perfectly still, watching it rise. I've never seen her do that with the sun."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_008",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "She's gotten braver since you've been around more. Not that she was timid, exactly, but... she used to hide behind my legs when strangers approached."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now she sniffs their hands first. Assesses them. It's a small change, but I notice it."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_009",
+      "weight": 7,
+      "min_level": 11,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a theory that Alolan Vulpix migrated to the mountains to escape predators. Their ice typing developed as both camouflage and defense."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Snowy has no predators here. No reason to hide. Sometimes I think she senses that safety more deeply than I do."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She sleeps on her back. Exposes her belly. A Vulpix in the wild would never do that."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_010",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "She has a rivalry with Nebby. Well, 'rivalry.' Nebby is a Legendary Pok\u00e9mon who could level a mountain, and Snowy is... Snowy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But she'll steal his favorite cushion and dare him to do something about it. He always lets her keep it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think he's softer than his reputation suggests."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_011",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've started keeping a separate journal just for Snowy's behavioral observations. Not for publication \u2014 for myself."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The way she tilts her head when she doesn't understand a command. How she paws at my research notes when she wants attention."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The small things. The things that don't fit in a formal paper."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_012",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "She was with me in Kanto, you know. Through the long nights when I couldn't sleep, the days when the research felt impossible."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She'd curl up against my back while I worked. A small, warm weight. Steady breathing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I don't think I ever properly thanked her for that."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_013",
+      "weight": 7,
+      "min_level": 15,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui suggested entering her in the Alolan Vulpix showcase at the festival. Not a battle \u2014 just... presence. Grooming, posture, the quality of her coat."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I laughed. Said Snowy would probably try to eat the ribbons."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I'm considering it. She deserves to be seen for who she is, not just what she can do in battle."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_014",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Snowy's fur has changed slightly since we returned from Kanto. The white has taken on a faint bluish tint near the tips."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The professors say it's environmental adaptation. The Alolan air, the mountain minerals in her diet."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I like to think it's because she's home."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_015",
+      "weight": 6,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wake up and she's not at the foot of the bed. I find her on the balcony, watching the stars."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She doesn't howl. Doesn't make a sound. Just... watches."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I sit with her until the cold drives us back inside. Neither of us says anything. There's nothing that needs saying."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_vulpix_016",
+      "weight": 9,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I used to worry that I wasn't a proper trainer. That I didn't have the... the competitive drive, the battle instinct."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But Snowy doesn't need me to be a champion. She needs me to be her person. The one who notices when her paw pads are dry, who remembers she prefers the blue bowl, who sits with her under the stars."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think I can be that person. For her, and... for you, too."
+        }
+      ]
+    }
+  ]
+}

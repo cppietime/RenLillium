@@ -1,0 +1,665 @@
+{
+  "pool_id": "chat_fun_games",
+  "responses": [
+    {
+      "id": "chat_fun_games_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 4,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been curious\u2014do you enjoy board games? I don't have much experience with them, but I've read about some that sound quite strategic."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Perhaps we could try one sometime. Nothing too complicated to start."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Have you ever done a puzzle exchange? Where you each pick a puzzle for the other to solve?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think it could be an interesting way to learn how the other person thinks."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_003",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I used to play simple card games with Gladion when we were younger. Mostly things like Old Maid or Concentration."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "He always took them very seriously. I'm not sure he's ever fully accepted that I beat him at Concentration three times in a row."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_004",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a small caf\u00e9 in Hau'oli City that has a shelf of board games you can play while you wait for your order."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been meaning to go back and actually try one. Would you like to come with me sometime?"
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_005",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been working on a logic puzzle book Professor Burnet gave me. Some of them are surprisingly difficult."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you enjoy that sort of thing, I could bring it over. Two perspectives might help with the ones I'm stuck on."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_006",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Have you ever played that game where you have to guess a word from one-word clues? I think it's called Codenames."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "It seems like it would be a good test of how well two people understand each other's associations."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_007",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've never been much of a video game person, but I've watched Hau play a few times. He gets very animated."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "If there's something cooperative, I wouldn't mind trying. As long as no one expects me to have quick reflexes."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_008",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a traditional Alolan game called K\u014dnane. It's a bit like checkers, played on a stone board with black and white pieces."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "admiration"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui taught me the basics. I'm still quite bad at it, but I find the strategy fascinating."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_009",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "What about a small challenge? Next time we're near the beach, we could see who can skip a stone the most times."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I should warn you\u2014I spent a surprising amount of time practicing that as a child. I'm not as helpless as I look."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_010",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about learning chess properly. I know the rules, but I've never studied strategy."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you play, would you be willing to teach me? I'd prefer learning from you over reading a book."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_011",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a riddle tradition in some of the older Alolan families. My mother's side has a collection of them, though I've only heard a few."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "Would you like to try exchanging riddles? No pressure if that's not your thing."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_012",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I found a cooperative puzzle game at the library's game collection. It requires two people to solve physical puzzles together."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "excitement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I checked it out, but I haven't had anyone to play with. Would you be interested in trying it this weekend?"
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_013",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I make up little observation challenges for myself when I'm doing fieldwork. Like spotting five different Pok\u00e9mon behaviors in an hour."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pride"
+          },
+          "speaker": "lillie",
+          "dialogue": "It keeps me focused. We could make it a friendly competition next time we're out together."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_014",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Have you ever played a tabletop RPG? I've read about them but never had a consistent group to play with."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "The collaborative storytelling aspect appeals to me. Though I imagine I'd overthink my character's decisions."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_015",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a word game I like where you build a story one sentence at a time, but each sentence has to start with the next letter of the alphabet."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's harder than it sounds. Want to try a round? I'll start with A."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_016",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've noticed you're quite competitive when it comes to battles. Does that extend to other games?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Because I've learned that I'm surprisingly competitive about very silly things. Trivia, puzzles, even rock-paper-scissors."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_017",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "We should have a proper game night sometime. Just the two of us, or we could invite Hau and the professors."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'll make snacks. Or attempt to. You've seen my cooking\u2014it's a gamble in itself."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_018",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a puzzle hunt event the university hosts each year. Teams solve clues across campus over a weekend."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "excitement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've always wanted to enter but never had a partner I trusted. Would you consider it? No obligation."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_019",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I bought a two-player strategy game recently. It's called Patchwork\u2014you build a quilt with fabric pieces."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's surprisingly tense for a game about quilting. I've only played against myself so far."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_020",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Remember that time we tried to catch that rare Pok\u00e9mon on Melemele and ended up racing each other up the hill?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You won, but I maintain I would have won if I'd worn better shoes. Rematch someday?"
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_021",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been thinking we could create our own little challenge league. Silly things. Best paper airplane. Most creative sandwich. That sort of thing."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "We could keep a running tally. Winner gets to choose the next activity. Or the next restaurant."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_022",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a mystery box puzzle I've been saving. You have to manipulate the box itself to open it\u2014no keys, no force."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I thought we could work on it together on a quiet evening. With tea. And no looking up the solution."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_023",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, I never thanked you properly for being patient with me during those early island challenge days."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "When I was too afraid to battle, when I couldn't make decisions... you never made me feel like a burden. Even when we played simple games to pass the time."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_024",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've gotten better at K\u014dnane. Not good, but better. Professor Kukui was surprised the last time we played."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pride"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'd like to play you properly sometime. No going easy on me\u2014I want to see how I actually measure up."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_025",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "We should invent a game together. Something completely ours. With rules that only make sense to us."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "It could be terribly designed and unplayable by anyone else. That's part of the charm."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_026",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I keep a small notebook of game ideas. Mostly variations on existing things, but a few original concepts."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Would you... want to see it? It's not polished. Just scribbles, really. But I value your opinion."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_027",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "That puzzle hunt I mentioned? Registration opens next month. I already put our names down as a tentative team."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "nervousness"
+          },
+          "speaker": "lillie",
+          "dialogue": "I can cancel if you'd rather not. But I've been wanting to do it with you specifically for a while now."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_028",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I still feel that little spark of nerves before a challenge, even something silly. Like I'm back at the starting line of the island challenge."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "relief"
+          },
+          "speaker": "lillie",
+          "dialogue": "But then I remember you're there. And it's just a game. And win or lose, we'll get dinner after and laugh about it."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_029",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've beaten you at Patchwork three times now. I'm starting to feel a little guilty."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Okay, not guilty. Proud. Very proud. But I'll let you choose the next game. Fair's fair."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_games_030",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know what I like most about playing games with you? It's one of the few times my mind stops racing."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "No research, no worries about tomorrow. Just the game, and you, and the moment. Thank you for that."
+        }
+      ]
+    }
+  ]
+}

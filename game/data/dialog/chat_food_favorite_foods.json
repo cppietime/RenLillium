@@ -1,0 +1,479 @@
+{
+  "pool_id": "chat_food_favorite_foods",
+  "responses": [
+    {
+      "id": "chat_food_favorite_foods_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 4,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Malasadas are probably the first thing that comes to mind when I think of Alolan treats. The warm, fluffy dough with just the right amount of sugar..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau would probably insist they're a food group all on their own. I'm not sure I'd disagree with him, either."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "What about you? Do you have a favorite flavor, or are you the type to try something different every time?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've always been fond of simple things. Fresh fruit, maybe some yogurt or a light pastry with tea in the morning."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's practical when you have early research shifts. Though I suppose that makes me sound rather boring, doesn't it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm curious\u2014what does a Champion usually eat for breakfast? Something elaborate, or do you keep it simple too?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_003",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a little bakery in Hau'oli City that makes these coconut cream buns. They're not flashy, but the filling is made fresh every morning."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "I stumbled across it during one of my first solo research trips after coming back from Kanto. It felt like a small victory, finding a place on my own."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Maybe I'll take you there sometime. It's quiet, and they have a corner table that's perfect for reading."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_004",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet keeps a jar of those sour gummy Pok\u00e9mon shapes in her lab. The ones shaped like Pikachu and Mimikyu."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "She claims they're for 'dimensional energy maintenance.' I'm fairly certain she just likes the sour ones."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've caught Professor Kukui sneaking a handful more than once. He always looks terribly guilty, like a student caught cheating on an exam."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_005",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "When I was in Kanto, I developed a habit of stopping at this tiny taiyaki stand near the lab where I was studying."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "The owner knew my order by heart\u2014custard filling, extra crispy on the edges. It became a little ritual on difficult days."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you have anything like that? A place or a food that just... makes a hard day feel manageable?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_006",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I tried making malasadas once. Just once."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "The oil temperature was wrong, the dough didn't rise properly, and I somehow managed to get powdered sugar on the ceiling."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion still teases me about it. He says my 'culinary experiment' triggered the smoke alarm three floors up."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I stick to eating them now. Professionals exist for a reason."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_007",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Shave ice on a hot afternoon. The kind with condensed milk drizzled over it and fresh fruit on top."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a stand on Akala Island that uses syrup made from local berries. Sitrus, Oran, even the occasional Pecha when they're in season."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's terribly messy to eat, but I think that's part of the charm. You can't take yourself too seriously with blue syrup on your nose."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_008",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "My mother used to insist on formal dinners. Multiple courses, imported ingredients, the entire production."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "The food was exquisite, technically speaking. But I don't remember enjoying a single bite. I was too busy trying not to spill anything or say the wrong thing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I'd take a paper plate of malasadas on the beach over a crystal chandelier any day. The company makes the meal, not the setting."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_009",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been experimenting with pok\u00e9bean blends for my research Pok\u00e9mon. Different combinations seem to affect their mood and energy levels."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's fascinating how something so simple can have such noticeable effects. Though I suppose that's true for people too, isn't it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A good meal changes my entire afternoon. I wonder if that's why sharing food feels so meaningful across every culture."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_010",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, I never asked\u2014what was your favorite meal during the island challenge? Not the fancy celebration ones, just... a regular day."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I remember you bought those terrible convenience store onigiri sometimes. The ones where the seaweed gets all soggy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But you always shared them with your Pok\u00e9mon first. I think that tells me more about you than any championship banquet ever could."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_011",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion and I have very different tastes. He likes spicy things\u2014curry, hot peppers, anything that makes you sweat."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I prefer subtle flavors. Herbal teas, mild fish, things where you can taste the ingredient itself rather than the seasoning."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When we eat together, we usually end up ordering several small dishes and sharing. It's become a tradition, I suppose. A quiet way to catch up without making a production of it."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_012",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a dish my father used to make. Just a simple fish stew with local vegetables and a broth he simmered all afternoon."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "He wasn't around often, but when he was... that stew meant he was staying for a while. It was his way of saying he wasn't leaving tomorrow."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've never been able to replicate it exactly. I think the missing ingredient was simply him being there."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sorry. That was heavier than I intended. You asked about favorite foods, not... family dynamics."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_013",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've noticed you have a sweet tooth. The way you linger over dessert menus... it's rather endearing, actually."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Don't look so surprised. I pay attention to things. Especially when they involve you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Next time we go out, you're picking dessert. No protests. Consider it... research. On your preferences, naturally."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_014",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Picnics. I've decided picnics are my favorite way to eat."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "No formalities, no schedules. Just a blanket, decent weather, and whatever we felt like bringing. The food tastes better somehow."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We should plan one properly. Not a research trip with sandwiches thrown in a bag\u2014an actual picnic. With a thermos and everything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You can be in charge of the main course. I'll handle dessert. And the blanket. And probably the location scouting."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_015",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you remember that night market in Heahea City? The one with the grilled corn stand?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "We went during the island challenge. You bought two ears and gave me the one with more char on it, saying it had 'character.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was such a small thing. But I think about it sometimes\u2014how you noticed I liked the crispy bits without me ever saying so."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You've always paid attention. Even when I didn't realize I was being watched."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_016",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about learning to cook properly. Not just... following a recipe, but actually understanding flavors."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui offered to teach me his famous curry. He claims it's a family secret, but I suspect he just doesn't want to admit he learned it from a cooking show."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Would you be willing to be my taste tester? Honest feedback only. No sparing my feelings because we're..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Well. You know. Honest feedback."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_favorite_foods_017",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Seasonal fruit in Alola is something else. The mangoes in summer, the starfruit in autumn..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a farmer on Ula'ula who grows these tiny pineapples. They're sweeter than any I've had, and you can eat the core."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I buy a basket every year when they're in season. Most of them end up in the lab fridge for 'research purposes.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet isn't fooled. She just smiles and asks if I've published my findings on 'pineapple consumption rates during Z-Crystal analysis.'"
+        }
+      ]
+    }
+  ]
+}

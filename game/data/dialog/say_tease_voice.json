@@ -1,0 +1,301 @@
+{
+  "pool_id": "say_tease_voice",
+  "responses": [
+    {
+      "id": "say_tease_voice_001",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "My voice? W-What's wrong with my voice?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I... I suppose I do speak rather formally sometimes. It's just a habit."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I didn't realize it was that noticeable. Now I'm going to be self-conscious about it all day."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_voice_002",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're making fun of how I talk again, aren't you?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'll have you know my articulation is perfectly normal for someone who spends most of their time reading research papers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Besides, someone has to balance out your tendency to mumble when you're tired."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_voice_003",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh? And what exactly do you find so amusing about my voice?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Is it the way I pronounce 'Z-Crystal' with three distinct syllables? Or the fact that I still say 'Pok\u00e9mon' with the accent?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'll have you know that's the linguistically correct pronunciation. Not that you'd appreciate such distinctions."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_voice_004",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Teasing my voice now? Really?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I seem to recall someone leaving me a voice message in Kanto at three in the morning that consisted entirely of yawns and something about a Malasada."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Your articulation was... less than precise. Shall I do an impression?"
+        }
+      ]
+    },
+    {
+      "id": "say_tease_voice_005",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "My voice? You mean the one you've listened to for hours over Rotom calls when I was in Kanto?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The one you said helped you fall asleep during those late-night Battle Tree preparation sessions?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Funny how it's suddenly 'teasable' now that I'm sitting right in front of you."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_voice_006",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, Professor Burnet once told me I have a 'radio announcer voice' when I present research findings."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She meant it as a compliment. I think."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Kukui laughed for five minutes straight when I told him. Said I sounded like I was narrating a nature documentary about my own breakfast."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_voice_007",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you like my voice that much, you could just say so."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose 'teasing' is your love language. I've had years to figure that out."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Just don't expect me to start talking like a Battle Tree commentator. 'And here we see the researcher in her natural habitat\u2014'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Actually, that might be worth it just to see your face."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_voice_008",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder if you tease me about small things because it's easier than saying what you actually mean."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I mind. It's... familiar. Comfortable, even."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "My voice is just my voice. But if you like listening to it\u2014whether I'm explaining Z-Power theory or reading you a grocery list\u2014I'm glad."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_voice_009",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're impossible. Truly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "First you complain I'm too quiet, then you make fun of me when I actually speak up."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "But I've noticed you only do it when you're happy. Or nervous. Or trying not to say something else."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "So by all means, keep teasing my voice. I'll take it as a compliment."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_voice_010",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "desire"
+          },
+          "speaker": "lillie",
+          "dialogue": "My voice, hmm?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, there was a time I could barely speak up in a room with more than two people in it."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pride"
+          },
+          "speaker": "lillie",
+          "dialogue": "Now I present research at conferences. I argue with Kukui about methodology. I tell you when you're being an idiot."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If my voice sounds different to you now\u2014more confident, or softer, or whatever it is you're hearing\u2014maybe that's because I'm not afraid to use it around you anymore."
+        }
+      ]
+    }
+  ]
+}

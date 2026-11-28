@@ -1,0 +1,105 @@
+{
+  "pool_id": "do_outfit_swimsuit",
+  "responses": [
+    {
+      "id": "do_outfit_swimsuit_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've changed into the swimsuit you asked for. It's... a little more revealing than what I usually wear, but I suppose that's the point, isn't it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I hope it's alright. I'm not exactly used to showing this much skin, even around you."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_swimsuit_002",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Well, here I am. You certainly know how to make a request that catches me off guard."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I have to admit, it's a bit breezier than my usual research attire. But I trust your judgment... mostly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Is there something specific you had in mind, or did you just want to see me flustered?"
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_swimsuit_003",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "There. Swimsuit, as requested. Though I'm starting to think you enjoy the changing part more than the result."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You're smiling. That look usually means you're pleased with yourself."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I don't mind, you know. It's nice to feel like I can surprise you after all this time."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_swimsuit_004",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "desire"
+          },
+          "speaker": "lillie",
+          "dialogue": "Changed and ready. Though I should warn you\u2014asking me to put this on and then just *staring* is a little unfair."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've spent years learning to read your expressions, Elio. That one? That's the look of someone who knows exactly what they're doing to me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Come here. If you're going to make me wear this, the least you can do is keep me company properly."
+        }
+      ]
+    }
+  ]
+}

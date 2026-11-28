@@ -1,0 +1,1027 @@
+{
+  "pool_id": "chat_fun_hypotheticals",
+  "responses": [
+    {
+      "id": "chat_fun_hypotheticals_031",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 4,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could have any Pok\u00e9mon help with household chores, which would you pick?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A Rotom for the appliances seems practical. Though a team of Morelull for nightlights would be rather lovely."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_032",
+      "weight": 11,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if Pok\u00e9mon Centers had frequent flyer programs? \"Stay five times, your sixth healing is free!\""
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I imagine your card would be platinum tier by now. Do they give you a little badge? A tiny Chansey pin?"
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_033",
+      "weight": 9,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you had to explain what a 'trainer' is to someone who'd never seen a Pok\u00e9mon, how would you describe it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"People who make friends with powerful creatures and then ask them to fight other powerful creatures.\" It sounds strange when you say it plainly."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_034",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Suppose you could read the research notes of any professor in history. Whose would you choose?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Rowan's early Sinnoh migration studies. Or Professor Magnolia's Galar dynamax observations before the official papers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The unpublished data is always where the real questions live."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_035",
+      "weight": 8,
+      "min_level": 2,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if your Pok\u00e9mon held a union meeting every night in their Pok\u00e9 Balls? What would they demand?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Better snacks. Shorter battles. A dental plan for the ones who use Bite."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Primarina would probably chair the committee. She has very strong opinions about rehearsal schedules."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_036",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could design a new regional variant for any Pok\u00e9mon, what would it become?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Alolan Vulpix was perfect. But I've always wondered about a volcanic Sandshrew line. Fire/Ground with obsidian plating."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The adaptive possibilities are endlessly fascinating."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_037",
+      "weight": 9,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Imagine every move had a 'typo' version that sometimes activates by accident."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"Flamethrower\" becomes \"Flamethrower... but it's just confetti.\" \"Hyper Beam\" becomes \"Hyper... yawn.\""
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The battle logs would read like comedy routines."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_038",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if berries grew on trees according to the trainer's mood? Sweet for happy, Spicy for angry..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My garden would be mostly Sitrus and Oran. Yours would be... surprisingly balanced. Mostly Sweet with occasional Spicy surprises."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_039",
+      "weight": 9,
+      "min_level": 4,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could ask a single question to the original trainer who first bonded with a Legendary, what would it be?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"Were you terrified? Or did it feel inevitable?\""
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The historical records never capture the *feeling* of those moments."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_040",
+      "weight": 11,
+      "min_level": 5,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if Pok\u00e9mon contests were judged by the Pok\u00e9mon themselves? No human panels."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The criteria would be baffling. \"Excellent shell polish.\" \"Superb intimidation glare.\" \"Adequate quantity of thrown sparkles.\""
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Primarina would be a *brutal* critic. She has standards."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_041",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could have a Pok\u00e9mon manage your schedule for a week, who would you trust with it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "An Oranguru for wisdom. A Togekind for optimism. Definitely not a Murkrow \u2014 shiny objects would derail everything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though a Rotom calendar *does* sound efficient. Until it decides 3 AM is the perfect time for 'research.'"
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 4,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could have any Pok\u00e9mon ability in everyday life, which would you choose?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think I'd pick something practical, like Harvest. Always having fresh berries on hand would be lovely."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_002",
+      "weight": 12,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if every time you sneezed, a random Pok\u00e9mon appeared beside you?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Imagine sneezing during a lecture and suddenly there's a Wailord in the room. The logistics alone are terrifying."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_003",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you had to live in any Pok\u00e9 Ball, which type would you pick?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A Luxury Ball seems obvious, but I wonder if a Dive Ball would be nice for the ocean view."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_004",
+      "weight": 11,
+      "min_level": 2,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Suppose you could understand exactly one Pok\u00e9mon species perfectly. Which would you choose?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd pick Rotom. Imagine the technical insights you'd gain from something that lives inside electronics."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_005",
+      "weight": 9,
+      "min_level": 2,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if your Pok\u00e9mon could leave you Yelp reviews after every battle?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"Trainer made me use Tackle against a Ghost-type. One star. Would not faint again.\""
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_006",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could combine any two Pok\u00e9mon into a fusion, what would you create?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not for battling, just... conceptually. A Shuckle with Alcremie's decorating ability? A living pastry fortress."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_007",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Imagine every Pok\u00e9mon Center nurse is actually the same person, just *very* fast at changing uniforms."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It would explain how they're always awake and cheerful at 3 AM. Though Ditto theory is also popular."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_008",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if weather worked like battle terrain? Rain Dance actually summons rain, but only for your garden."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd have a Castform just for the forecast. Though it might take the romance out of unexpected sunshine."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_009",
+      "weight": 9,
+      "min_level": 4,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could ask Arceus one question and get a completely honest answer, what would it be?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd ask about the Distortion World's physics. The research implications alone..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose \"why do bad things happen\" is the more traditional choice."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_010",
+      "weight": 11,
+      "min_level": 5,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if Pok\u00e9mon moves had to be announced like wrestling finishers?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"AND NOW... PIKACHU PREPARES TO UNLEASH... THE THUNDERBOLT OF JUSTICE!\""
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The commentary would take longer than the battles."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_011",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could have a Pok\u00e9mon run a specific business, what would it be?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "An Alcremie bakery is obvious. But a Rotom IT support center? A Machamp moving company?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think a Slowpoke meditation studio would be ironically popular."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_012",
+      "weight": 9,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if every trainer had a theme song that played whenever they entered a route?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Yours would probably be something triumphant. Mine would be... gentle piano. Maybe with occasional surprised violin."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_013",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Suppose you could trade one human sense for a Pok\u00e9mon sense. Which would you exchange?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Electroreception for hearing? Aura sensing for sight? The scientific applications are staggering."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I'd miss music. And your voice."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_014",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if Pok\u00e9dex entries were written by the Pok\u00e9mon themselves?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"Yamask: Humans keep putting me in balls. I was a pharaoh. This is humiliating.\""
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"Magikarp: I am biding my time. You will regret every splash joke.\""
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_015",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could live in any region's historical era, when would you choose?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Ancient Sinnoh, before the temple ruins. Or Kalos during the great war, to see the ultimate weapon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Purely for research, of course. I'd bring a very strong Pok\u00e9mon for protection."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_016",
+      "weight": 9,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if Pok\u00e9mon evolution worked like human aging? Gradual, no stones or trading required."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Your Popplio would've just... slowly become Primarina over the years. No fanfare, no light show."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's almost sweeter that way. Less dramatic, but more intimate."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_017",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Imagine a dating app for Pok\u00e9mon. What would a Gengar's profile say?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"Ghost/Poison. Enjoys long walks in shadows, pranking humans, and stealing warmth.\""
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"Seeking trainer who doesn't mind occasional nightmares. Literally.\""
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_018",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could instantly master one skill by having a Pok\u00e9mon teach you, what would it be?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Meditation from a Lucario. Or navigation from a migratory bird Pok\u00e9mon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suspect a Meowth would just teach me how to talk my way out of paying for things."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_019",
+      "weight": 9,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if every Pok\u00e9mon had a tiny, invisible comfort object they carried everywhere?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A Pecha Berry stem for a Pikachu. A specific smooth stone for a Rockruff."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It makes me want to be more observant. To notice what matters to them."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_020",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if you had to battle using only moves that sound like dinner menu items?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"I'll have the Flambe, with a side of Steam Eruption, and for dessert... Belch.\""
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The waiter would be very concerned about your digestive health."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_021",
+      "weight": 9,
+      "min_level": 10,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could see the 'IVs' and 'EVs' of people around you as floating numbers, would you look?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a ridiculous question, I know. But imagine seeing 'Kindness: 252' above someone's head."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Or 'Patience: 4' for the person cutting in line at the malasada shop."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_022",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if Legendary Pok\u00e9mon had mundane hobbies they pursued when not saving the world?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Groudon knitting tiny sweaters for Geodude. Kyogre doing water aerobics. Rayquaza cloud-watching."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It humanizes them. Or... Pok\u00e9mon-izes them. You understand."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_023",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Imagine a world where 'It's super effective!' plays as a sound effect for *any* successful action."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You parallel park perfectly. *Ding!* SUPER EFFECTIVE."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You remember someone's birthday. *Ding!* SUPER EFFECTIVE."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd hear it constantly around you. You're surprisingly competent at ordinary things."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_024",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could design a new Z-Crystal for a concept rather than a type, what would it represent?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Z-Crystal of Second Chances. Z-Crystal of Quiet Mornings. Z-Crystal of Finally Understanding."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The energy requirements would be... unconventional. But the research potential is intriguing."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_025",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if Pok\u00e9mon could write letters to their trainers, but only after retiring from battling?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I wonder what Nebby would say. Probably something about the bag being cramped."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And thanking you. For everything. Even the confusing parts."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_026",
+      "weight": 9,
+      "min_level": 13,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if every time you said 'I love you,' a heart-shaped Confetti balloon appeared?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Romantic dinners would become hazard zones. You'd need a cleanup crew on retainer."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose it would make the sentiment... visually undeniable."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_027",
+      "weight": 8,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you could spend a day as any Pok\u00e9mon, experiencing their senses and instincts fully..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd choose something with a completely different umwelt. A Magnemite navigating by magnetic fields."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Or a Gardevoir, feeling the emotions of everyone around me. Overwhelming, but enlightening."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_028",
+      "weight": 7,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if the Pok\u00e9mon League required a talent show portion? Not battling. *Talent.*"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Kukui doing fire dancing. Hala demonstrating extreme malasada consumption."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You'd probably Mantine surf while reciting poetry. Don't deny it, I've seen your browser history."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_029",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Suppose you could preserve one memory perfectly, immune to time and fading, but had to give up another."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not a hypothetical I expect an answer to. Just... something I think about sometimes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The memory I'd keep wouldn't be dramatic. It'd be ordinary. A quiet morning. You reading. Me researching."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The kind of moment that makes a life, not a story."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_hypotheticals_030",
+      "weight": 9,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "What if parallel universes exist where we made different choices? Different starters. Different paths."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "In some, we never met. In others, we're strangers. In a few, maybe we're something else entirely."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But in this one, right now, you're here. And I'm glad. That's the only timeline that matters to me."
+        }
+      ]
+    }
+  ]
+}

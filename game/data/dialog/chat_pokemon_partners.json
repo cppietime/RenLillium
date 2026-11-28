@@ -1,0 +1,445 @@
+{
+  "pool_id": "chat_pokemon_partners",
+  "responses": [
+    {
+      "id": "chat_pokemon_partners_001",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Your Primarina has such a lovely singing voice. I heard her practicing near the shore yesterday \u2014 she was harmonizing with the Wingull."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It reminded me of how Popplio used to blow those perfect bubbles during the island challenge. She's come such a long way."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_002",
+      "weight": 12,
+      "min_level": 3,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Clefairy tried to help me organize my research notes last night. She meant well, but I spent this morning finding Moon Stones tucked between pages on Z-Crystal resonance frequencies."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "At least she didn't try to evolve herself again. The last time she found a Moon Stone in my bag, we had quite the surprise."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_003",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been observing how Ribombee and Comfey interact when they're both out of their Pok\u00e9 Balls. They've developed a rather efficient system for sharing pollen."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Ribombee collects from the higher flowers while Comfey tends to the lower ones. Then they meet in the middle to exchange. It's remarkably organized."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_004",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "How is your team doing lately? I know you've been busy with Battle Tree preparations, but I'm curious if anyone's picked up new habits."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Primarina mentioned something about your Decidueye learning a new arrow technique? She tries to keep me updated, though her descriptions can be... poetic."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_005",
+      "weight": 9,
+      "min_level": 4,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Alolan Vulpix has decided that my research desk is her personal territory. She perches on the corner and watches me work, occasionally pawing at papers she finds suspicious."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Yesterday she froze a pen that rolled too close to her tail. I had to thaw it with my hand warmer. She looked very pleased with herself."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_006",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been wondering \u2014 do your Pok\u00e9mon ever interact with Nebby? I know Solgaleo spends most of its time at the Altar, but I imagine the others must be curious."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Primarina once told me she sang to him when he was still Cosmog. She said his light pulsed in rhythm. I've always wished I could have heard that."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_007",
+      "weight": 8,
+      "min_level": 5,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Polteageist has developed a strong opinion about your tea preferences. She insists that the blend you brought from Kanto is 'acceptable but lacking in sophistication.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She's taken to brewing her own when you visit. I'm not entirely sure what she puts in it, but the aroma is... distinctive. You might want to ask before drinking."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_008",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Comfey has been leaving small flower chains on my pillow each morning. She selects different combinations depending on the season \u2014 pikake in summer, lokelani in winter."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've started pressing them in a notebook. It's become a quiet record of our days together. Simple, but it means a great deal to me."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_009",
+      "weight": 9,
+      "min_level": 7,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Your Incineroar and my Primarina had a... spirited discussion about battle strategies last week. It involved a lot of dramatic posing and bubble-blowing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm fairly certain they were debating whether Fire Blast or Sparkling Aria would be more effective against a hypothetical Ultra Beast. They reached no conclusion."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_010",
+      "weight": 7,
+      "min_level": 8,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've noticed your Lucario seems to meditate near the training grounds at dawn. Does he do that every day, or only when he's preparing for something specific?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Ribombee watches him sometimes. She says his aura feels 'like warm honey with lightning inside.' I'm still not sure how to interpret that description."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_011",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "Clefairy and your Sylveon have started a small ribbon-trading circle. They meet near the berry fields and exchange accessories they've found or made."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Clefairy came home with a beautiful blue ribbon last week. She wore it for three days straight, even while sleeping. I think it might be her favorite possession now."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_012",
+      "weight": 6,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been documenting the way Polteageist's tea affects different Pok\u00e9mon types. The results are... inconsistent. Fire-types seem to enjoy the warmth, but Rock-types find it perplexing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Your Typhlosion drank three cups and then napped for six hours. Polteageist considered it a successful experiment. I'm still analyzing the data."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_013",
+      "weight": 7,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about how different things might have been if Nebby had stayed with me instead of evolving under your care."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But then I see how Solgaleo watches over all of us \u2014 your team, my team, even the wild Pok\u00e9mon near the Altar. He chose his path, and it was the right one. I'm glad he found you."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_014",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Your Pikachu has been teaching Alolan Vulpix how to ride on his back during thunderstorms. She says the static makes her fur 'feel like stars.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've asked her to be careful. She promised she would be, but then she winked. I'm not entirely sure where she learned to wink, but I suspect your team's influence."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_015",
+      "weight": 9,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Comfey brought me a leis made of woven ma'o hau hele yesterday. She said it was for 'when the research feels heavy.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Your Primarina helped her choose the flowers. She told me later that you taught Primarina the meaning of each bloom years ago, during the island challenge. She remembered."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_016",
+      "weight": 6,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Ribombee and your Cutiefly have declared themselves 'Pollination Partners.' They have a secret handshake involving antennae touches and a specific figure-eight flight pattern."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I watched them practice for twenty minutes yesterday. They take it very seriously. Clefairy tried to join but didn't have the wings for it. She was briefly offended."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_017",
+      "weight": 7,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about taking the team on a short expedition to Poni Island next month. The wildflower meadows there should be blooming, and the Z-Crystal caves might yield new samples."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Would your team like to come? Primarina mentioned your Decidueye has been restless lately. A change of scenery might do everyone good."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_018",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Polteageist brewed a special blend this morning \u2014 she called it 'Evening Reflection.' It tasted like chamomile, mint, and something I couldn't identify."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When I asked what the last ingredient was, she said 'the feeling of coming home to someone who waits for you.' I... wasn't expecting that. She's more perceptive than I give her credit for."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_019",
+      "weight": 5,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "Your Primarina and my Primarina have started singing duets at sunset. They coordinate without any visible signals \u2014 just a shared breath, and then harmony."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It made me realize how much they've grown alongside us. They remember the journey, too. In their own way, they've been partners just as long as we have."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_partners_020",
+      "weight": 6,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Clefairy fell asleep on my lap while I was reading last night. Alolan Vulpix curled up beside her, and Ribombee landed on Vulpix's tail like a tiny flag."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Polteageist floated over and draped a tea cozy over all three of them. Even Comfey added a flower chain across their foreheads. They take care of each other. I'm just lucky to watch."
+        }
+      ]
+    }
+  ]
+}

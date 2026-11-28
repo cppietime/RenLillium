@@ -1,0 +1,253 @@
+{
+  "pool_id": "say_compliment_hair",
+  "responses": [
+    {
+      "id": "say_compliment_hair_001",
+      "weight": 12,
+      "min_level": 7,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. I've been trying to keep it manageable with all the lab work lately."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It has a tendency to get in the way when I'm leaning over equipment."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_hair_002",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh? You're noticing my hair today?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose I did spend a little longer on it this morning. The humidity's been awful."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_hair_003",
+      "weight": 11,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "That's kind of you to say. I've been wondering if I should try a different style soon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Something shorter, maybe? Though I've had it this length for so long I'm not sure I'd recognize myself."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_hair_004",
+      "weight": 9,
+      "min_level": 9,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. My mother always insisted on a particular cut when I was younger."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's... nice being able to decide for myself what suits me."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_hair_005",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "You always notice the small things, don't you?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I trimmed the ends last week. They were starting to split from tying it back so often."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It feels lighter now. Less weight pulling at the roots by evening."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_hair_006",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Careful, or I'll start thinking you have a preference."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'd mind. It's... pleasant, having someone pay attention to the details."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_hair_007",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. I appreciate that more than you might realize."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There were times I didn't feel very comfortable in my own appearance."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Hearing you say things like this... it helps."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_hair_008",
+      "weight": 7,
+      "min_level": 13,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been reading about traditional Alolan hair ornaments lately."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Some of the designs incorporated feathers from specific Pok\u00e9mon\u2014symbolic rather than decorative."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's fascinating how personal adornment carried cultural meaning beyond aesthetics."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose a simple ribbon isn't quite the same thing."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_hair_009",
+      "weight": 8,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, when we were apart... I used to wonder if you'd still recognize me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Silly, isn't it? But I'd changed so much. My hair, my clothes, the way I carried myself."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When you said this just now... it reminded me that you do. You see me."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_hair_010",
+      "weight": 6,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "W-Well. That's... quite a compliment."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've never been very good at accepting them gracefully, have I?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But... thank you. For noticing. For saying it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It means a great deal coming from you."
+        }
+      ]
+    }
+  ]
+}

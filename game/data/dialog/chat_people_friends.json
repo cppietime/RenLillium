@@ -1,0 +1,357 @@
+{
+  "pool_id": "chat_people_friends",
+  "responses": [
+    {
+      "id": "chat_people_friends_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Have you seen Hau lately? He's probably off somewhere looking for malasadas again."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember during the island challenge, he'd stop at every malasada shop we passed. Some things never change."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui sent me a message earlier. He's been busy with the Battle Tree's international tournament preparations."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He asked me to pass along his regards. He says you should visit the lab more often when your schedule allows."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_003",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet invited me for tea last week. She's been studying some fascinating dimensional resonance patterns."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We talked for hours. It's nice having colleagues who understand the more... unusual aspects of our research."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_004",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion messaged me yesterday. He's been traveling to other regions, looking into some old Team Skull contacts."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He doesn't say much in his messages, but I can tell he's doing well. He always sends a photo of whatever local Pok\u00e9mon he's encountered."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_005",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "Wicke stopped by the lab recently. She's been managing the Aether Foundation's conservation initiatives while Lusamine recovers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She sends her regards. And she insisted I take a box of those traditional sweets she knows I like. Some habits are hard to break."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_006",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I ran into Hau at the market yesterday. He was carrying three boxes of malasadas and complaining they 'weren't enough for a proper snack.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When I asked who they were for, he said, 'Me, obviously. But I might share one if you ask nicely.' He hasn't changed a bit."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_007",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I heard from Plumeria recently. She's been working with some of the former Team Skull members on community programs in Ula'ula."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Guzma's apparently helping too, in his own way. She said he mostly grunts and moves heavy equipment, but he shows up. That's progress."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_008",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you remember that night on Exeggutor Island? When we all stayed up watching the stars after the trial?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Hau fell asleep on Gladion's shoulder. Gladion didn't move for an hour because he didn't want to wake him. I think about that sometimes."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_009",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion's been writing more regularly now. Not just the occasional photo\u2014actual messages about what he's finding."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He mentioned a researcher in Galar studying Ultra Wormhole residue. I've been reading their papers. It's... good. To have this kind of conversation with him."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_010",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet and Professor Kukui are collaborating on a joint paper about Z-Crystal resonance across regions."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They've asked me to contribute a section on the Alolan variants. It's a little intimidating, honestly. But they wouldn't have asked if they didn't think I was ready."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_011",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been thinking we should organize a proper gathering sometime. All of us\u2014Hau, the professors, Gladion if he's in the region."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Just a simple meal. No crises, no missions. Just... people who've been through something together, sharing a table. It feels overdue."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_012",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Everyone's been asking after you, by the way. Hau, the professors, even Wicke mentioned you in her last message."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange, sometimes. Being the one people ask about you instead of the other way around. But nice, too."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_013",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau tried to teach me his 'secret malasada detection technique' last week. It involves sniffing the air dramatically and spinning in circles."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I humored him. We found a shop two blocks away. He was insufferably pleased with himself. I didn't have the heart to tell him I'd already smelled it."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_014",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "The research team at the lab has grown. Three new assistants started this month\u2014all recent graduates from the Trainer's School."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui put me in charge of their orientation. Me. Teaching newcomers. I still remember being the one who didn't know where anything was."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_015",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You never told me about the time you and Hau got stuck in that cave on Akala. He mentioned it at lunch yesterday."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Something about a 'strategic retreat' from a wild Gumshoos? He made it sound very heroic. I'm assuming the reality involved more screaming."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_friends_016",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about how different everything is now. Five years ago, I could barely speak to strangers without freezing up."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I have colleagues who respect my work, a brother who actually talks to me, friends who invite me to ordinary things... and you. It's a lot to hold sometimes. In a good way."
+        }
+      ]
+    }
+  ]
+}

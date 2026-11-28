@@ -1,0 +1,105 @@
+{
+  "pool_id": "do_outfit_purple_dress",
+  "responses": [
+    {
+      "id": "do_outfit_purple_dress_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've changed into the dress you asked about. It's... quite elegant, isn't it? The purple shade reminds me of the Alolan twilight."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you for the anniversary gift. I appreciate you remembering."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_purple_dress_002",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Well? What do you think? I haven't worn this since the Masters ceremony."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It still fits, which is a relief. I wasn't entirely sure after everything that's happened since then."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You have a good memory for these things. I'm touched you wanted to see it again."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_purple_dress_003",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're staring. Is there something on my face, or are you just admiring the dress?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember you were rather distracted that evening too. Between the ceremony and Nebby's evolution, you barely said two words to me the whole night."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose you've made up for it since then."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_purple_dress_004",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "This dress holds a lot of memories. The first time I wore it, I was terrified of what the future might bring."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now... standing here in it with you, years later, I feel like I've become someone I'm actually proud of."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. For asking me to wear it. For being part of every step since."
+        }
+      ]
+    }
+  ]
+}

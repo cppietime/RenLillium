@@ -1,0 +1,229 @@
+{
+  "pool_id": "chat_pokemon_primarina",
+  "responses": [
+    {
+      "id": "chat_pokemon_primarina_001",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Primarina's evolution line is quite fascinating from a biological standpoint. The transition from Popplio to Brionne involves such a dramatic shift in both physiology and behavior."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I remember reading that their vocal cords restructure completely during evolution, which allows for those complex melodic performances. It's rather remarkable, isn't it?"
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_primarina_002",
+      "weight": 12,
+      "min_level": 11,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Your Primarina has such a commanding presence during battles. The way it controls water balloons with its voice alone..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "admiration"
+          },
+          "speaker": "lillie",
+          "dialogue": "It reminds me of the performances we'd see in Alola's festivals. There's an artistry to it that goes beyond simple technique."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_primarina_003",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you remember when your Popplio was still learning to balance those water balloons on its nose?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "It would get so frustrated whenever they popped. I think Brionne was relieved to finally have better control over them."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_primarina_004",
+      "weight": 11,
+      "min_level": 13,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been reading about Primarina's singing abilities in some of the older Alolan texts. Apparently, each colony develops its own distinct dialect of songs."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "It makes me wonder if your Primarina has incorporated any local variations into its repertoire since evolving. Have you noticed anything like that?"
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_primarina_005",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I catch Primarina humming to itself when it thinks no one is listening."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's a rather endearing habit, honestly. Reminds me that for all its elegance in battle, it's still the same Pok\u00e9mon that used to practice its scales until everyone nearby had them memorized."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_primarina_006",
+      "weight": 9,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui mentioned that Primarina's Z-Move, Oceanic Operetta, creates a resonance that can actually affect the molecular structure of water."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "The implications for hydrodynamics research are intriguing. Though I suspect Primarina itself is more concerned with hitting the right notes than the physics behind them."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_primarina_007",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I was watching Primarina interact with Nebby the other day. Solgaleo didn't seem to know what to make of the water balloons at first."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "But Primarina just... offered one to him, like it was the most natural thing in the world. Nebby looked so bewildered when it popped harmlessly on his mane."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_primarina_008",
+      "weight": 7,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange to think that the Popplio you chose as a starter has become this magnificent Primarina."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've seen so much of that journey firsthand. From those first wobbly water balloons to the performances that can calm even the roughest seas. You've both come so far."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_primarina_009",
+      "weight": 6,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Primarina's songs have been helping me focus while I work on the Z-Crystal resonance data lately."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's something about the frequency range that seems to... settle the mind, I suppose. I've even caught myself humming along without realizing it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Don't tell your Primarina I said that, though. It might get ideas about charging me for background music."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_primarina_010",
+      "weight": 15,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Your Primarina seems to be in good spirits today. Its voice has been carrying all the way to the lab."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I assume that means training went well? Or perhaps it's just showing off for anyone who'll listen."
+        }
+      ]
+    }
+  ]
+}

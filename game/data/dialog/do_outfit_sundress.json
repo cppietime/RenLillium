@@ -1,0 +1,107 @@
+{
+  "pool_id": "do_outfit_sundress",
+  "responses": [
+    {
+      "id": "do_outfit_sundress_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've changed into the sundress, like you asked. It's... well, it's the one I wore during the island challenge, so it holds a lot of memories."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I hope it's alright. I know it's not exactly formal research attire, but it's comfortable for Alola's climate."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_sundress_002",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Here I am in the sundress. You have a good memory \u2014 I didn't think you'd remember this one specifically."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange, isn't it? Back then I could barely speak to strangers without freezing up. Now I'm wearing the same dress for you, years later, and it feels... natural."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_sundress_003",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "The iconic sundress, requested by the iconic Champion. Should I strike a pose too, or is the outfit enough?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Honestly, I'm a little surprised you remembered it. Between the research papers and the Battle Tree schedule, I'd have thought my wardrobe was low on your priority list."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose you've always paid more attention than you let on."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_sundress_004",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "married",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You asked for the sundress again. Even after everything \u2014 the wedding, the rings, the life we've built \u2014 you still want to see me in this."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I used to wear it because it was the only thing that felt like *me* when everything else was falling apart. Now I wear it because you asked, and because it reminds me how far we've both come."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. For remembering the small things, even when the big things have changed so much."
+        }
+      ]
+    }
+  ]
+}

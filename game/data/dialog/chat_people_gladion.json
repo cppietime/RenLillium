@@ -1,0 +1,327 @@
+{
+  "pool_id": "chat_people_gladion",
+  "responses": [
+    {
+      "id": "chat_people_gladion_001",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion was here earlier. He dropped off some research papers Professor Burnet asked for, and... well, he stayed for tea."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He doesn't say much, but he listens. Always has. Even when we were little and I'd talk about the most ridiculous things, he'd actually pay attention."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's funny. People think he's intimidating, but he's really just... careful. With people, I mean. With Pok\u00e9mon too."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_gladion_002",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You've battled Gladion, haven't you? What did you think?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He takes battling seriously. Always has. When we were children, he'd set up these elaborate training courses in the gardens at Aether Paradise. I wasn't allowed to participate, but I watched sometimes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He's intense, but not cruel. There's a difference. He pushes himself and his Pok\u00e9mon because he wants to protect them, not because he wants to dominate."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_gladion_003",
+      "weight": 8,
+      "min_level": 5,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion and I are very different, you know. He's always been the one who confronts things directly. I... I used to hide. Behind books, behind doors, behind other people."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But he never resented me for it. He protected me instead. Even when he couldn't fix things, he made sure I had space to breathe."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think that's why we understand each other, even when we disagree. We survived the same things, just... in different ways."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_gladion_004",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion texted me yesterday. Just a photo of a malasada he found at a shop in Heahea. No message, just the photo."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That's... basically a love letter, in Gladion-speak. He knows I like the ones with the custard filling."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He won't say 'I'm thinking of you' or 'hope you're well.' He'll send a picture of food, or a research article he thinks I'll find interesting, or a rock he found that 'reminded him of a Z-Crystal formation.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It took me years to realize that's how he shows he cares. Now I just send him photos of my own lunch in return."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_gladion_005",
+      "weight": 9,
+      "min_level": 7,
+      "max_level": 12,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "has_nebby",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "When Nebby... when Solgaleo first appeared, Gladion was the first person I called. Before the professors, before anyone."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He arrived within an hour. Didn't ask questions, didn't make a scene. Just stood beside me while I tried to process what was happening."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Later, he admitted he'd been tracking Ultra Wormhole readings for months on his own. Not for the Foundation. For *us*. So he'd know if anything came back."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He never mentions it. But I know. I've always known."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_gladion_006",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You and Gladion have an interesting dynamic. You're both... stubborn. In different ways."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He respects you, though. I can tell. He doesn't respect many trainers. He thinks most people battle for the wrong reasons."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But he watched your matches at the League. All of them. He had opinions on your team composition, your strategy, even your timing on Z-Moves."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He'll never say it to your face, obviously. But he told me. In his own way. 'He's not careless.' That's high praise from him."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_gladion_007",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion and Silvally... it's a complicated bond. You can see it when they're together."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He named it. Chose the name himself after everything. 'Silvally' \u2014 like 'silver' and 'ally.' He spent weeks researching name origins, of all things."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "People see a trainer and a powerful Pok\u00e9mon. I see a boy who grew up watching something suffer, and decided he'd be the one to make it stop."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They saved each other. I think Gladion knows that, even if he'd never put it into words."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_gladion_008",
+      "weight": 9,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "We argued last week. About Mother. About whether visiting her more often would help or just... reopen things."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion thinks I should try harder. That she's changed, that she's trying, that family means showing up even when it's difficult."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think... I think 'trying' doesn't erase what happened. And showing up when you're not ready isn't brave. It's just another way of losing yourself."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We didn't resolve it. We rarely do. But he brought me a malasada the next day. Custard filling. No note needed."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_gladion_009",
+      "weight": 7,
+      "min_level": 11,
+      "max_level": 16,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "married",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder what Gladion thinks about... all of this. Us. Our lives now."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He's never asked about marriage or anything like that. Not directly. But he notices things. He noticed when I started wearing my hair differently. When I changed my research focus."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think he's waiting. For me to be certain. For things to feel settled. He's protective that way, even now."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If you ever did ask, he'd probably just grunt and say 'don't make her regret it.' Which is... actually the most Gladion thing possible."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_gladion_010",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion's been staying on Ula'ula more often lately. He says it's for research \u2014 something about mineral deposits near the mountain."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I think he also likes the quiet. The space. Aether Paradise was never really a home for either of us, and his apartment in Hau'oli feels... temporary."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He's building something there. Not a house, exactly. A place. With a proper lab, and room for Silvally, and... I don't know. Just *his*."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm glad. He deserves that. We both do."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_gladion_011",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a photo on my desk. The three of us \u2014 Mother, Gladion, and me \u2014 taken at some Foundation gala years ago."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We're all smiling. Perfect family. If you didn't know better, you'd think we were happy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion hates that photo. He says it's a lie. But I keep it anyway. Not because I believe the smile. Because it reminds me that we *were* there together. The three of us. Once."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think that's the most honest thing about our family. We existed. We mattered to each other. Even when we were falling apart."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_gladion_012",
+      "weight": 9,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "married",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion came to the ceremony. He stood where family stands. Didn't give a speech, didn't make a toast. Just... stood there."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Afterward, he handed me a small box. Inside was a key. To the place on Ula'ula. 'There's a room,' he said. 'For when you need quiet. Or when you don't.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He looked at you, then. Just for a second. 'Take care of her. Or I'll know.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You laughed. He almost smiled. Almost. I've known him twenty years and I've seen him *almost* smile maybe five times."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That counts as a win, I think."
+        }
+      ]
+    }
+  ]
+}

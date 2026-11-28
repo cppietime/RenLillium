@@ -1634,7 +1634,7 @@ style status_text:
 screen status_screen():
     frame:
         xalign 0.02
-        yalign 0.95
+        yalign 0.05
 
         xmaximum 400
         padding (15, 15)
@@ -1657,23 +1657,41 @@ screen interaction_choice(items):
         yalign 0.95
 
         xmaximum 400
+        ymaximum 1000
         padding (15, 15)
 
         background "#222222CC"
 
-        vbox:
-            spacing 8
+        viewport:
+            scrollbars "vertical"
+            mousewheel True
+            draggable True
+            yfill False
 
-            for i in items:
+            vbox:
+                spacing 8
+                ymaximum 1000
 
-                textbutton i.caption:
-                    action i.action
+                for i in items:
 
-                    xfill True
-                    text_size 40
-                    text_xalign 0.0
-                    background '#444444AA'
-                    hover_background '#777777DD'
-                    padding (12, 30)
+                    textbutton i.caption:
+                        action i.action
+
+                        xfill True
+                        text_size 40
+                        text_xalign 0.0
+                        background '#444444AA'
+                        hover_background '#777777DD'
+                        padding (12, 30)
     
     use status_screen
+
+transform fit_screen:
+    xysize (config.screen_width, config.screen_height)
+    fit "cover"  # Scales to fill the entire screen without stretching (crops excess)
+    align (0.5, 0.5)
+
+transform fit_char:
+    xysize (config.screen_width, config.screen_height)
+    fit "contain"
+    align (0.5, 0.5)

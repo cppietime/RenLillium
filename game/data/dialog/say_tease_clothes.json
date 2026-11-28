@@ -1,0 +1,271 @@
+{
+  "pool_id": "say_tease_clothes",
+  "responses": [
+    {
+      "id": "say_tease_clothes_001",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Wh-What's wrong with my clothes? I chose this outfit carefully this morning. It's perfectly appropriate for the weather, and... and I thought it looked nice."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're just saying that to tease me, aren't you? I can tell when you're being playful."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_clothes_002",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh? And what exactly is wrong with what I'm wearing today? Too many layers? Not enough? The wrong shade of white?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Should I consult you every morning before getting dressed? I'm sure you'd make a wonderful fashion advisor. Very professional."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_clothes_003",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "This is just what I wear to the lab. It's practical, comfortable, and the sleeves don't get in the way when I'm handling equipment."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though I suppose I could make more of an effort when I know I'll be seeing you... Not that I'm admitting that or anything."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_clothes_004",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "surprise"
+          },
+          "speaker": "lillie",
+          "dialogue": "This? You gave this to me, remember? For my birthday two years ago?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Of course I wear it. It's one of my favorite things. You have surprisingly good taste when you're not picking out those ridiculous shirts."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_clothes_005",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I get cold easily, alright? It's not my fault Alola's 'winter' still feels like a mild autumn to everyone else."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Besides, layers mean I can take something off if I get too warm. It's called being prepared. Something you could stand to learn."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_clothes_006",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "A Popplio? Really? I think you're imagining things. This pattern is just... geometric. Abstract."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though if you squint hard enough, I suppose that swirl does look a bit like a water spout. Fine. You caught me. It reminded me of Nebby's first evolution."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_clothes_007",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... well... I may have chosen this because you once mentioned you liked the color. In passing. Months ago."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's not a big deal. I just... I like when you notice things. Even small things. Especially small things."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_clothes_008",
+      "weight": 7,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "has_sundress",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "The sundress? You're the one who picked it out. Don't pretend you don't remember."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though I suppose it is a little unfair of me to wear it when I know you have a weakness for it. Who's teasing whom now?"
+        }
+      ]
+    },
+    {
+      "id": "say_tease_clothes_009",
+      "weight": 7,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're right. I do tend to dress rather... properly. Even when there's no one around to impress but you."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Maybe I should take a page from your book. Show up to the lab in a tank top and shorts one day. See if Professor Kukui notices."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_clothes_010",
+      "weight": 6,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You notice everything, don't you? The earrings I started wearing last week. The way I pinned my hair differently yesterday."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I suppose I do think about what you might like. Not in a calculated way. Just... when I'm choosing between two things, and one of them makes me think of you, I reach for that one."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pool_id": "gift_clothes_swimsuit",
+  "responses": [
+    {
+      "id": "gift_clothes_swimsuit_001",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "This is... quite a bit more revealing than what I usually wear."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The translucent layers do help a little, I suppose. They add a nice touch without being too overwhelming."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you for thinking of me. It's a lovely colour, and the fabric feels comfortable."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I imagine we'll have plenty of opportunities to use it once the weather warms up properly."
+        }
+      ]
+    }
+  ]
+}

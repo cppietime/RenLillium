@@ -5,7 +5,8 @@
 
 define lillie = Character("Lillie")
 define elio = Character("Elio")
-
+define professor_kukui = Character("Professor Kukui")
+define student_a = Character("Student A")
 
 # The game starts here.
 
@@ -14,7 +15,7 @@ init python:
 
 label before_main_menu:
 
-    $ load_state()
+    # $ load_state()
 
     return
 

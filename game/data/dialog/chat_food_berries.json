@@ -1,0 +1,395 @@
+{
+  "pool_id": "chat_food_berries",
+  "responses": [
+    {
+      "id": "chat_food_berries_001",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Did you know there are over sixty documented berry varieties in the Alolan islands alone? Professor Burnet showed me a regional survey last week."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Oran and Sitrus are the most common for healing, of course, but some of the rarer ones have quite specific effects."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been meaning to ask \u2014 do you keep a stock of Cheri berries for battle? They're invaluable against paralysis."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_002",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Nebby has developed a rather stubborn preference for Lum berries. He refuses most others unless they're mixed into something."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Considering he's a legendary Pok\u00e9mon, I find it endearingly ordinary that he's picky about snacks."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Clefairy, on the other hand, will eat almost anything sweet. She once stole an entire basket of Pecha berries from the lab counter."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_003",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Leppa berries are essential for restoring move PP during extended training sessions. I keep a dedicated planter for them."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Vulpix seems to enjoy the slightly spicy ones \u2014 Cheri, Rawst, that sort of thing. It suits her fire typing, I suppose."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Ribombee prefers the tiny, sweet varieties like Mago or Figy. She can be quite particular about ripeness."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_004",
+      "weight": 9,
+      "min_level": 7,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Comfey has the most fascinating relationship with berries \u2014 she weaves the flowers and leaves into her ribbon, not just the fruit."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've watched her select specific Oran blossoms for their scent, then carefully arrange them. It's almost artistic."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Primarina, meanwhile, freezes Chesto berries into little treats. She uses her voice to create the perfect texture."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_005",
+      "weight": 7,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Polteageist is... an experience. He insists on steeping certain berries into his tea blend. Sitrus for body, Wiki for brightness."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He once turned his nose up at a perfectly good batch because the Persim berries were 'insufficiently astringent.' His words, not mine."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've learned not to question a ghost-type's palate. It's simpler to just keep the pantry stocked."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_006",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "From a research perspective, berries are remarkable. Their chemical compounds interact with Pok\u00e9mon physiology in ways we're still cataloguing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A Sitrus berry's restorative properties scale with the Pok\u00e9mon's maximum HP \u2014 that alone suggests a sophisticated biological mechanism."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm currently comparing growth patterns between Alolan and Kantonian variants. The climate differences produce measurable potency variations."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_007",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "When we were traveling, I always made sure we had Chesto berries for early mornings. Neither of us functioned well without them."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Nebby would wake up at dawn regardless, but the rest of us needed a little help shaking off sleep."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a small thing, but... those routines became comforting. Familiar, even in unfamiliar places."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_008",
+      "weight": 9,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "You've gotten better at anticipating which berries your team needs mid-battle. I noticed during the last Battle Tree exhibition."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Primarina's Lum berry timing against that status-heavy team was particularly sharp. You've always had good instincts, but the precision has improved."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's satisfying to watch. Not that I'm keeping track or anything."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_009",
+      "weight": 7,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been experimenting with cross-pollinating Enigma and Starf berries. The resulting hybrid has... unusual energy signatures."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui says I should submit a paper, but the sample size is too small for meaningful conclusions. Still, the preliminary data is intriguing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Would you like to see the growth logs? I value a second perspective, especially from someone who understands battle applications."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_010",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion sent me a care package last month. Mostly protein bars and technical manuals, but tucked at the bottom \u2014 a tin of rare Kalosian berries."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Petaya and Salac. He didn't include a note, but I know he remembered Vulpix likes the spicy ones."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He expresses concern through practicality. It's very him, and I wouldn't have it any other way."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_011",
+      "weight": 6,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Aether Foundation's conservation division maintains a seed vault for endangered berry species. Wicke invited me to consult on their cataloguing system."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Some varieties haven't been seen in the wild for decades. Preserving their genetic material feels... important, in a quiet way."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not the same as the work I did before, but it matters. Different kind of protection, I suppose."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_012",
+      "weight": 9,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "I planted a small berry garden behind the lab. Nothing elaborate \u2014 just enough for the team and occasional sharing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Nebby helps with the heavier planters. Clefairy 'supervises' from a shaded rock. Ribombee pollinates more efficiently than any tool."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's become a Sunday routine. Would you like to come by this weekend? There should be Oran and Pecha ready for picking."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_013",
+      "weight": 7,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "This is slightly embarrassing, but I once tried making a berry reduction sauce for a dinner I was nervous about."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I used Liechi berries for the spice kick. The resulting steam cleared the entire lab's sinuses. Professor Burnet still teases me about it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The team enjoyed it, though. Polteageist declared it 'aggressively aromatic' and requested the recipe."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_014",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about how different things were when we first met. I couldn't have imagined discussing berry hybridization over tea."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Back then, I barely knew an Oran from a Sitrus. You taught me the practical side \u2014 which ones to carry, when to use them."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now we're comparing growth logs and debating cross-pollination. It's a nice kind of progress, isn't it?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_berries_015",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a Berry Master in Hoenn who supposedly cultivated a variant that responds to Z-Power resonance. Purely theoretical, of course."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But if such a thing exists... imagine the applications. Berries that activate in sync with a Z-Move, enhancing specific effects."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's the kind of research that makes me excited to come to work every morning. Thank you for indulging my enthusiasm."
+        }
+      ]
+    }
+  ]
+}

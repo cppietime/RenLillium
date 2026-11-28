@@ -1,0 +1,215 @@
+{
+  "pool_id": "chat_personal_regrets",
+  "responses": [
+    {
+      "id": "chat_personal_regrets_001",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose everyone has things they'd do differently if they could. Small choices, mostly. A class I didn't take. A book I meant to read. Nothing that changed the course of anything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose even small choices add up eventually. That's the uncomfortable part."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_regrets_002",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There was a research symposium in Kanto I declined to attend. I told myself I needed to focus on my current project, but honestly? I was nervous about presenting. About being evaluated by people I didn't know."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I still wonder what connections I might have made. What I might have learned. It's a small thing, but it lingers."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_regrets_003",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you have any? Regrets, I mean. You don't have to share them, obviously. I'm just... curious how you think about it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Some people say they have none. That everything led them here. Others carry lists. I'm never sure which is healthier."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_regrets_004",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I used to regret not telling my mother how I felt. Earlier. More clearly. Before everything fractured beyond repair."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I've come to understand... she wasn't in a place to hear it. And I wasn't in a place to say it without breaking. Timing matters, even for honesty."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_regrets_005",
+      "weight": 9,
+      "min_level": 13,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a Pok\u00e9mon I didn't help. Years ago, during the island challenge. A wild Cubone that had been separated from its mother. I saw it, and I... hesitated. Worried I'd make things worse. By the time I decided to act, it was gone."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I still think about it sometimes. Whether it found its way. Whether someone else helped. Whether my hesitation cost it something I can't measure."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_regrets_006",
+      "weight": 8,
+      "min_level": 14,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Funny thing about regrets. The ones that sting aren't usually the dramatic mistakes. They're the quiet omissions. The 'I love you' not said. The hand not held. The question not asked because you were afraid of the answer."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "At least, that's how it works for me. Is it the same for you?"
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_regrets_007",
+      "weight": 9,
+      "min_level": 15,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I regret how long it took me to believe you'd stay. Not because you gave me reason to doubt... but because I'd learned to expect people to leave. To choose other priorities. Other lives."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Every month you wrote from Alola while I was in Kanto, every visit, every patient conversation... they were evidence. And I still struggled to trust it. That's the regret. Not your actions. My slowness."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_regrets_008",
+      "weight": 7,
+      "min_level": 16,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder if Gladion regrets staying in Alola while I left. Or if I regret leaving while he stayed. We've never really discussed it directly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He protects people by staying close. I thought I had to go away to become someone who could protect. Different strategies. Same instinct. I'm not sure either of us got it perfectly right."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_regrets_009",
+      "weight": 8,
+      "min_level": 17,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a version of my life where I never fled Aether. Where I stayed, and suppressed, and became... something smaller. Harder. Someone who could survive that environment by becoming part of it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I don't regret leaving. But I sometimes mourn the person I might have been if I'd had the courage to change things from inside. The researcher who reforms the foundation. The daughter who saves her mother."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Fantasy, obviously. But the mind offers it anyway."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_regrets_010",
+      "weight": 7,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know what I regret most right now? That I spent so many years thinking regret was a sign of failure. That if I were stronger, better, wiser... I wouldn't have any."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But regret is just... evidence that you care about outcomes. That you're paying attention. That you're capable of learning."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The only people without regrets are the ones who never risked anything that mattered. I'd rather have my list."
+        }
+      ]
+    },
+    {
+      "id": "chat_personal_regrets_011",
+      "weight": 6,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "If I could go back to the day Nebby and I left Aether... I'd still leave. That much I know. But I'd tell that terrified girl: 'You're going to meet someone who changes everything. Who sees you. Who stays.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And I'd tell her: 'It's going to hurt before it heals. But you're stronger than you know. And you're never going to be alone again.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not a practical change. But maybe the only one that matters."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "pool_id": "say_sentiments_happy",
+  "responses": [
+    {
+      "id": "say_sentiments_happy_001",
+      "weight": 12,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm glad to hear that. It's always nice when you visit."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Would you like some tea? I can put the kettle on."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_happy_002",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "That makes me happy too. I was just organizing some notes on Z-Crystal resonance patterns..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I'm glad for the distraction. Research can wait a little while."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_happy_003",
+      "weight": 11,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You say that like I might have doubted it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I know you're happy to be here. You always have that look when you walk through the door."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_happy_004",
+      "weight": 9,
+      "min_level": 4,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm happy you're here too. It's been a long week with the professors reviewing my latest paper."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Having you around makes everything feel a bit more... manageable."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_happy_005",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh? And here I thought you only came by for the malasadas I keep in the kitchen."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm teasing. I know that's only... maybe thirty percent of the reason."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_happy_006",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm happy you're here. I was actually thinking about you earlier today."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Something reminded me of that time on Exeggutor Island. The way the light hit the water..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm glad we have more moments like this now."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_happy_007",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "That means a lot to hear. There were times I wasn't sure I'd ever feel this... settled."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Having you here, having this life in Alola... it's more than I ever expected."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_happy_008",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Good. Because I've already set aside that book you like for us to read later."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And I made sure to buy the malasadas from the place in Malie City. The ones with the custard filling."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_happy_009",
+      "weight": 6,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embrace"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm happy you're here too. More than I can easily put into words."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Stay for a while? There's nowhere else I'd rather you be."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_happy_010",
+      "weight": 15,
+      "min_level": 1,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "That's good to hear. I've got a fresh pot of tea and absolutely no urgent deadlines for the next hour."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Perfect timing, really."
+        }
+      ]
+    }
+  ]
+}

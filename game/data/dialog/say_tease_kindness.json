@@ -1,0 +1,291 @@
+{
+  "pool_id": "say_tease_kindness",
+  "responses": [
+    {
+      "id": "say_tease_kindness_001",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Wh-What? I was just... It didn't seem like something that needed a second thought. The Pikipek's nest had fallen, and the chicks were cold."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're making it sound like I did something extraordinary. Anyone would have done the same."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though... thank you. For noticing, I mean. Even if you are teasing me about it."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_kindness_002",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "annoyance"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, hush. Offering Professor Burnet a cup of tea when she's been up all night analyzing Z-Crystal resonance data isn't 'saintly behavior.' It's basic consideration."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "And I only made enough for two because I knew you'd want some too. Not because I'm 'incurably thoughtful.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You're impossible when you decide to be."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_kindness_003",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, for someone who claims to be teasing me, you have a very strange way of going about it. 'Oh no, Lillie, how dare you stay up late helping that lost Cubone find its mother.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Should I start keeping a tally? 'Kindness infractions committed by Lillie: seventeen this week alone.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though if you're counting, you might want to check your own record. I seem to recall someone giving up their malasada for a hungry Munchlax last Tuesday."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_kindness_004",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Is there a particular reason you're focusing on this today? Not that I mind, but it's... unusual."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I suppose I've just never seen kindness as something remarkable. It's simply... how I'd want to be treated. How everyone deserves to be treated."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But if it makes you smile to call me 'Alola's unofficial guardian angel,' then I suppose I can tolerate the title."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_kindness_005",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "That was years ago. The Popplio incident at the tide pools... I was thirteen, and I thought I could carry three exhausted Water-types back to the Pok\u00e9mon Center by myself."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "You didn't have to remind me that you ended up carrying *me* halfway there. Along with the Popplio. And the Wingull. And the Pyukumuku."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My point stands. I would do it again. Even knowing the outcome."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_kindness_006",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder if you tease me about this because you genuinely find it amusing... or because you're trying to tell me something without saying it directly."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Like the time you brought me soup when I had that terrible cold during the Necrozma research crunch. You didn't say 'I'm taking care of you.' You just... did it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "So perhaps we're more alike in that regard than you're willing to admit."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_kindness_007",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're in a particularly teasing mood today. Did something happen? Or are you just enjoying watching me turn pink?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Fine. Yes, I rearranged my entire research schedule to help Hau prepare for his grandmother's birthday celebration. Yes, I stayed up until three assembling that ridiculous malasada tower."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And yes, I would absolutely do it again. His grandmother's smile was worth every sleepless hour. There. Happy now?\"}]}, {"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The difference is that you've always seen it. Even when I couldn't see it in myself."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "So tease me all you like. I've learned to recognize it for what it really is."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_kindness_009",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, there's a hypothesis I've been considering. That your persistent teasing about my 'excessive kindness' is actually your way of documenting it."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "A long-term observational study: 'Subject Lillie: Compulsive Helper or Simply Reasonable Person?' With you as the principal investigator, naturally."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If that's the case, your methodology could use some work. You're far too invested in the subject for proper scientific detachment."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_kindness_010",
+      "weight": 10,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "There was a time I would have apologized for being 'too soft.' Spent nights wondering if my kindness made me weak, or foolish, or... easy to take advantage of."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Then someone very stubborn spent years showing me that gentleness isn't the same as fragility. That caring for others doesn't require losing yourself."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "So when you tease me about it now? It doesn't sting. It just reminds me how far I've come. And who walked beside me the whole way."
+        }
+      ]
+    }
+  ]
+}

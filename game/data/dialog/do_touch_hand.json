@@ -1,0 +1,155 @@
+{
+  "pool_id": "do_touch_hand",
+  "responses": [
+    {
+      "id": "do_touch_hand_001",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh... Yes, of course."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Your hand is warm. It's... nice."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hand_002",
+      "weight": 12,
+      "min_level": 3,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "You have a habit of doing that when I'm in the middle of something, don't you?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining. It's a good habit."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hand_003",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hmm? What is it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You're looking at our hands like you've never seen them before."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They're just hands, you know. Although... I suppose yours are a bit rough from all that training."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hand_004",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're trembling a little. Is everything all right?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Here... just breathe. I'm not going anywhere."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hand_005",
+      "weight": 12,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Someone's awfully clingy today."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I mind. It's... actually rather nice, having you this close."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Even if it does make it difficult to turn the page of my book."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_hand_006",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "married",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I used to be so uncertain about everything. About whether I was allowed to want things for myself."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And now here you are, holding my hand like it's the most natural thing in the world."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Like you've always belonged here. Like I have."
+        }
+      ]
+    }
+  ]
+}

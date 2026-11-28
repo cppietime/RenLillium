@@ -1,0 +1,47 @@
+{
+  "pool_id": "gift_clothes_solgaleo",
+  "responses": [
+    {
+      "id": "gift_clothes_solgaleo_001",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "surprise"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh... this is..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... I don't know what to say. It's beautiful, but it's also..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "You remembered. Nebby... Solgaleo. The pattern on the fabric, the headpiece..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. Truly. I'll treasure this."
+        }
+      ]
+    }
+  ]
+}

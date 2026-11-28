@@ -1,0 +1,225 @@
+{
+  "pool_id": "chat_people_hau",
+  "responses": [
+    {
+      "id": "chat_people_hau_001",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau... he really hasn't changed much, has he? Still the same cheerful boy who treats every meal like a personal celebration."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember during the island challenge, he once tried to convince a street vendor in Heahea City that malasadas counted as a balanced breakfast."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The vendor looked so confused. Elio just shook his head and bought two extra to keep the peace."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_hau_002",
+      "weight": 12,
+      "min_level": 3,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, Hau's enthusiasm is genuinely infectious. There were days on the trail when I felt completely overwhelmed, and he'd just... appear with a grin and a snack."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not even a proper meal sometimes. Just a bag of Pok\u00e9 Beans or a half-squashed malasada he'd been saving in his pocket."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It shouldn't have helped as much as it did. But somehow, it always did."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_hau_003",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been watching Hau's development as a Trainer with interest. He started out battling almost entirely on instinct and enthusiasm."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But lately, I've noticed him pausing more during matches. Considering type matchups, predicting switches... he's actually thinking strategically now."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a quiet kind of growth. The sort that sneaks up on you when you're not looking for it."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_hau_004",
+      "weight": 9,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hala must be proud of him. Hau carries his grandfather's legacy differently than I think people expect."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He doesn't try to replicate Hala's battling style or his gravitas. He just... brings his own self to it. The enthusiasm, the kindness, the terrible snack habits."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And somehow that honesty makes him a stronger Trainer than if he'd tried to be someone else."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_hau_005",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I forget how young Hau was when all of this started. Younger than me, even, and I felt like a child half the time."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He lost his father before he really knew him. Grew up with Hala as his primary anchor. And he still manages to greet every day like it's personally delighted to see him."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That's not naivety. That's a choice. A rather brave one, when you think about it."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_hau_006",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Elio and Hau have this... rhythm. You've seen it. They don't need to explain things to each other."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "One of them starts a sentence, the other finishes it. Usually with a joke or a completely absurd hypothetical scenario."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I used to feel a little left out, watching them. Now I just... appreciate that they have that. Everyone deserves a friendship like that."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_hau_007",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I wonder what Hau wants for himself, long-term. Not as Hala's grandson, or Elio's rival, or the Kahuna's successor."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He's mentioned the Battle Tree. Maybe traveling to other regions. But he says it with this lightness that makes it hard to tell how serious he is."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Part of me thinks he'll figure it out by accident. Just wander into his future while looking for a good lunch spot."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And knowing him, he'll probably bring enough malasadas for the whole region when he does."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_hau_008",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "If Hau ever opens that malasada franchise he jokes about, I'm investing. Purely for the dividend of unlimited pastries, obviously."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose I should ask Elio first. He'd claim first rights as 'Chief Taste Tester' or whatever ridiculous title he'd invent."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Honestly, the two of them. Sometimes I think they're still twelve-year-olds who never quite grew up."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Then Hau shows up at the lab with a perfectly brewed cup of tea for Burnet and a progress report on his team's training regimen."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And I remember. He *has* grown up. He just brought the best parts of being twelve along with him."
+        }
+      ]
+    }
+  ]
+}

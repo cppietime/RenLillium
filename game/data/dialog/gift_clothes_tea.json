@@ -1,0 +1,55 @@
+{
+  "pool_id": "gift_clothes_tea",
+  "responses": [
+    {
+      "id": "gift_clothes_tea_001",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "surprise"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh my... this is quite something, isn't it?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... I've never worn anything quite like this before. The color is so vivid, and all the little details..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "But it's lovely, truly. You have a knack for finding things that feel... unexpectedly right."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. For this, and for... well, for knowing me well enough to choose something that makes me feel a little braver than usual."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though I suppose I should be careful not to chase any white rabbits while wearing it. I'm not sure my research schedule allows for trips down rabbit holes."
+        }
+      ]
+    }
+  ]
+}

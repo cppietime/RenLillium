@@ -1,0 +1,445 @@
+{
+  "pool_id": "chat_pokemon_nebby",
+  "responses": [
+    {
+      "id": "chat_pokemon_nebby_001",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you remember how Nebby used to fit inside that duffel bag? It seems impossible now, thinking about Solgaleo's size."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I still have the bag, actually. It's tucked away in a closet somewhere. A little worn at the corners, but intact."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_002",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Nebby had a remarkable talent for wandering off at the worst possible moments. I spent half the island challenge checking behind rocks and in tall grass."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You were infinitely more patient about it than I was. I think that taught me something about responsibility I hadn't understood before."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_003",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder what Nebby remembers from those early days. Cosmog are said to have a connection to Ultra Space that transcends ordinary memory."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet has theories about it, but concrete research is... limited. Still, I like to think some part of that little nebula remembers being cared for."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_004",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "There was a morning on Akala Island when Nebby decided my hat was a perfectly acceptable nest. I walked around for twenty minutes before noticing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You laughed so hard you nearly fell over. It's one of the memories that makes me smile even on difficult research days."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_005",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "The night before we went to the Altar of the Sunne, I barely slept. I kept thinking about everything that could go wrong."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But Nebby... Cosmog at the time... just pressed against my hand like it knew. Like it was telling me we'd be alright. That trust changed something in me."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_006",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, for someone who became Champion, you were remarkably willing to carry a mysterious nebula in a bag for weeks without demanding answers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Most trainers would have checked the Pok\u00e9dex, asked a professor, *something*. You just... accepted it. Accepted *me*. That meant more than you know."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_007",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been comparing the Z-Crystal resonance data from the Altar with some of Professor Kukui's older field notes. There are parallels to Nebby's evolution energy signature."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's fascinating how the tapu, the Legendary Pok\u00e9mon, and the Z-Power phenomenon might all share a common mechanism. Nebby was my first real glimpse into that mystery."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_008",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion once told me he was jealous, in a way. That I got to be the one who protected Nebby, who walked beside you both."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think he meant it as a compliment. We've both carried heavy things. Sharing that journey with you... it made the weight bearable."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_009",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's strange. For so long, Nebby was *my* responsibility. My secret. My burden to carry."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Then you shared it. Then Solgaleo chose you. And somehow, that didn't feel like losing something. It felt like... expanding. Like responsibility could be something you build together."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_010",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau still asks if Solgaleo remembers the malasada incident. You know the one."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm fairly certain a Legendary Pok\u00e9mon has more important things to recall. But watching Hau's face when I say 'maybe' is worth the small deception."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_011",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "My current research into Necrozma's light-absorption properties keeps circling back to the evolution at the Altar. The energy release was... unprecedented."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If I could understand exactly how Cosmog becomes Solgaleo, how that stellar energy manifests... it might illuminate Necrozma's nature too. Nebby's existence bridges questions I'm still trying to answer."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_012",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I visit the Altar alone. Just to sit where it happened. Where Nebby became Solgaleo and the wormhole opened."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's quieter now. But I can still feel the resonance in the stones. It reminds me that the most important things\u2014friendship, trust, the courage to change\u2014leave their own kind of mark on the world."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_013",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You've never asked me what I would have done if you'd said no. If you'd refused to help me with Nebby that day on the bridge."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think I would have gone anyway. Terrified, probably ill-prepared, but I would have gone. You didn't *make* me brave. You just... walked beside me until I found it myself."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_014",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Solgaleo visits sometimes. Not often\u2014it has its own existence, its own path through the Ultra Wormholes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But when it does, it lands near the lab. Professor Kukui says the readings spike for hours afterward. I just make sure there's a comfortable spot and some star-shaped treats I know it liked as a Cosmog."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_015",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pride"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've started mentoring a new research assistant. She reminded me of myself\u2014hesitant, over-apologizing, afraid to suggest ideas."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I told her about Nebby. About how a small, frightened thing can become something vast and luminous with the right care. She laughed, but I think she understood. Responsibility isn't just protection. It's believing in what someone can become."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_016",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Nebby used to make this sound. A soft chiming, like wind through crystal. Cosmog don't vocalize the way other Pok\u00e9mon do."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Solgaleo's roar is completely different\u2014cosmic, resonant. But sometimes, when it's resting near the lab, I hear that same chiming underneath. A reminder of where we started."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_017",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... may have kept a few of the star-shaped candies Nebby liked. The ones from the Malie City shop."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They're in a jar on my desk. For research purposes. To study the... aromatic compounds. Yes. Purely scientific."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_018",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet once said that the bond between a trainer and a Legendary Pok\u00e9mon isn't ownership. It's a covenant. A mutual choosing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Nebby chose you. You chose to protect me so I could protect it. We all chose each other, in different ways. That's... a rare thing. I'm grateful for it."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_019",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you ever wonder what Nebby sees through those wormholes? The Ultra Beasts, the other worlds, the spaces between..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I have theories. Pages of them. But sometimes I think the only way to truly know would be to ride along. And I'm not certain I'm ready for that particular field expedition."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_nebby_020",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "The night Nebby evolved, I thought my journey was ending. That my role\u2014protector, guardian, the one who ran away with a nebula in a bag\u2014was complete."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But it wasn't an ending. It was the beginning of everything else. This research. This life. *Us*. Nebby gave me the courage to stay. And you gave me a reason to."
+        }
+      ]
+    }
+  ]
+}

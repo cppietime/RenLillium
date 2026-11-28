@@ -1,0 +1,141 @@
+{
+  "pool_id": "do_outfit_tea",
+  "responses": [
+    {
+      "id": "do_outfit_tea_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've changed into the outfit you asked about. It's... certainly distinctive."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "The design reminds me of some of the illustrations in the storybooks I read as a child. Though I don't recall the original character wearing quite this much lace."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Is there something specific you'd like to do while I'm wearing it, or were you simply curious to see how it looked?"
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_tea_002",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "This feels a little more... elaborate than what I'd normally choose for myself."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I keep expecting a white rabbit to run past checking a pocket watch. Or perhaps a caterpillar to ask me who I am."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "But you're smiling, so I suppose that means you approve. Though I should warn you \u2014 I make a terrible Mad Hatter. My tea-pouring skills are strictly conventional."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_tea_003",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Well? Do I pass inspection, or do I need to curtsy and ask for directions to the Queen's croquet ground?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "You have the most unexpected requests sometimes. I honestly wouldn't have guessed this particular outfit would catch your attention."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "Since I'm already dressed for the part... does this mean you're planning to make me tea? Because I could certainly get used to that arrangement."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_tea_004",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're looking at me like I've just stepped out of a dream. Or maybe like you're trying to decide which part of Wonderland I belong in."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I don't mind wearing things you like, even if they're a little outside my usual taste. It's nice to see you so... delighted."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "desire"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though if you keep staring like that, I might start thinking you're the one who's been eating the 'Eat Me' cakes. You're the one who looks like you've grown several sizes \u2014 at least where it counts."
+        }
+      ]
+    }
+  ]
+}

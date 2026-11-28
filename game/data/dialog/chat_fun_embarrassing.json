@@ -1,0 +1,313 @@
+{
+  "pool_id": "chat_fun_embarrassing",
+  "responses": [
+    {
+      "id": "chat_fun_embarrassing_001",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Oh, you want to hear something embarrassing? Well... there was this one time during the island challenge when I tried to make a good impression on Professor Kukui and accidentally called him 'Dad' instead of 'Professor.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... I don't think I've ever turned that shade of red before. He just laughed and said it happened more often than I'd think, but I was mortified for weeks."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_002",
+      "weight": 12,
+      "min_level": 5,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Let me think... When I first started my research apprenticeship, I was so nervous about seeming competent that I once spent three hours preparing for a simple weekly check-in with Professor Burnet."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I had color-coded notes, a rehearsed opening statement, and even practiced my posture in the mirror. She walked in, asked how my weekend was, and I froze completely."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_003",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There was an incident with a malasada. A very public incident. At the Malasada Shop in Malie City."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I took an enthusiastic bite, and the filling... projectile-launched across the table. Right onto Hau's shirt. He just laughed and said it added character, but I wanted the floor to swallow me whole."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_004",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "When I was in Kanto, I tried to send you a care package for your birthday. I spent days researching what you'd like, comparing shipping options, writing and rewriting the note..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I accidentally sent it to Professor Kukui's lab instead of the Battle Tree. He received a very carefully wrapped box of Alolan souvenirs and a three-page letter about how much I missed you. He still teases me about it."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_005",
+      "weight": 9,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Oh, this is from before we met, but... I once tried to sneak Nebby out of the Aether Foundation in a duffel bag. A duffel bag."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Looking back, it was a terrible plan. Cosmog don't exactly stay still or quiet. I got about ten feet before the bag started glowing and floating. Wicke found me in the corridor, just... standing there with a levitating duffel bag."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_006",
+      "weight": 11,
+      "min_level": 8,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There was a research symposium last year. I was presenting preliminary findings on Z-Crystal resonance patterns."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Midway through, my stomach growled. Loudly. In the absolute silence of the auditorium. Professor Kukui, in the front row, slowly pulled a protein bar from his pocket and slid it across the table toward me without breaking eye contact with the presentation screen."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_007",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I once walked into a glass door at the Aether Foundation. Not once. Three times in the same week."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "They were those perfectly clear, floor-to-ceiling ones. I was reading research papers while walking. Gladion eventually put small Pok\u00e9mon stickers at eye level on all of them. He said it was a safety hazard. I think he just didn't want to witness a fourth collision."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_008",
+      "weight": 9,
+      "min_level": 9,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "When we first started dating long-distance, I practiced what I'd say during our video calls. Out loud. In front of a mirror."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I had index cards with conversation topics. 'Ask about Mantine surfing.' 'Mention the new Z-Crystal paper.' 'Don't forget to ask how Primarina is.' Lusamine walked in once and asked if I was rehearsing a presentation. I said yes. It wasn't entirely a lie."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_009",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I tried to cook you dinner for your birthday last year. I'd never really cooked anything more complicated than instant noodles."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "The smoke alarm went off. Twice. Gladion showed up with a fire extinguisher and two takeout menus. He didn't say a word. Just set the extinguisher down, handed me a menu, and ordered enough poke bowls for three people. We still ate the... charcoal... whatever it was supposed to be."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_010",
+      "weight": 12,
+      "min_level": 5,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "During my first week as a research apprentice, I was so eager to impress that I memorized the entire Z-Crystal catalog. All 18 types. Including the theoretical ones."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet asked me to pass her a pen. I handed her a Fairium Z crystal instead. She looked at it, looked at me, and said, 'Thank you, Lillie. This writes beautifully.' She used it as a paperweight for the rest of the meeting."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_011",
+      "weight": 9,
+      "min_level": 11,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a photo of me in the Aether Foundation archives. From when I was about seven."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm wearing a lab coat that goes down to my ankles, safety goggles, and holding a clipboard upside down. I insisted on 'helping' with a Pok\u00e9mon health check. The clipboard was blank. I was very serious about it. Wicke has a framed copy in her office. She says it reminds her why she does this work."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_012",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I once tried to use a Z-Move pose in private practice. Just to see if I could remember the movements correctly."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Nebby\u2014 Solgaleo, I mean\u2014 walked in. He just stared at me. Then he lay down and put his head on his paws with this incredibly long-suffering expression. I swear he was judging me. A Legendary Pok\u00e9mon. Judging my form."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_013",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "When you visited me in Kanto, I spent the entire week before cleaning my apartment. Top to bottom. Three times."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I even reorganized my bookshelf by color, then by author, then by publication date, then back to author. You arrived, looked around, and said, 'It's very... organized.' I cried. Just a little. From stress relief. You hugged me and said you liked the color-coding best."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_embarrassing_014",
+      "weight": 11,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I have a confession. I used to write... practice letters. To you. Before we were together."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not love letters. Just... letters. About my day. About research. Things I wanted to tell you but couldn't find the right words for in messages. I kept them in a box under my bed. Gladion found them once. He didn't read them. He just raised an eyebrow and said, 'You're going to give him a hernia if you ever hand those over all at once.'"
+        }
+      ]
+    }
+  ]
+}

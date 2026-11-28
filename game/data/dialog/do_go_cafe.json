@@ -1,0 +1,215 @@
+{
+  "pool_id": "do_go_cafe",
+  "responses": [
+    {
+      "id": "do_go_cafe_001",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "altar"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The Pokemon Center cafe has a surprisingly good selection of teas, actually. I've been meaning to try their Alolan blend."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet recommended it during one of our research breaks. She said the local herbs give it a distinctive flavor."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Would you like to share a pot? It's usually more than enough for two people."
+        }
+      ]
+    },
+    {
+      "id": "do_go_cafe_002",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "altar"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm glad we could do this. My schedule's been rather full lately with the Z-Crystal documentation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's nice to just... sit somewhere quiet without a stack of research notes in front of me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose I'm still analyzing the caffeine content in my head. Old habits."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "What about you? Have you been keeping busy with the Battle Tree events?"
+        }
+      ]
+    },
+    {
+      "id": "do_go_cafe_003",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "altar"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, Hau stopped by the lab yesterday. He ate three malasadas in one sitting and then asked if we had any 'research funding' for more."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui just laughed and handed him the petty cash tin. I'm not sure that counts as a research expense."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But it reminded me of the island challenge. Everything felt so much larger then."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now the biggest crisis is usually whether the coffee machine in the break room is working."
+        }
+      ]
+    },
+    {
+      "id": "do_go_cafe_004",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "altar"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about taking a proper weekend soon. Just... stepping away from the lab entirely."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Maybe we could go somewhere together? The outer islands, or even just a quiet beach somewhere."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not for research. Not for any obligation. Just... us."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I realize I haven't actually said that out loud before. It feels a little vulnerable, honestly."
+        }
+      ]
+    },
+    {
+      "id": "do_go_cafe_005",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "altar"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "This cafe reminds me of when I first came back from Kanto. Everything felt familiar and strange at the same time."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You were one of the few things that felt entirely right. Still are."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I used to rehearse conversations with you in my head during the long-distance days. Stupid things, mostly. What I'd order for lunch. Whether I'd remember how to make proper tea."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I just... get to be here. With you. It's ordinary, but I don't think I'll ever take it for granted."
+        }
+      ]
+    },
+    {
+      "id": "do_go_cafe_006",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "altar"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You have a little foam on your lip. Right there."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Honestly, you'd think someone who's faced down Legendary Pokemon could manage a cup of coffee without wearing it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Come here, you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There. All better. Though now I've got foam on my thumb. This is why we can't have nice things."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm kidding. We can have whatever we want. That's rather the point, isn't it?"
+        }
+      ]
+    }
+  ]
+}

@@ -954,6 +954,7 @@
               "min_unlock_level": 6,
               "response_pool": "do_go_beach",
               "affection_reward": 5,
+              "background": "beach",
               "predicates": [
                 {
                   "type": "flag",
@@ -967,7 +968,8 @@
               "description": "Go to a cafe for a drink.",
               "min_unlock_level": 8,
               "response_pool": "do_go_cafe",
-              "affection_reward": 4
+              "affection_reward": 4,
+              "background": "cafe"
             },
             "ruins": {
               "id": "do:go:ruins",
@@ -975,7 +977,8 @@
               "description": "Go to the Ruins of Conflict, where the player previously caught Tapu Koko with Lillie after the festival.",
               "min_unlock_level": 12,
               "response_pool": "do_go_ruins",
-              "affection_reward": 5
+              "affection_reward": 5,
+              "background": "ruins"
             },
             "altar": {
               "id": "do:go:altar",

@@ -1,0 +1,789 @@
+{
+  "pool_id": "chat_fun_ideal_date",
+  "responses": [
+    {
+      "id": "chat_fun_ideal_date_001",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "An ideal date... I suppose I haven't thought about it in those exact terms before. But if I were to describe something lovely, it might be walking along the beach at Hano Beach just as the sun is setting."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The light across the water is beautiful then, and it's usually quiet enough that we could actually talk without shouting over crowds."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Maybe we'd stop for malasadas afterward. The ones from the truck near the tourist center are surprisingly good."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_002",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think a pleasant outing doesn't need to be elaborate. Sometimes just sitting in the lab's break room with tea while Professor Burnet explains some dimensional theory she's excited about... that's actually quite nice."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But if we're talking about just the two of us, perhaps a picnic at the Melemele Meadow. There's a spot under the large banyan tree where you can see the clouds move across the sky."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd bring sandwiches. You'd probably try to feed a stray Pikipek. It's ordinary, but those ordinary moments are the ones I remember most clearly."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_003",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, you're asking me to plan something? I thought we were just chatting. Well..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If I had to choose right now, I'd say the observatory on Mount Lanakila. It's a bit of a journey, but the stars there are incredible when the weather clears."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We could bring a thermos of something warm. And you'd definitely complain about the cold within ten minutes, which would make me laugh."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That sounds like a perfectly fine evening to me."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_004",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I've always appreciated the small thoughtful things more than grand gestures. Like when you remember that I prefer my tea without sugar, or when you notice I'm cold before I say anything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "An ideal date for me might just be an afternoon where neither of us has pressing research deadlines. We could wander through Heahea City's market, maybe find a quiet cafe."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "No agenda. No need to be anywhere specific. Just... time that belongs to us."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_005",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I read about a place in Konikoni City that does evening boat tours along the coast. They time it so you're on the water during sunset."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The description mentioned lanterns on the boat and local musicians sometimes. It sounded... pleasant. Not something I'd necessarily go to alone, but with the right company?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think I'd like that. Have you ever been on one of those tours?"
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_006",
+      "weight": 9,
+      "min_level": 11,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a small tide pool area near the Hano Grand Resort that most tourists miss. It's rocky and a bit difficult to reach, but the marine Pok\u00e9mon there are fascinating."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I went once with Professor Kukui for a survey. We spent hours just watching Corsola and Mareanie interact. It was one of those afternoons where time simply... disappeared."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've thought about going back. Not for research, just to sit and watch. I think you'd enjoy it too, even if you'd pretend to be bored at first."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_007",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Honestly? Some of my favorite moments with you have been the completely unplanned ones. Like that time we got caught in the rain near Route 2 and ended up sheltering under that large leaf Pok\u00e9mon\u2014what was it, a Tropius?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We just sat there talking about nothing important while the storm passed. No pressure, no expectations. Just... us."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If an ideal date means recreating that feeling of ease, then I suppose my ideal date is any afternoon where we don't have to perform anything for anyone."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_008",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been curious about the Seafolk Village's night market. They only hold it a few times a year, during certain lunar phases."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The vendors sell things you can't find anywhere else\u2014shell jewelry, preserved seaweed delicacies, sometimes even rare evolutionary stones that washed ashore."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not exactly a conventional date spot. But I think experiencing something unusual together, something neither of us has done before... that has its own appeal."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_009",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's something I've noticed. You're always the one planning things, checking schedules, making reservations. It's sweet, truly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But sometimes I think an ideal date would be one where you don't have to be in charge. Where I say, 'I've arranged everything, you just show up at this time.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I haven't actually done it yet. But I've been thinking about it. A day where your only responsibility is to be present."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_010",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know what I've never done? The Battle Tree's couples' exhibition matches. They hold them once a month, I think."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It sounds slightly absurd\u2014us, battling side by side for entertainment. But I imagine we'd be terrible at coordinating. You'd try to protect my Pok\u00e9mon, I'd try to protect yours, and we'd both lose spectacularly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The losing isn't the point, though. It's the shared ridiculousness. I think I'd remember that forever."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_011",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "My ideal date changes depending on what I need that week. Sometimes it's adventure\u2014hiking to a waterfall on Akala, discovering a new research site. Other times it's the opposite entirely."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Last week, all I wanted was to sit on the couch with you while you read your Battle Tree reports and I worked on my Z-Crystal analysis. No conversation required. Just... parallel existence."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That quiet companionship. It's undervalued, I think. Not every outing needs to be an event."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_012",
+      "weight": 8,
+      "min_level": 14,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a private garden at the Aether Foundation's conservation wing. Very few people know about it\u2014it's where they rehabilitate sensitive Grass-type Pok\u00e9mon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I have access, technically. It's peaceful there. The air smells like damp earth and blooming flowers. Butterfree and Cutiefly drift between the plants."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've never brought anyone. Not even Gladion. But I've imagined walking those paths with you, pointing out the rare orchids, watching you pretend not to be impressed by the science."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_013",
+      "weight": 9,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Can I tell you something slightly embarrassing? I used to read those romance novels Hau's sister leaves around the lab. The ones with the dramatic covers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They always have these elaborate dates\u2014hot air balloon rides, private islands, treasure hunts. And I'd think, 'That's what people do. That's what I should want.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But now? My ideal date is you falling asleep on my shoulder during a documentary about Rock-type migration patterns. And me not waking you up because your breathing sounds peaceful."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_014",
+      "weight": 8,
+      "min_level": 15,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "excitement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet mentioned a research vessel that does overnight trips to study deep-sea Pok\u00e9mon behavior near the trench south of Ula'ula."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They have a civilian observer program sometimes. You sleep in bunks, eat terrible cafeteria food, and watch researchers deploy submersibles at 3 AM."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It sounds uncomfortable and cold and completely wonderful. Would you come with me if I applied? You'd have to pretend to care about pressure-adapted Carvanha evolution."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_015",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think the most thoughtful gesture isn't a gift or a planned event. It's when someone notices what you need before you ask."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Like bringing me a blanket when I fall asleep at my desk. Or making tea exactly the way I like it after a frustrating meeting with the ethics review board."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "An ideal date, to me, is any day where that kind of attention flows both ways naturally. Where we're both paying attention. Not because we have to, but because we want to."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_016",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a lighthouse on Poni Island. Old, decommissioned, mostly forgotten. You have to hike about forty minutes from the nearest path."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I went there once during a solo survey trip. The view from the top\u2014you can see the entire island spread out below you, the ocean stretching to the horizon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember thinking: I wish someone else was here to see this. Not for any romantic reason. Just... some beauties feel incomplete when witnessed alone."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_017",
+      "weight": 9,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You ask about ideal dates as if there's a correct answer. But the truth is, my answer five years ago would have been completely different from today."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Five years ago, I might have said 'anywhere Nebby is safe.' Three years ago, 'anywhere I don't have to make decisions.' Last year, 'anywhere with reliable wifi so we can video call without freezing.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Today? Today it's whatever makes you smile that particular way you do when you're genuinely happy. Even if it's just malasadas in a parking lot."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_018",
+      "weight": 8,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about the Ruins of Life on Akala. Not for research\u2014just as a place. The tapu's energy there is... gentle. Restorative."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a stone bench near the eastern entrance where you can sit and watch the morning light filter through the trees. It's one of the few places I've felt completely, unambiguously at peace."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I haven't been back since the island challenge. I think I'd like to go again. With you. No agenda. Just sitting there until the world feels right-sized again."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_019",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you remember the festival in Iki Town? The one with the lanterns they release over the water?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We went together two years ago. You bought me that grilled corn on a stick, and we sat on the seawall watching the lights drift away. You didn't say much. Neither did I."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But your hand found mine. And that was... that was the best date I've ever had. Not because of the festival. Because of the quiet certainty that I was exactly where I belonged."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_020",
+      "weight": 8,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's something I've never told anyone. When I was in Kanto, I used to go to this small planetarium in Celadon City. Alone. Just to sit in the dark and watch stars I couldn't see from my apartment."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'd imagine you there beside me. Not doing anything dramatic. Just... present. Sometimes I'd fall asleep and wake up with a crick in my neck, embarrassed that I'd missed the show."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now that we're in the same region again, I still haven't taken you to a planetarium. Maybe I should. See if reality matches the version I built in my head."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_021",
+      "weight": 9,
+      "min_level": 9,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "A simple question deserves a simple answer, I suppose. Dinner at that little place in Hau'oli City\u2014the one with the outdoor seating and the Alolan Persian that visits for scraps."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Good food. Reasonable prices. No one recognizes you there, which means you actually relax instead of posing for photos."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That's an ideal evening. Unremarkable on paper, but increasingly rare."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_022",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I should warn you\u2014my idea of romance might disappoint you. I once read a list of 'top ten romantic date ideas' in a magazine at the dentist's office."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Number one was 'recreate your first date.' But our first date was you helping me carry research equipment up three flights of stairs because the elevator was broken."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Number three was 'stargazing.' We do that accidentally every time we stay up too late talking on the balcony. So... we're apparently very romantic without trying?"
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_023",
+      "weight": 9,
+      "min_level": 11,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know what I'd love? A day where we pretend to be tourists in our own islands. Guidebook, terrible hats, the works."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We'd visit the 'must-see' spots we've never actually gone to because we live here. The Pineapple Inn's famous pancakes. That viewpoint on Route 8 everyone photographs."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We'd complain about crowds and overpriced souvenirs. And at the end, we'd come home knowing our home a little better. That sounds perfect to me."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_024",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a bookstore in Konikoni City with a second floor that's mostly forgotten travel guides and poetry collections. It smells like old paper and salt air."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I go there sometimes when I need to think. You pull a book off the shelf, read a few pages, put it back. No pressure to buy anything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "An ideal date there would be us in separate corners, occasionally passing books to each other with a quiet 'this made me think of you.' Hours passing unnoticed."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_025",
+      "weight": 9,
+      "min_level": 13,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "excitement"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Wela Volcano Park has night tours during certain seasons. They take you to see the lava glow reflected in the steam vents\u2014creates these incredible colors."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've seen the research data on the thermal patterns. But I've never actually gone as a visitor. It's supposed to be... otherworldly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We'd need warm clothes. You'd make a joke about my layers. I'd pretend to be annoyed but secretly be glad you're there. That's the shape of a good evening, I think."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_026",
+      "weight": 8,
+      "min_level": 14,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been wondering\u2014do you have an ideal date in mind? One you've never mentioned?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not because I'm planning to arrange it. Just... I like knowing the shape of your thoughts. The things you imagine when no one's asking."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You don't have to answer now. But if you ever think of something\u2014even something silly or impossible\u2014I'd like to hear it."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_027",
+      "weight": 9,
+      "min_level": 15,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think the most romantic thing in the world is simply being known. Not the version of me I present to professors, or to strangers, or even to my family."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But the me who leaves tea cups on every surface. Who talks to Nebby's Pok\u00e9 Ball when she thinks no one's listening. Who gets irrationally upset when the lab's coffee machine breaks."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "An ideal date is any moment where I don't have to edit myself. Where you see all of it and stay anyway. We have a lot of those moments now. I'm grateful for every one."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_028",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a hot spring on Ula'ula\u2014natural, not developed. You have to know where to find it. Gladion showed me years ago."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The water smells of sulfur and minerals. Steam rises into the cold mountain air. It's the only place my shoulders ever fully unclench."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've never brought anyone. But I've thought about it. Two towels, a thermos of something cold for after. No words needed. Just... existing in warmth together."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_029",
+      "weight": 9,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're smiling at me like you already know what I'm going to say. That's unfair\u2014now I have to say something unexpected."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Fine. My ideal date: we enter a malasada eating contest at the Malasada Festival. We lose terribly because you laugh too hard to chew properly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We walk home sticky and ashamed, carrying a participation ribbon. And you say, 'Best date ever,' and mean it. That's the one. Don't tell Hau I said that\u2014he'd enter us next year."
+        }
+      ]
+    },
+    {
+      "id": "chat_fun_ideal_date_030",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you ask me in five years, my answer will be different again. That's how it should be, I think. People change. Relationships change."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But right now, in this moment? My ideal date is this conversation. You asking. Me answering honestly. The afternoon light through the window. The sound of your breathing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "No destination required. We're already there."
+        }
+      ]
+    }
+  ]
+}

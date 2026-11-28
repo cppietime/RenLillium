@@ -1,0 +1,261 @@
+{
+  "pool_id": "say_compliment_smile",
+  "responses": [
+    {
+      "id": "say_compliment_smile_001",
+      "weight": 8,
+      "min_level": 1,
+      "max_level": 4,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Oh... thank you. That's very kind of you to say."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... I'm not really used to people noticing things like that."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_smile_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "That's a lovely thing to say. Thank you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I suppose I've had more reasons to smile lately."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_smile_003",
+      "weight": 9,
+      "min_level": 2,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "You always know how to make me feel a little self-conscious in the best way."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My smile, hm? I'll try to remember that the next time I'm stuck on a research problem."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_smile_004",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh? Is that your professional assessment?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'll have you know, Professor Kukui once told me I have a 'perplexingly pleasant resting expression.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm still not sure if that was a compliment or a scientific observation."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_smile_005",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. It's... nice to hear that from you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Some days the research gets frustrating, you know? Z-Crystals don't exactly cooperate."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But then you show up and say something like that, and it reminds me why I enjoy coming home."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_smile_006",
+      "weight": 6,
+      "min_level": 7,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Careful. Keep complimenting me like that and I might start expecting it regularly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm objecting, mind you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I should warn you \u2014 I've been told I have a terrible time accepting praise gracefully."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_smile_007",
+      "weight": 5,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, for the longest time I didn't smile much at all."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It wasn't something that came easily, back then."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "So when you say things like that... it means more than I think you realize."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_smile_008",
+      "weight": 4,
+      "min_level": 11,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "Is that so? Well, I suppose I can't argue with the source."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You've seen all my smiles by now \u2014 the nervous ones, the genuine ones, the ones I try to hide when I'm reading something ridiculous in a research paper."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm glad you like this one."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_smile_009",
+      "weight": 3,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "admiration"
+          },
+          "speaker": "lillie",
+          "dialogue": "That's... surprisingly disarming, coming from you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I spend so much time analyzing data and structures and crystalline lattices..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And then you just... say something simple and honest, and my carefully organized thoughts completely derail."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think I prefer it that way, honestly."
+        }
+      ]
+    },
+    {
+      "id": "say_compliment_smile_010",
+      "weight": 5,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're impossible, you know that?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Here I am trying to focus on my Z-Crystal lattice calculations, and you walk in with that."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I'm going to be smiling at my data all afternoon and Burnet will ask what's wrong with me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "...Not that I'm complaining. Keep going."
+        }
+      ]
+    }
+  ]
+}

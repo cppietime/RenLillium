@@ -1,0 +1,365 @@
+{
+  "pool_id": "chat_food_malasadas",
+  "responses": [
+    {
+      "id": "chat_food_malasadas_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Have you been to Leonard's Bakery lately? Their malasadas are still the standard I measure everything else against."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The classic custard filling never disappoints, though I've been curious about their seasonal flavors."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_002",
+      "weight": 8,
+      "min_level": 1,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember Hau insisting we stop for malasadas after every single trial during the island challenge."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He treated them like they were mandatory checkpoint rewards rather than a snack."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_003",
+      "weight": 9,
+      "min_level": 1,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a small shop in Heahea City that makes malasadas with lilikoi filling. The tartness balances the sweetness beautifully."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I found it quite by accident while waiting for a ferry. Sometimes the best discoveries are unplanned."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_004",
+      "weight": 7,
+      "min_level": 2,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you have a favorite filling, or do you prefer the plain sugar-coated ones?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I find the filled ones more interesting, but there's something satisfying about the simplicity of the original."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_005",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Malasadas are best eaten while they're still warm from the fryer. The texture changes completely once they cool."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The outside should be crisp, the inside soft and steamy. It's a very narrow window of perfection."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_006",
+      "weight": 6,
+      "min_level": 4,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been trying to recreate malasadas at home for research breakfasts. The dough is deceptively simple."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Getting the oil temperature right without a proper fryer is the challenge. My first batch was... dense."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_007",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet brought malasadas to the lab last week. She claimed it was for 'morale,' but I suspect she just wanted an excuse."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that anyone complained. The haupia-filled ones disappeared within minutes."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_008",
+      "weight": 5,
+      "min_level": 6,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a malasada food truck that parks near the marina on weekends. Their guava filling uses fruit from a family farm on Akala."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The line gets long, but it moves quickly. Worth the wait if you're in the area."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_009",
+      "weight": 6,
+      "min_level": 7,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've noticed different islands have subtle variations in their malasada recipes. Melemele's are lighter, Ula'ula's slightly denser."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It might be the humidity, or the flour source, or just family recipes. Food anthropology is unexpectedly complex."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_010",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Hau once entered a malasada-eating contest at the Malasada Festival. He didn't win, but he made an admirable showing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think he considered it a personal research mission. The things he takes seriously are sometimes surprising."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_011",
+      "weight": 7,
+      "min_level": 9,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "A malasada with a cup of Kona coffee is one of my preferred afternoon combinations when the research isn't cooperating."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The bitterness cuts through the sweetness. It's a small ritual that helps me reset."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_012",
+      "weight": 6,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've seen Pok\u00e9mon enjoy malasadas too. A Munchlax near the lab once stole one right from a researcher's hand."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We've since established a 'no malasadas near the window' policy. Some lessons are learned the hard way."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_013",
+      "weight": 5,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The limited-edition flavors for the Alola Festival this year included macadamia nut brittle and passion fruit cream."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I tried both. The passion fruit was brighter than expected. The macadamia had a lovely textural contrast."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_014",
+      "weight": 7,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think malasadas are the true universal currency of Alola. Gratitude, apology, celebration \u2014 they suit every occasion."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've resolved more than one minor lab disagreement by bringing a box the next morning."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_015",
+      "weight": 6,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a bakery in Konikoni that makes malasadas with a hint of cinnamon in the dough itself, not just the coating."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's subtle, but it changes the whole profile. I appreciate when someone puts thought into the base recipe."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_016",
+      "weight": 5,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "When I was in Kanto, I missed malasadas more than I expected. They don't travel well, and nothing there quite compares."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The first one I ate after returning tasted better than I remembered. Or maybe I was just very hungry."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_017",
+      "weight": 6,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion once bought malasadas for the entire lab team after a particularly difficult week of Z-Crystal calibration."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He left them in the break room without saying anything. That's his way of being considerate."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_018",
+      "weight": 5,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been keeping a mental catalog of every malasada variation I've tried. It's not scientific, but it amuses me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Current count is forty-three distinct fillings. The most unusual was black garlic \u2014 surprisingly good."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_019",
+      "weight": 4,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Would you like to visit that lilikoi place in Heahea this weekend? The ferry ride is pleasant if the weather holds."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We could make a small outing of it. I've been wanting to go back since I found it."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_malasadas_020",
+      "weight": 4,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's something comforting about having a favorite malasada shop. A small constant in a life that involves studying things that defy explanation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Even Z-Crystals don't change the fact that warm fried dough with custard is a reliable pleasure."
+        }
+      ]
+    }
+  ]
+}

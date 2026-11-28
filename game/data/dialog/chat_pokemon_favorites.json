@@ -1,0 +1,441 @@
+{
+  "pool_id": "chat_pokemon_favorites",
+  "responses": [
+    {
+      "id": "chat_pokemon_favorites_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've always been fond of Vulpix. There's something elegant about the way its tails move when it walks, almost like ribbons in the wind."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you have a favorite Pok\u00e9mon? I'd love to hear what draws you to it."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "When I was younger, I used to read field guides cover to cover just to learn about different species. Butterfree was always my favorite illustration."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The way its wings catch the light... it seemed almost deliberate, like nature's own stained glass."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "What about you? Was there a Pok\u00e9mon that caught your imagination early on?"
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_003",
+      "weight": 8,
+      "min_level": 1,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I find myself appreciating Pok\u00e9mon that people sometimes overlook. Trubbish, for instance\u2014it plays an important ecological role breaking down waste."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not every Pok\u00e9mon needs to be conventionally beautiful to be remarkable. Sometimes the most interesting ones are the ones others dismiss."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Is there a Pok\u00e9mon you think deserves more appreciation?"
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_004",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Nebby\u2014Cosmog, I mean\u2014will always be special to me. But I think that's different from having a 'favorite' in the usual sense."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's more like... a dear friend who happens to be a Legendary Pok\u00e9mon. The bond we share isn't something I'd compare to admiring a species from afar."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Does that distinction make sense? I sometimes wonder if I explain it well."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_005",
+      "weight": 9,
+      "min_level": 3,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet once showed me a study on Alolan Ninetales and their connection to local folklore. The way culture and biology intertwine is fascinating."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've grown rather fond of them since then. Their ice-type adaptation feels like a perfect reflection of Alola's mountain peaks."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Have you ever encountered one in the wild? They're surprisingly elusive despite their size."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_006",
+      "weight": 8,
+      "min_level": 4,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, I've never actually asked\u2014what was your starter Pok\u00e9mon? I know it was Popplio, but I mean... what drew you to it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Was it the singing? The water typing? Or just a feeling when you first saw it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've always thought those first choices say something about a trainer, even if they don't realize it at the time."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_007",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been reading about Mimikyu lately. The way it crafts its disguise... there's something profoundly relatable about wanting to be seen as something you're not."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm comparing myself to a Ghost-type Pok\u00e9mon, of course. But the sentiment\u2014wanting connection while fearing rejection\u2014feels very human."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange how much empathy you can feel for a creature that technically wants to wear your skin."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_008",
+      "weight": 9,
+      "min_level": 6,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion once caught me staring at a Silvally for twenty minutes at the Aether Foundation. I was trying to understand its RKS System."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He just sighed and said, 'It's a Pok\u00e9mon, Lillie, not a research paper.' But I think he understood. He's always understood."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Silvally remains one of my favorites. A Pok\u00e9mon created to be a weapon that chose its own path... there's poetry in that."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_009",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think my favorite Pok\u00e9mon changes depending on what I'm researching. Right now it's probably Tapu Lele, given the Z-Crystal connection."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Last month it was Oranguru. The month before, Cutiefly. My colleagues tease me about having a 'flavor of the month.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I think it's just curiosity. Every species has something to teach you if you pay attention. Do you find your preferences shift like that?"
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_010",
+      "weight": 7,
+      "min_level": 8,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I'll admit something slightly embarrassing. I have a small plush Rowlet on my desk at the lab. Professor Kukui gave it to me as a joke."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's supposed to represent 'wise decision-making,' but mostly it just watches me write grant proposals with those big button eyes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Don't tell Gladion. He'd never let me live it down. He still has his old Lycanroc plush somewhere, though he'd deny it."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_011",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a wild Ribombee that visits the garden behind the lab most mornings. I've started leaving out tiny portions of pollen-rich flowers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's not my Pok\u00e9mon\u2014I'd never claim ownership over a wild creature. But there's a quiet joy in being... acknowledged, I suppose."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It hovered near my hand yesterday. Just for a moment. Those small connections mean more to me than any battle victory."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_012",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You've seen Solgaleo up close more than anyone. When you look at it, do you see a Legendary Pok\u00e9mon... or do you still see Nebby?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I ask because I still see both. The cosmic majesty and the tiny, frightened cloud that hid in my bag. They're the same being, but my heart holds them differently."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There's no wrong answer. I'm just curious how it lives in your memory."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_013",
+      "weight": 6,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about Primarina lately. Your Primarina, specifically. The way it carries itself during performances\u2014there's a confidence there that reminds me of you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that you're performative. But that quiet assurance when you know exactly what you're doing... it's the same energy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Pok\u00e9mon really do reflect their trainers, don't they? In the best possible ways."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_014",
+      "weight": 7,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Hau once tried to convince me that his favorite Pok\u00e9mon was 'whatever's made of malasadas.' I laughed for five minutes straight."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But honestly? That's such a Hau answer. Joyful, uncomplicated, entirely him. Sometimes I envy that simplicity."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My answer always comes with footnotes. 'It depends on the context,' 'methodologically speaking,' 'if we're defining favorite as...' He just eats the malasada."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_015",
+      "weight": 6,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "There's a research paper I've been meaning to write about Pok\u00e9mon preference as a window into trainer psychology. Completely unofficial, of course."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Trainers drawn to Dragon-types often value perseverance. Fairy-type enthusiasts tend toward protectiveness. Water-types... adaptability, emotional depth."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "What would your team say about you, I wonder? I have my theories, but I'd rather hear yours first."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_016",
+      "weight": 5,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I never told you about the Pikipek that used to wake me up at dawn when I first moved back to Alola. Relentless little thing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I complained about it for weeks. Then one morning I realized I'd started leaving seeds on the windowsill. Now there are three of them."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They're not 'my' Pok\u00e9mon. But they're... mine, in a way. Does that make sense? The ones that choose you back."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_017",
+      "weight": 5,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder what Nebby would say if it could talk. Not Cosmog\u2014Nebby now. Solgaleo."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Would it have opinions on my research? Would it tease me about the Rowlet plush? Would it tell me I'm overthinking everything, which... fair."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You're the only one who truly knows it as both. If you ever hear a cosmic lion's inner monologue, you'll let me know, won't you?"
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_018",
+      "weight": 4,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "My mother once had a collection of rare Pok\u00e9mon dolls in her study. Mew, Celebi, Jirachi\u2014all the Mythicals, perfectly arranged."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I used to think she loved them. Now I wonder if she only loved what they represented. Power. Rarity. Control."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My favorite Pok\u00e9mon has never been about rarity. It's about the ones that make you feel something. The ones that stay."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_019",
+      "weight": 4,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "If you had to choose one Pok\u00e9mon to spend a quiet afternoon with\u2014no battles, no research, just... company\u2014which would it be?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think I'd choose a Ledian. They gather in groups at night to stargaze, you know. Just... watching the sky together."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That sounds perfect to me. No expectations. Just presence. And maybe some hot tea."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_favorites_020",
+      "weight": 3,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, I've answered this question dozens of times over the years. 'What's your favorite Pok\u00e9mon?' From interviewers, classmates, researchers..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But you're the only one whose answer I genuinely want to hear in return. Not as data. Not as conversation filler. Just... you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "So? What's your favorite? And don't give me the Champion answer. Give me the honest one."
+        }
+      ]
+    }
+  ]
+}

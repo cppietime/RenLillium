@@ -1,0 +1,47 @@
+{
+  "pool_id": "gift_clothes_purple_dress",
+  "responses": [
+    {
+      "id": "gift_clothes_purple_dress_001",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "This is... really something. The way the fabric catches the light, shifting between shades of violet and blue..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "I wouldn't have chosen something this ornate for myself. I tend to gravitate toward simpler things, but..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "When you put thought into something like this, it makes it special in a way that has nothing to do with the dress itself."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. Truly. I'll wear it carefully, so it lasts a long time."
+        }
+      ]
+    }
+  ]
+}

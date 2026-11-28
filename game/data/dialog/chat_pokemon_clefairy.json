@@ -1,0 +1,269 @@
+{
+  "pool_id": "chat_pokemon_clefairy",
+  "responses": [
+    {
+      "id": "chat_pokemon_clefairy_001",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been reading more about Clefairy's lunar connections. The way they gather on full moon nights to dance... it's not just folklore, you know. There's documented behavioral research from Mount Moon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet showed me some fascinating spectrographic data on the electromagnetic fluctuations during those gatherings."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_clefairy_002",
+      "weight": 12,
+      "min_level": 7,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Clefairy's been practicing its supportive moves during our training sessions. Follow Me, Heal Pulse, Helping Hand \u2014 it takes its role quite seriously."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think it enjoys being the one everyone relies on more than being in the spotlight itself."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_clefairy_003",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You should see Clefairy when it thinks no one's watching. It tries to mimic the professors' research gestures \u2014 tapping imaginary clipboards, adjusting invisible glasses."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui nearly spilled his coffee when he caught it doing an impression of his battle stance."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_clefairy_004",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been considering whether a Moon Stone would be the right choice for Clefairy's evolution. The research on Clefable's expanded auditory range is compelling \u2014 they can hear frequencies from over a kilometer away."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But evolution changes a Pok\u00e9mon's personality in subtle ways. I want to be certain it's what Clefairy wants, not just what might be strategically advantageous."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_clefairy_005",
+      "weight": 9,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Clefairy has this habit of checking on everyone's Pok\u00e9mon after battles. Even the ones it doesn't know well. It'll offer its Moonlight or just sit quietly beside them until they recover."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think that instinct to care for others is why it excels at support. It's not a role it was taught \u2014 it's simply who it is."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_clefairy_006",
+      "weight": 11,
+      "min_level": 11,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "The other day Clefairy tried to use Sweet Kiss on a wild Bewear that had wandered too close to the lab. The Bewear just looked confused and wandered off with a dazed expression."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Clefairy was so proud of itself. It doesn't always understand that not every problem can be solved with charm and fairy dust, but I admire the optimism."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_clefairy_007",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "admiration"
+          },
+          "speaker": "lillie",
+          "dialogue": "During that double battle at the Battle Tree, Clefairy used Follow Me to draw a super-effective Steel-type attack away from Primarina. It took the hit without flinching."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That kind of selflessness... it's not something you can train. It has to come from somewhere deeper. I'm still not sure I would have had that courage at its age."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_clefairy_008",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Clefairy has developed a rather specific preference for the malasadas from that shop in Malie City. It refuses the ones from Hau'oli now \u2014 turns its nose up and makes the most dramatic disappointed sound."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've created a monster. Between it and Hau, I'm fairly certain malasada shops consider us their most dangerous regular customers."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_clefairy_009",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been comparing notes with another researcher who studies Clefable populations in Kalos. Their territorial songs have regional dialects \u2014 slightly different harmonic structures depending on the mountain range."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If Clefairy does evolve someday, I wonder what its song would sound like. Whether it would carry traces of Alola, or Mount Moon, or something entirely its own."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_clefairy_010",
+      "weight": 9,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I watch Clefairy sleeping curled up beside Nebby's old blanket. It still carries that scent, even after all these years."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It reminds me that the bonds we form \u2014 with Pok\u00e9mon, with people \u2014 they leave impressions that don't fade. Clefairy understands that better than most, I think."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_clefairy_011",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "Clefairy's been experimenting with combining Fairy Wind and Gravity in practice. The way the sparkling particles hang suspended in the altered field... it's beautiful, really."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet says it's creating a localized dimensional distortion. Clefairy just thinks it's making 'pretty stars.' Both perspectives have their merit."
+        }
+      ]
+    },
+    {
+      "id": "chat_pokemon_clefairy_012",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pride"
+          },
+          "speaker": "lillie",
+          "dialogue": "I think Clefairy might be ready for a Moon Stone soon. Not because I've decided, but because it brought one to me yesterday \u2014 placed it in my palm and made this quiet, expectant sound."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's been watching the other evolved Pok\u00e9mon on the team. Learning. Deciding. When it evolves, it'll be because it chose to, not because anyone told it to. That's the kind of partner it is."
+        }
+      ]
+    }
+  ]
+}

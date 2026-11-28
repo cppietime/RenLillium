@@ -1,0 +1,55 @@
+{
+  "pool_id": "gift_clothes_sundress",
+  "responses": [
+    {
+      "id": "gift_clothes_sundress_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "This is... the sundress I used to wear, isn't it? With the hat and everything."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "You remembered. I honestly hadn't thought about this outfit in years."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "It still fits. That's... actually a little surprising, considering everything."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. Really. It means a lot that you'd pick something like this for me."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though I suppose I should be careful not to get too attached to it again. I've been told I have a habit of wearing the same thing every day."
+        }
+      ]
+    }
+  ]
+}

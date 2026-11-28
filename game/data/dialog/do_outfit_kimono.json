@@ -1,0 +1,97 @@
+{
+  "pool_id": "do_outfit_kimono",
+  "responses": [
+    {
+      "id": "do_outfit_kimono_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've changed into the kimono you asked for. The floral pattern is quite lovely, isn't it? It reminds me of the gardens at the Aether Foundation, though those were more... manicured."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you for waiting. Is there anything else you'd like me to do, or would you prefer to simply spend some time together like this?"
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_kimono_002",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Well, here I am. The floral kimono, as requested. I have to admit, I don't wear traditional clothing very often anymore. Research attire tends to be rather more... practical."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But it's nice to wear something different occasionally. The fabric feels wonderful against the skin, too. You have good taste, even if your timing for requesting it is sometimes a little mysterious."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_kimono_003",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh? The kimono again? I'm starting to think you have a particular fondness for seeing me in traditional wear. Not that I'm complaining\u2014it's actually quite comfortable, once you get used to the layers."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose I should be careful. If you keep requesting this one, I might start expecting you to wear something equally formal next time. A hakama, perhaps? Or would that be too much to hope for?"
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_kimono_004",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "The floral kimono... you've asked for this one several times now. I've noticed."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's funny\u2014when I first came back to Alola, I never imagined I'd be wearing things like this just because someone wanted to see me in them. Not for any grand occasion, just... because."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I like it. I like that you enjoy these small moments. And I like that I can just... be here, wearing something beautiful, with you. That's enough."
+        }
+      ]
+    }
+  ]
+}

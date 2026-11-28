@@ -1,0 +1,133 @@
+{
+  "pool_id": "do_outfit_nebby",
+  "responses": [
+    {
+      "id": "do_outfit_nebby_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "This dress... it's based on Nebby's final form, isn't it? Solgaleo."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The gold accents and the sun motif are very detailed. It must have taken a lot of work to make."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm a little surprised you had something like this ready. Did you commission it specifically?"
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_nebby_002",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You really do remember everything, don't you? Nebby as a tiny Cosmog, then Solgaleo... and now this dress."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a bit embarrassing, honestly. Wearing something that reminds me of a Legendary Pok\u00e9mon feels a little presumptuous."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But the craftsmanship is lovely. The way the fabric catches the light... it does feel special."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you for thinking of me. And for thinking of Nebby, too."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_nebby_003",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember when Nebby was small enough to fit in my bag. Now there's a dress patterned after its wingspan."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange how time works. That little Cosmog caused so much chaos, and I was so afraid I couldn't protect it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But you were there. You *are* there. And now we're... this. Together. With a Solgaleo dress in our wardrobe."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It makes me happy. More than I can easily put into words."
+        }
+      ]
+    },
+    {
+      "id": "do_outfit_nebby_004",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, I never imagined I'd wear something like this. Not when I was running through the rain with a Cosmog in my arms."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But here I am. In a dress that shimmers like starlight, in a home I share with you, years after everything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Nebby visits sometimes, you know. Lands on the altar at dawn. I think it knows. Understands, in its own way."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "This outfit... it's not just a costume. It's a reminder. Of how far we've all come. Of you. Of us."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I love you. And I'm grateful. For all of it."
+        }
+      ]
+    }
+  ]
+}

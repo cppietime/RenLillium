@@ -1,0 +1,313 @@
+{
+  "pool_id": "say_sentiments_love",
+  "responses": [
+    {
+      "id": "say_sentiments_love_001",
+      "weight": 12,
+      "min_level": 15,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh... I... thank you. I'm never quite sure how to respond when you say it so directly, but... I love you too."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "It still makes me a little flustered, even now. In a good way, I mean."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_love_002",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I love you too. It's... nice to hear you say it. I don't think I'll ever get tired of hearing it."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you for telling me. Even when I already know, it matters that you say it."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_love_003",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh my. Someone's feeling particularly forthcoming today."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining. I love you too, you know. In case you were wondering."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though if you're trying to distract me from my research notes, it's working."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_love_004",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I love you too. More than I know how to say properly."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I still think about how unlikely all of this seemed years ago. That we'd be here, together, like this."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm glad you're here. That we're here."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_love_005",
+      "weight": 12,
+      "min_level": 15,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "W-Well. That was... very direct."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I love you too. Just... maybe a little warning next time? My heart can only take so much."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_love_006",
+      "weight": 7,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I love you too. And I appreciate that you still take the time to say it, even when things are busy or ordinary."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's easy, sometimes, to let the everyday things crowd out the important ones. Research, paperwork, the Foundation's latest requests..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "But hearing you say it reminds me what matters. So thank you. Really."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_love_007",
+      "weight": 9,
+      "min_level": 16,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I love you too. Even when you interrupt my reading to say it."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Actually, especially then. It's a nice interruption."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Don't let it go to your head, though. I still expect you to make tea if you've distracted me from my chapter."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_love_008",
+      "weight": 8,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I love you too. It's strange, sometimes, how natural it feels to say now."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "When we first started writing letters from Kanto, I'd rewrite that sentence five times before sending it. Now it just... comes out."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Growth, I suppose. Or maybe just familiarity. Either way, I'm glad."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_love_009",
+      "weight": 11,
+      "min_level": 15,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I love you too. Quietly, certainly, and without reservation."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "You don't need to say it to prove anything, you know. But I'm glad you do."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_love_010",
+      "weight": 6,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "I love you too. Though I suppose I should start charging a fee for how often you make my heart race."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Kidding. Mostly. The going rate for that sort of thing is apparently just more tea."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Seriously, though. I love you. Every version of you - the Champion, the Mantine surfer, the person who still forgets where he puts his Z-Ring. All of it."
+        }
+      ]
+    }
+  ]
+}

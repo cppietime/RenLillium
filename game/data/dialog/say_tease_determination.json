@@ -1,0 +1,265 @@
+{
+  "pool_id": "say_tease_determination",
+  "responses": [
+    {
+      "id": "say_tease_determination_001",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... I'm not that stubborn! I just... when I decide to research something, I want to do it properly. That's not determination, that's being thorough."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're making me sound like I refuse to sleep until I've catalogued every Z-Crystal variant. Which... I mean, I did stay up late last Tuesday, but that was an exception!"
+        }
+      ]
+    },
+    {
+      "id": "say_tease_determination_002",
+      "weight": 12,
+      "min_level": 13,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "annoyance"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, so now wanting to finish a book before bed is 'relentless determination'? I simply prefer not to leave chapters halfway."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though I suppose you would know. You're the one who waited three hours for me to finish that chapter on Ultra Wormhole theory last week."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_determination_003",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Is it determination, or is it just that I've learned not to give up on things that matter? There's a difference, you know."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Besides, I remember someone who spent six hours trying to catch a Feebas with a Super Rod. Who was being determined then?"
+        }
+      ]
+    },
+    {
+      "id": "say_tease_determination_004",
+      "weight": 11,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "You find my determination amusing? I wonder if you'd say the same if I applied it to... say, reorganizing your Battle Tree team strategies."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I have notes. Color-coded ones. I've been determined to show them to you for weeks now."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_determination_005",
+      "weight": 9,
+      "min_level": 16,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Well, when you put it like that... I suppose I can be a little persistent. Professor Burnet once said I have 'single-minded focus when pursuing a hypothesis.'"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "She meant it as a compliment, I think. Though Professor Kukui just laughed and said I remind him of himself when he was researching Z-Moves."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_determination_006",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're teasing me about determination while you've been trying to perfect that Mantine Surf trick for months. The one where you still wipe out on the third wave?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've seen the footage. Multiple times. Your determination is... admirable. And slightly concerning for your pride."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_determination_007",
+      "weight": 8,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm not pouting. I'm... considering whether your observation has merit. Which it doesn't. Mostly."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Fine. Perhaps I am determined. But so are you. The difference is I'm determined about research, and you're determined to make me blush."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_determination_008",
+      "weight": 11,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Determination implies I'm fighting against something. Sometimes I just... want to understand. The Z-Crystals, the Tapu, why certain Pok\u00e9mon behave the way they do."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "If that looks like stubbornness from the outside, then I suppose I'm guilty. But it feels more like curiosity that refuses to be satisfied."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_determination_009",
+      "weight": 9,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "disapproval"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a difference between determination and refusing to accept help. I used to confuse them. I don't anymore."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "These days, my determination includes knowing when to ask you to hand me that book on the top shelf instead of dragging the step ladder over. Again."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_determination_010",
+      "weight": 7,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know... I spent years determined to stand on my own. To prove I wasn't the girl who needed protecting."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Now I'm determined to make sure you don't steal the last malasada. Some battles are simply more important than others."
+        }
+      ]
+    }
+  ]
+}

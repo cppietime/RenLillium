@@ -1,0 +1,55 @@
+{
+  "pool_id": "gift_clothes_kimono",
+  "responses": [
+    {
+      "id": "gift_clothes_kimono_001",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "surprise"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh... this is a kimono? With a floral pattern?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's beautiful. The colors remind me of the gardens at the Aether Foundation, but... softer. More natural."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... I haven't worn something like this since I was very small. Mother had me fitted for formal occasions, but they were always so stiff and uncomfortable."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "This feels different, though. Light. Like something I might actually choose for myself. Thank you for picking this out."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Would you like to walk somewhere together while I'm wearing it? I'd like to... get used to it. With you."
+        }
+      ]
+    }
+  ]
+}

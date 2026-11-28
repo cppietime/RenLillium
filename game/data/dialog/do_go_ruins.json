@@ -1,0 +1,191 @@
+{
+  "pool_id": "do_go_ruins",
+  "responses": [
+    {
+      "id": "do_go_ruins_001",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "altar"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange being back here. The last time we were at these ruins together, everything felt so uncertain."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember standing right where we are now, watching Tapu Koko appear after the festival. My heart was pounding so hard I thought it might be audible."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You caught it, and for a moment I think we both just stood there, not quite believing what had happened."
+        }
+      ]
+    },
+    {
+      "id": "do_go_ruins_002",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "altar"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The stonework here is fascinating, isn't it? The way the carvings align with the solstice angles suggests the ancient Alolans had sophisticated astronomical knowledge."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui mentioned that some of the patterns might correspond to Z-Power resonance frequencies, though we've never been able to verify it properly."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been meaning to bring my equipment out here for a proper survey. Would you mind if we stayed a little longer? I could take some readings while you explore."
+        }
+      ]
+    },
+    {
+      "id": "do_go_ruins_003",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "altar"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you remember what you said to me right after the festival? Something about how I'd 'finally seen a Legendary Pok\u00e9mon up close, so I had no excuse not to write about it'?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was so flustered I think I just nodded and said 'I suppose that's fair.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It took me three weeks to finish that first report. I rewrote the introduction four times because I kept thinking you might actually read it."
+        }
+      ]
+    },
+    {
+      "id": "do_go_ruins_004",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "altar"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I come here by myself when I need to think. The professors don't mind \u2014 Professor Burnet even suggested it might help with the Z-Crystal resonance mapping."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But it's different when you're here. The silence doesn't feel quite so... heavy, I suppose."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you for coming with me today. Even if we just walk around and don't say much."
+        }
+      ]
+    },
+    {
+      "id": "do_go_ruins_005",
+      "weight": 10,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "altar"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Nebby \u2014 Solgaleo, I mean \u2014 sometimes visits these ruins. Professor Kukui says it's because the Ultra Wormhole energy still lingers here, faint as it is."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I haven't seen it myself in months, but sometimes I'll find a feather or a tuft of that golden mane caught on the stone pillars."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It makes me feel like the distance between us isn't as vast as it used to be. Both of them \u2014 Nebby, and you."
+        }
+      ]
+    },
+    {
+      "id": "do_go_ruins_006",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "background": "altar"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The wind sounds different up here than it does at the lab. More... open, I suppose. Less interrupted."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I brought a thermos. Professor Burnet's blend \u2014 she insists it helps with concentration, though I suspect she just likes the flavor."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Would you like some? We could sit on the eastern steps. The view of the ocean is better from there, and the stone holds the afternoon warmth."
+        }
+      ]
+    }
+  ]
+}

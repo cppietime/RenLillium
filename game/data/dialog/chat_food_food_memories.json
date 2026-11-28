@@ -1,0 +1,525 @@
+{
+  "pool_id": "chat_food_food_memories",
+  "responses": [
+    {
+      "id": "chat_food_food_memories_001",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I never really thought about food having memories attached to it until recently. At the Aether Foundation, meals were just... scheduled. Nutritionally balanced. Efficient."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But then I started traveling with you during the island challenge, and suddenly a simple malasada from the malasada truck in Hau'oli City became this whole... moment."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Hau would order three at once, and you'd always save the last bite for me without even being asked."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_002",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "There was this one time in Kanto... I tried to make omurice for the first time. I'd watched a video, read three recipes, and somehow still managed to turn the omelette into a sort of... scrambled egg situation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was so frustrated I nearly threw the pan across the kitchen. But then I sat down and ate it anyway, and it was actually delicious. Just... not pretty."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now I make it properly, but I still think that first messy attempt tasted better because of how hard I worked for it."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_003",
+      "weight": 8,
+      "min_level": 7,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet makes this incredible miso soup. She adds a piece of kombu she dries herself, and a tiny bit of yuzu zest at the very end."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The first time I had it, I must have asked her five questions about the technique. She just laughed and wrote the whole process down for me on a napkin."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I still have that napkin. It's tucked into my recipe notebook, slightly stained and everything. Some of the best research data I've ever collected."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_004",
+      "weight": 9,
+      "min_level": 6,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion once tried to cook dinner for us when we were younger. He was maybe twelve, determined to prove he could take care of things."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He made... something with rice and canned tuna and soy sauce. It was aggressively salty. But he watched me eat the entire bowl with this intense expression, like he was waiting for a verdict."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I told him it was the best thing I'd ever tasted. He looked so relieved. I think he knew I was lying, but he let me lie."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_005",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "When Mother was... when things were difficult at home, Wicke would sometimes bring me hot milk with honey late at night. Just a small mug, nothing fancy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She never said much. Just sat with me until I finished it. Looking back, I think she knew more about what was happening than anyone realized."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I still make it the same way sometimes. The honey has to be added after the milk cools slightly, or you lose something important."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_006",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau's malasada consumption is genuinely impressive. I once watched him eat six in one sitting at the Malasada Shop in Malie City."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He was explaining his theory that the cinnamon sugar ones are 'breakfast malasadas' and the plain ones are 'anytime malasadas' while powdered sugar coated his entire face."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You just nodded along like this was perfectly normal academic discourse. I think that was the moment I realized Alola had permanently changed my standards for normal conversation."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_007",
+      "weight": 9,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "The research team has a tradition now. Whenever someone publishes a paper or finishes a major experiment, Professor Kukui makes his 'celebration curry.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's absurdly spicy. He adds three different chili powders and something he calls 'the secret ingredient' but I'm pretty sure it's just more chili."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Everyone pretends to love it. Burnet drinks three glasses of water. I've learned to bring my own yogurt as a strategic countermeasure."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_008",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... may have cried the first time you cooked for me after I came back from Kanto. Just a simple stir-fry, nothing elaborate."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But you'd remembered that I like the carrots cut diagonally, not in rounds. And you used the soy sauce brand I mentioned once, three years ago."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was such a small thing. But it meant you'd been listening. That you remembered. I'm not explaining this well."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_009",
+      "weight": 9,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a little shave ice stand on Melemele that's been there since before I was born. The owner, Aunty Leilani, knows exactly how I like it: li hing mui syrup, condensed milk drizzle, azuki beans at the bottom."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "When I left for Kanto, she packed me a container of her homemade li hing powder. Said I'd need a taste of home. I rationed it for six months."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "First thing I did when I got back was walk straight there. She had a fresh bowl waiting before I even ordered."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_010",
+      "weight": 7,
+      "min_level": 11,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's funny. Growing up, we had chefs. Multiple. The kitchen was this vast, professional space where I wasn't allowed to touch anything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now my favorite meals are the ones I make badly in my tiny apartment kitchen. Burnt edges, uneven seasoning, the works."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Because they're *mine*. Decisions I made. Mistakes I learned from. There's a particular satisfaction in feeding yourself that nobody ever explains to you."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_011",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Do you remember that picnic at Hano Beach? The one where the Wingull stole your sandwich right out of your hand?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You chased it down the beach shouting about 'due process' while I sat there with our entire lunch spread out, perfectly safe."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You came back covered in sand, bought two more malasadas, and acted like nothing happened. That was a good day. A really good day."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_012",
+      "weight": 7,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've started keeping a small notebook. Not for research. Just... meals. Yours and mine. The ones that mattered."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The first dinner you made after I moved back. The shave ice on Melemele. That terrible instant ramen we ate at 2 AM before a conference deadline."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Someday, if we're very old and very boring, I'll read it to you. And you'll pretend to be annoyed but you'll listen to every word."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_013",
+      "weight": 9,
+      "min_level": 6,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui once tried to teach me his 'legendary' pancake flip. The one where he catches it in the pan mid-air."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My first attempt landed on the ceiling. There was batter on the light fixture for *weeks*. Burnet still brings it up at faculty meetings."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I can do it reliably now, by the way. But I still make a show of being very careful whenever he's watching."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_014",
+      "weight": 8,
+      "min_level": 9,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "In Kanto, I discovered convenience store onigiri. Which sounds ridiculous, I know. But there's something perfect about them."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Triangular, wrapped in seaweed that stays crisp until you open it. Salmon, umeboshi, kombu, tuna mayo. Consistent. Reliable."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "On difficult research days, I'd walk to the FamilyMart at 3 AM and buy three. The night shift clerk started setting them aside for me."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_015",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "disappointment"
+          },
+          "speaker": "lillie",
+          "dialogue": "The Aether Foundation's annual gala dinner. Seven courses. Imported ingredients. Crystal glasses that chimed when you toasted."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I hated them. Everyone performing interest in dishes they couldn't name, conversations measured in networking value."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I used to hide in the kitchen and eat the staff's leftover fried rice. It was better than anything on the menu. Wicke always saved me a portion."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_016",
+      "weight": 8,
+      "min_level": 11,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You have a very specific face you make when you eat something spicy. Like you're personally betrayed by the chili but also deeply committed to finishing it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've catalogued at least four variations. The 'I regret everything,' the 'this is fine actually,' the 'why did I order five stars,' and the 'I will not give you the satisfaction of seeing me drink water.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My favorite is the last one. You're very stubborn about your spice tolerance."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_017",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Gladion texted me last week. Just a photo of a bowl of ramen with the caption 'finally figured out the broth.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "No context. No greeting. Just... ramen victory. I sent back a thumbs up and he replied with a single 'hm.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That's an entire conversation for us. Three years ago I would have overthought it for hours. Now I just know he's eating well. That's enough."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_018",
+      "weight": 6,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about the last meal I had with Mother before... before everything changed. It was unremarkable. Grilled fish, miso soup, rice, pickled vegetables."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We talked about my research. She asked thoughtful questions. For an hour, it felt almost normal. Like a mother and daughter."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I don't know if she remembers it that way. I don't know if it matters. But I remember the fish was perfectly cooked. That part was real."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_019",
+      "weight": 9,
+      "min_level": 7,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "excitement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh! The Alolan Vulpix at the research station has developed a very strong opinion about my lunch bentos."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "If I pack tamagoyaki, she sits by my desk and makes this tiny chirping sound until I share. If I pack grilled fish, she ignores me entirely."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet says it's conditioning. I say she has refined taste. We've agreed to disagree. But I always pack extra tamagoyaki now, just in case."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_food_memories_020",
+      "weight": 8,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know what I've realized? The best meals aren't about the food at all. They're about who you're sitting across from."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "A convenience store onigiri eaten on a park bench with you is better than a seven-course gala dinner with people who only care about your last name."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That's not very scientific of me, is it? No control group, no replicable methodology. Just... a conclusion I've reached through extensive field testing."
+        }
+      ]
+    }
+  ]
+}

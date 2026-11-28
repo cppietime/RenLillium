@@ -1,0 +1,159 @@
+{
+  "pool_id": "chat_people_lana",
+  "responses": [
+    {
+      "id": "chat_people_lana_001",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Lana's trial was one of the more memorable ones, wasn't it? Having to navigate that cave system while dealing with Totem Wishiwashi... I remember being genuinely impressed by how she designed it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She has a good sense for balancing challenge with fairness. Not every trial captain manages that as well as she does."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lana_002",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "I heard Lana's been teaching her younger sisters how to fish properly. Apparently they're at that age where they want to do everything \"by themselves,\" even if it means tangling their lines every five minutes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's sweet, really. She has a lot of patience with them. More than I would, probably."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lana_003",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "What I always appreciated about Lana was how calm she stayed, even when things got chaotic. During the island challenge, there were moments when everything seemed to go wrong at once, and she just... handled it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That kind of steady presence is rare. It's not flashy, but it makes people feel like things are going to be okay."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lana_004",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I ran into Lana at the market a few days ago. She mentioned she's been working on a new fishing lure design\u2014something about mimicking the movement of injured prey more accurately."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She gets really technical about it when you ask. I didn't understand half the hydrodynamics she was explaining, but her enthusiasm was contagious."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lana_005",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "It's interesting how different all the trial captains are, isn't it? Lana's approach is so grounded and practical. She treats the trial like a craft\u2014something you refine through experience and careful observation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think that's why her trial felt so fair. It wasn't about tricking you; it was about testing whether you'd paid attention and adapted."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lana_006",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Lana reminds me a little of... well, not myself, exactly. But there's something familiar about the way she looks out for the people around her. Her sisters, the trial-goers, even the Pok\u00e9mon in her care."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a quiet kind of protectiveness. The sort that doesn't announce itself. I respect that a lot, especially now that I understand how much effort it takes to be that steady for others."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_lana_007",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I never properly thanked her. Back during the island challenge, after everything with the Aether Foundation... she checked in on me. Just a brief message, nothing elaborate. \"Let me know if you need anything.\""
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "At the time I didn't know how to respond. Now I think about it often. Small gestures like that matter more than people realize."
+        }
+      ]
+    }
+  ]
+}

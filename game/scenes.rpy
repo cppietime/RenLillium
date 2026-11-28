@@ -1,10 +1,10 @@
-label altar:
+label do_go_altar:
     "The morning light filters through the canopy of Poni Canyon, dappled gold across the ancient stone path."
     "Lillie walks beside me, her strides measured, the hem of her white dress brushing the occasional fern."
     "She hasn't asked where we're going. She rarely does when I suggest something without explanation."
     "That trust still catches me off guard sometimes."
 
-    scene village with fade
+    scene bg village at fit_screen with fade
 
     show lillie curiosity at center with dissolve
 
@@ -40,7 +40,7 @@ label altar:
     "Lillie's hand brushes mine—accidental, or maybe not. I don't pull away. She doesn't either."
     "A few minutes later, the stone archway of the altar comes into view. Pale pillars rising through the mist."
 
-    scene altar with fade
+    scene bg altar at fit_screen with fade
 
     show lillie surprise at center with dissolve
 
@@ -69,7 +69,7 @@ label altar:
 
     show lillie curiosity at center
 
-    lillie "Elio?"
+    lillie "[global_state['characters']['elio']['display_name']]?"
 
     "I step forward, into the center of the altar. The light seems to gather there—no, that's imagination. Just the angle of the sun."
     "I hold the ball out, arm extended, and trigger the release."
@@ -79,10 +79,10 @@ label altar:
 
     # CG: Nebby's Return
     # GOOGLE FLOW PROMPT:
-    # Anime style illustration, close-up composition. Solgaleo (Nebby) materializing from golden light particles at the Altar of the Sunne. Majestic leonine Pokémon with flowing white mane tinged with gold, deep blue armor-like patterning on face and legs, radiant golden eyes expressing gentle intelligence and recognition. Cosmic energy swirling around its form, stars and galaxy patterns visible within its mane. Ancient stone altar platform beneath, carved with sun motifs, pale pillars in background. Morning sunlight filtering through canopy above, creating god rays. Elio's hand visible in foreground releasing an ultra ball, silhouette only. Warm, reverent atmosphere. Emotional reunion moment. 16:9 aspect ratio, high detail, Studio Ghibli meets modern anime aesthetic.
+    # Anime style illustration, close-up composition. Solgaleo (Nebby) materializing from golden light particles at the Altar of the Sunne. Majestic leonine Pokémon with flowing white mane tinged with gold, deep blue armor-like patterning on face and legs, radiant golden eyes expressing gentle intelligence and recognition. Cosmic energy swirling around its form, stars and galaxy patterns visible within its mane. Ancient stone altar platform beneath, carved with sun motifs, pale pillars in background. Morning sunlight filtering through canopy above, creating god rays. [global_state['characters']['elio']['display_name']]'s hand visible in foreground releasing an ultra ball, silhouette only. Warm, reverent atmosphere. Emotional reunion moment. 16:9 aspect ratio, high detail, Studio Ghibli meets modern anime aesthetic.
 
     hide lillie with dissolve
-    scene cg_altar_0 with fade
+    scene cg_altar_0 at fit_screen with fade
 
     "The light fades. Nebby stands solid and immense on the altar platform, his presence filling the space."
     "He lowers his massive head. A rumble vibrates through the stone—purring, I realize. The same sound he made as a Cosmog, amplified a thousand times."
@@ -92,6 +92,7 @@ label altar:
     "His eyes shift past me. To Lillie."
     "The purr deepens. He takes a step forward, then another, closing the distance to where she stands at the altar's edge."
 
+    scene bg altar at fit_screen with fade
     show lillie surprise at center with dissolve
 
     "Lillie's breath catches. Her hand rises, fingers trembling slightly, and she presses her palm flat against the blue-white fur of his forehead."
@@ -114,7 +115,7 @@ label altar:
     # Anime style illustration, close-up emotional composition. Lillie embracing Solgaleo (Nebby) at the Altar of the Sunne. Lillie: young woman, approximately 20 years old, pale blonde hair in short bob with bangs, large expressive green eyes tearing up, white sleeveless dress, pressing her face into Solgaleo's magnificent white-gold mane. Solgaleo: majestic leonine legendary Pokémon, flowing mane with cosmic star patterns, deep blue armor markings, gentle golden eyes half-closed in contentment, massive head lowered to her level. Intimate moment of reunion after years apart. Ancient stone altar with sun carvings visible in background. Soft morning light, god rays, warm golden color palette. Emotional catharsis, healing, profound bond between human and Pokémon. 16:9 aspect ratio, Studio Ghibli meets modern anime aesthetic, highly detailed.
 
     hide lillie with dissolve
-    scene cg_altar_1 with fade
+    scene cg_altar_1 at fit_screen with fade
 
     "I watch them. The years fall away—she's that girl again, clutching a duffel bag, terrified and fierce all at once, telling me to take him. To be his father."
     "The word lands in my chest all over again. Father."
@@ -128,6 +129,7 @@ label altar:
 
     "My voice comes out rougher than I intend."
 
+    scene bg altar at fit_screen with fade
     show lillie surprise at center with dissolve
 
     "She lifts her head. Tears track her cheeks. Her hand remains buried in his mane."
@@ -156,7 +158,7 @@ label altar:
 
     show lillie confusion at center
 
-    lillie "Elio, what are you..."
+    lillie "[global_state['characters']['elio']['display_name']], what are you..."
 
     elio "He was never really mine to keep. I knew that from the beginning. I was... I was holding him for you. Keeping him safe until you were ready."
 
@@ -198,14 +200,14 @@ label altar:
 
     elio "You deserve it. Both of you do."
 
-    "Her arms come up around my neck. Her fingers thread into my hair at the nape. The gesture is熟练, practiced—years of learning exactly how I like to be held."
+    "Her arms come up around my neck. Her fingers thread into my hair at the nape. The gesture is trained, practiced—years of learning exactly how I like to be held."
 
     # CG: The Kiss
     # GOOGLE FLOW PROMPT:
-    # Anime style illustration, intimate close-up composition. Elio and Lillie kissing at the Altar of the Sunne. Elio: young man approximately 20 years old, messy dark brown hair, warm brown eyes closed, tan skin, casual Alolan clothing (loose white shirt with rolled sleeves, dark shorts). Lillie: young woman approximately 20 years old, pale blonde bob with bangs, large green eyes closed, fair skin, white sleeveless dress. Embracing tenderly, Lillie's arms around Elio's neck, fingers in his hair, Elio's arms around her waist pulling her close. Ancient stone altar platform with sun motif carvings beneath them. Soft golden morning light filtering through canopy, romantic warm atmosphere. Solgaleo (Nebby) blurred in background, watching protectively, mane glowing faintly. Emotional culmination, years of relationship, trust and love. 16:9 aspect ratio, Studio Ghibli meets modern anime aesthetic, highly detailed, delicate lighting.
+    # Anime style illustration, intimate close-up composition. [global_state['characters']['elio']['display_name']] and Lillie kissing at the Altar of the Sunne. [global_state['characters']['elio']['display_name']]: young man approximately 20 years old, messy dark brown hair, warm brown eyes closed, tan skin, casual Alolan clothing (loose white shirt with rolled sleeves, dark shorts). Lillie: young woman approximately 20 years old, pale blonde bob with bangs, large green eyes closed, fair skin, white sleeveless dress. Embracing tenderly, Lillie's arms around [global_state['characters']['elio']['display_name']]'s neck, fingers in his hair, [global_state['characters']['elio']['display_name']]'s arms around her waist pulling her close. Ancient stone altar platform with sun motif carvings beneath them. Soft golden morning light filtering through canopy, romantic warm atmosphere. Solgaleo (Nebby) blurred in background, watching protectively, mane glowing faintly. Emotional culmination, years of relationship, trust and love. 16:9 aspect ratio, Studio Ghibli meets modern anime aesthetic, highly detailed, delicate lighting.
 
     hide lillie with dissolve
-    scene cg_altar_4 with fade
+    scene cg_altar_4 at fit_screen with fade
 
     "Her lips meet mine. Soft. Certain. Tasting of salt and the faint floral note of whatever shampoo she uses."
     "No pressure. No demand. Just... home."
@@ -214,7 +216,7 @@ label altar:
     "Nebby's purr resonates through the stone beneath our feet, a steady bass note under the melody."
     "Two parents. One family. Finally, completely, here."
 
-    scene altar with fade
+    scene bg altar at fit_screen with fade
     show lillie love at center with dissolve
 
     "We separate slowly. Foreheads touching. Breathing the same air."
@@ -233,7 +235,7 @@ label altar:
 
     show lillie caring at center
 
-    lillie "He's not a specimen, Elio. He's Nebby. He stays where we stay."
+    lillie "He's not a specimen, [global_state['characters']['elio']['display_name']]. He's Nebby. He stays where we stay."
 
     elio "My place has a backyard. It's not... it's not really built for a Solgaleo."
 
@@ -261,13 +263,13 @@ label altar:
 
     return
 
-label dom_awakening:
+label do_event_dom:
 
     # ============================================================
     # EVENING - THE DISCOVERY
     # ============================================================
 
-    scene bedroom with fade
+    scene bg bedroom at fit_screen with fade
 
     "The evening light filters through the curtains of our bedroom, painting everything in warm amber. I'm sitting at the desk, reviewing some notes for tomorrow's league meetings, when I hear movement from the closet behind me."
 
@@ -275,7 +277,7 @@ label dom_awakening:
 
     "I don't turn around immediately. The teasing part of me wants to see how this plays out."
 
-    lillie "Elio?"
+    lillie "[global_state['characters']['elio']['display_name']]?"
 
     "Her voice comes out strange. Higher than usual. Tight."
 
@@ -285,7 +287,7 @@ label dom_awakening:
 
     show lillie embarrassment at center with dissolve
 
-    "There she stands in the doorway of the walk-in closet, clutching a hanger like it's a weapon. On the hanger: black leather. High socks. Long gloves. The 'joke' gift from three birthdays ago that I swore she'd never actually find again."
+    "There she stands in the doorway of the walk-in closet, clutching a hanger like it's a weapon. On the hanger: black latex. High socks. Long gloves. The 'joke' gift from three birthdays ago that I swore she'd never actually find again."
 
     elio "Oh. That."
 
@@ -321,7 +323,7 @@ label dom_awakening:
 
     show lillie surprise at center with dissolve
 
-    "Her back hits my chest. The leather creaks. She freezes."
+    "Her back hits my chest. The latex creaks. She freezes."
 
     elio "Careful. Those heels are lethal."
 
@@ -423,19 +425,19 @@ label dom_awakening:
 
     lillie "Mm. Right now, I feel like I could do anything. *Make* you do anything."
 
-    "She presses closer. The leather creaks again. Her gloves smell faintly of conditioner and something sharper. Her perfume, maybe."
+    "She presses closer. The latex creaks again. Her gloves smell faintly of conditioner and something sharper. Her perfume, maybe."
 
     lillie "Kiss my boots."
 
     "The words hang between us. A challenge. A test."
 
-    "I look down at the black leather climbing her calves. Back up at her face—flushed, expectant, *alive* with something I've never seen directed at me."
+    "I look down at the black latex climbing her calves. Back up at her face—flushed, expectant, *alive* with something I've never seen directed at me."
 
     "I bend at the waist. Slow. Deliberate."
 
     "Her eyes widen. Just a fraction."
 
-    "My lips brush the top of her foot. Through the leather."
+    "My lips brush the top of her foot. Through the latex."
 
     "I straighten."
 
@@ -479,16 +481,14 @@ label dom_awakening:
 
     # CG: PINNED BENEATH HER
     # GOOGLE FLOW PROMPT:
-    # Anime style close-up illustration, 16:9 aspect ratio. Indoor bedroom setting with warm evening lighting from window. Lillie (young woman, pale skin, long blonde hair cascading down, green eyes bright with excitement and mischief) straddles Elio (young man, darker skin tone, messy dark hair spread on pillow) on a bed with white linens. Lillie wears black leather dominatrix outfit: sleeveless high-cut leotard, thigh-high black socks, elbow-length black gloves. She pins Elio's wrists to the mattress with gloved hands, leaning forward dominantly. Her expression is a wide, sharp, teasing smile showing teeth - confident, playful, slightly dangerous. Elio looks up at her with half-lidded dark eyes, calm but visibly affected, lips slightly parted. Composition: low angle looking up at Lillie, emphasizing her dominance and height. Warm golden sunset light rimming her hair and the leather. Intimate, tense, romantically charged atmosphere. High quality anime keyframe style.
+    # Anime style close-up illustration, 16:9 aspect ratio. Indoor bedroom setting with warm evening lighting from window. Lillie (young woman, pale skin, long blonde hair cascading down, green eyes bright with excitement and mischief) straddles [global_state['characters']['elio']['display_name']] (young man, darker skin tone, messy dark hair spread on pillow) on a bed with white linens. Lillie wears black latex dominatrix outfit: sleeveless high-cut leotard, thigh-high black socks, elbow-length black gloves. She pins [global_state['characters']['elio']['display_name']]'s wrists to the mattress with gloved hands, leaning forward dominantly. Her expression is a wide, sharp, teasing smile showing teeth - confident, playful, slightly dangerous. [global_state['characters']['elio']['display_name']] looks up at her with half-lidded dark eyes, calm but visibly affected, lips slightly parted. Composition: low angle looking up at Lillie, emphasizing her dominance and height. Warm golden sunset light rimming her hair and the latex. Intimate, tense, romantically charged atmosphere. High quality anime keyframe style.
 
     hide lillie
-    scene cg_awake_0 with fade
+    scene cg_awake_0 at fit_screen with fade
 
-    "The leather creaks as she shifts. Her thumbs trace circles on my wrists. Slow. Deliberate."
+    "The latex creaks as she shifts. Her thumbs trace circles on my wrists. Slow. Deliberate."
 
-    "CG: PINNED BENEATH HER"
-
-    "Her hair falls forward, brushing my cheeks. The scent of her shampoo—something floral, underneath the leather and latex."
+    "Her hair falls forward, brushing my cheeks. The scent of her shampoo—something floral, underneath the latex and latex."
 
     lillie "Well?"
 
@@ -506,8 +506,9 @@ label dom_awakening:
     # THE DEMAND
     # ============================================================
 
-    "She releases one wrist. Her gloved hand rises. Fingers curl against my cheek. The leather is cool against my heated skin."
+    "She releases one wrist. Her gloved hand rises. Fingers curl against my cheek. The latex is cool against my heated skin."
 
+    scene bg bedroom at fit_screen with fade
     show lillie love at center with dissolve
 
     lillie "You know..."
@@ -544,10 +545,10 @@ label dom_awakening:
 
     # CG: THE DEMAND
     # GOOGLE FLOW PROMPT:
-    # Anime style close-up illustration, 16:9 aspect ratio. Intimate bedroom scene, warm sunset lighting. Lillie (young woman, pale skin, long blonde hair curtains around both faces, green eyes half-lidded with vulnerability and affection) leans close to Elio (young man, darker skin tone, dark hair on pillow), foreheads touching. Lillie wears black leather dominatrix outfit: sleeveless leotard, thigh-high socks, elbow-length gloves. One gloved hand rests gently on Elio's cheek. Her expression is tender, flushed, slightly tearful - overwhelmed by her own boldness, looking at him with deep trust and love. Elio's hand (dark skin) rises to cup the back of her head, fingers sinking into blonde hair. His expression is soft, adoring, completely at ease. Composition: extreme close-up on faces touching, shallow depth of field. Warm golden light illuminating hair and skin. Romantic, emotionally raw, quietly intense atmosphere. High quality anime keyframe style.
+    # Anime style close-up illustration, 16:9 aspect ratio. Intimate bedroom scene, warm sunset lighting. Lillie (young woman, pale skin, long blonde hair curtains around both faces, green eyes half-lidded with vulnerability and affection) leans close to [global_state['characters']['elio']['display_name']] (young man, darker skin tone, dark hair on pillow), foreheads touching. Lillie wears black latex dominatrix outfit: sleeveless leotard, thigh-high socks, elbow-length gloves. One gloved hand rests gently on [global_state['characters']['elio']['display_name']]'s cheek. Her expression is tender, flushed, slightly tearful - overwhelmed by her own boldness, looking at him with deep trust and love. [global_state['characters']['elio']['display_name']]'s hand (dark skin) rises to cup the back of her head, fingers sinking into blonde hair. His expression is soft, adoring, completely at ease. Composition: extreme close-up on faces touching, shallow depth of field. Warm golden light illuminating hair and skin. Romantic, emotionally raw, quietly intense atmosphere. High quality anime keyframe style.
 
     hide lillie
-    scene cg_awake_1 with fade
+    scene cg_awake_1 at fit_screen with fade
 
     "The demand hangs in the air. Absurd. Scandalous. The most innocent thing in the world."
 
@@ -565,7 +566,7 @@ label dom_awakening:
 
     "She melts. Her weight settles fully onto me. Face burying into my neck. Gloved fingers clutching my shirt."
 
-    lillie "Elio... Elio, I..."
+    lillie "[global_state['characters']['elio']['display_name']]... [global_state['characters']['elio']['display_name']], I..."
 
     "Her voice muffles against my throat."
 
@@ -583,7 +584,7 @@ label dom_awakening:
     # AFTERMATH
     # ============================================================
 
-    scene bedroom with fade
+    scene bg bedroom at fit_screen with fade
     show lillie neutral at center with dissolve
 
     "Time passes. Her breathing evens. Her grip loosens."
@@ -602,11 +603,11 @@ label dom_awakening:
     # MORNING AFTER
     # ============================================================
 
-    scene bedroom with fade
+    scene bg bedroom at fit_screen with fade
 
     "Morning light stabs through the curtains."
 
-    "I wake in stages. Warmth. Weight. The faint smell of leather and her shampoo."
+    "I wake in stages. Warmth. Weight. The faint smell of latex and her shampoo."
 
     "My arm is asleep. Pins and needles race down to my fingertips."
 
@@ -644,7 +645,7 @@ label dom_awakening:
 
     "She's babbling. Hands gesturing wildly. The gloves make it funnier somehow."
 
-    "I reach out. Catch her hands. Leather warm from body heat."
+    "I reach out. Catch her hands. latex warm from body heat."
 
     elio "Lillie. Breathe."
 
@@ -710,11 +711,11 @@ label dom_awakening:
 
     lillie "Okay. Okay, yes. Next time. I'll... I'll think of something. Something *good*. Better than headpats."
 
-    "She pulls back, beaming. The morning light catches her hair. Her eyes. The ridiculous black leather."
+    "She pulls back, beaming. The morning light catches her hair. Her eyes. The ridiculous black latex."
 
     show lillie love at center with dissolve
 
-    lillie "Thank you, Elio. For... for not making me feel weird about it."
+    lillie "Thank you, [global_state['characters']['elio']['display_name']]. For... for not making me feel weird about it."
 
     elio "Never. You're not weird. You're *mine*."
 
@@ -742,31 +743,33 @@ label dom_awakening:
 
     hide lillie with dissolve
 
-    "End of scene."
-
     # ============================================================
     # END OF SCRIPT
     # ============================================================
 
     return
 
-label wedding:
+label do_event_wedding:
+
+    $ global_state["characters"]["lillie"]["outfit"] = "wedding"
 
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # OPENING - PREPARATION
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-    scene hauoli with fade
+    scene bg hauoli at fit_screen with fade
 
     "I stand beneath the floral arch in Hau'oli City Square, the same square where confetti rained down years ago when I became Champion. The morning sun catches the ribbons tied to the chairs—white and pale blue, Lillie's choice. My hands feel like they belong to someone else."
 
-    "My palm is sweaty against the small velvet box in my pocket. Not the ring box—that's already on her finger, has been for months. This one holds something else. A letter. A promise written in ink that smudged because my hand wouldn't stop shaking when I wrote it last night."
+    "My palm is sweaty against the small velvet box in my pocket. Not the ring box—that's already on her finger, has been for months. This one holds something else."
+    "A letter. A promise written in ink that smudged because my hand wouldn't stop shaking when I wrote it last night."
 
     show lillie nervousness at center with dissolve
 
-    "She's already here. Of course she is. Lillie never runs late. She stands beside Professor Kukui and Professor Burnet, her white dress sweeping the grass, the morning light threading through the lace at her sleeves. Her hair is loose, just a few blossoms woven through it—Comfey blossoms, I realize. She asked me what flower I'd pick, weeks ago, and I said Comfey without thinking. She remembered."
+    "She's already here. Of course she is. Lillie never runs late. She stands beside Professor Kukui and Professor Burnet, her white dress sweeping the grass, the morning light threading through the lace at her sleeves."
+    "Her hair is loose, just a few blossoms woven through it—Comfey blossoms, I realize. She asked me what flower I'd pick, weeks ago, and I said Comfey without thinking. She remembered."
 
-    lillie "Elio."
+    lillie "[global_state['characters']['elio']['display_name']]."
 
     "Her voice carries across the space between us. Not loud. Just... present. The way she always is."
 
@@ -774,7 +777,7 @@ label wedding:
 
     show lillie admiration at center
 
-    eloi "You look incredible."
+    elio "You look incredible."
 
     "The word feels too small. It always does."
 
@@ -784,13 +787,13 @@ label wedding:
 
     lillie "{i}You're trembling.{/i}"
 
-    eloi "Am not."
+    elio "Am not."
 
     lillie "{i}Your left hand. The fingers. You do that thing where you tap them against your thigh when you're nervous.{/i}"
 
     "I stop tapping. Press my palm flat against the fabric."
 
-    eloi "Observant as ever."
+    elio "Observant as ever."
 
     lillie "Only with you."
 
@@ -804,7 +807,7 @@ label wedding:
 
     "A few chuckles. Lillie's fingers brush mine. Not grabbing. Just... touching. The backs of her knuckles against my wrist. A question. An anchor."
 
-    professor_kukui "Elio. Lillie. You've both faced darkness. You've both carried burdens that would have crushed most. And you chose, each time, to reach for each other instead of retreating."
+    professor_kukui "[global_state['characters']['elio']['display_name']]. Lillie. You've both faced darkness. You've both carried burdens that would have crushed most. And you chose, each time, to reach for each other instead of retreating."
 
     show lillie caring at center
 
@@ -814,17 +817,19 @@ label wedding:
 
     "He looks at me. Then at her."
 
-    professor_kukui "Elio. Do you take Lillie to be your wife, to walk beside her in all things, to protect what she loves as fiercely as you protect your own heart?"
+    professor_kukui "[global_state['characters']['elio']['display_name']]. Do you take Lillie to be your wife, to walk beside her in all things, to protect what she loves as fiercely as you protect your own heart?"
 
     "The microphone waits. The square waits. Lillie waits, her breathing steady, her eyes fixed on my face."
 
-    "I think of the first time I saw her—clutching that duffel bag, eyes wide with a fear so deep it had become a kind of habitat. I think of the night she left for Kanto, standing on the dock at sunset, promising she'd come back. I think of the ring I slipped onto her finger in this same square, months ago, and the way she laughed—really laughed, the kind that starts in the chest—when I fumbled the words I'd rehearsed for weeks."
+    "I think of the first time I saw her—clutching that duffel bag, eyes wide with a fear so deep it had become a kind of habitat."
+    "I think of the night she left for Kanto, standing on the dock at sunset, promising she'd come back."
+    "I think of the ring I slipped onto her finger in this same square, months ago, and the way she laughed—really laughed, the kind that starts in the chest—when I fumbled the words I'd rehearsed for weeks."
 
-    eloi "I do."
+    elio "I do."
 
     "The word hangs in the air. Simple. Absolute."
 
-    professor_kukui "And Lillie. Do you take Elio to be your husband, to walk beside him in all things, to hold the light for him when he cannot find it himself?"
+    professor_kukui "And Lillie. Do you take [global_state['characters']['elio']['display_name']] to be your husband, to walk beside him in all things, to hold the light for him when he cannot find it himself?"
 
     show lillie love at center
 
@@ -842,10 +847,10 @@ label wedding:
 
     # CG: First Kiss as Married Couple
     # GOOGLE FLOW PROMPT:
-    # Anime-style close-up illustration of a young married couple sharing their first kiss after a wedding ceremony. The groom: Elio, a young man in his early 20s with messy black hair, warm brown eyes, wearing a dark blue suit jacket over a white shirt. The bride: Lillie, a young woman in her early 20s with long blonde hair worn loose with small white Comfey blossoms woven through it, pale green eyes, wearing an elegant white lace wedding dress with sheer sleeves. They are kissing tenderly, eyes closed, Lillie's hands resting lightly on Elio's chest, Elio's hand cupping Lillie's cheek. Background suggests Hau'oli City Square in morning sunlight—blurred floral arch with white and pale blue ribbons, bokeh of guests and palm trees, warm golden hour lighting. Soft romantic atmosphere, delicate color palette of whites, blues, and warm golds. Composition: intimate close-up focusing on their faces and upper bodies, slightly angled from Lillie's side. High quality anime key visual style, detailed linework, soft cel shading.
+    # Anime-style close-up illustration of a young married couple sharing their first kiss after a wedding ceremony. The groom: [global_state['characters']['elio']['display_name']], a young man in his early 20s with messy black hair, warm brown eyes, wearing a dark blue suit jacket over a white shirt. The bride: Lillie, a young woman in her early 20s with long blonde hair worn loose with small white Comfey blossoms woven through it, pale green eyes, wearing an elegant white lace wedding dress with sheer sleeves. They are kissing tenderly, eyes closed, Lillie's hands resting lightly on [global_state['characters']['elio']['display_name']]'s chest, [global_state['characters']['elio']['display_name']]'s hand cupping Lillie's cheek. Background suggests Hau'oli City Square in morning sunlight—blurred floral arch with white and pale blue ribbons, bokeh of guests and palm trees, warm golden hour lighting. Soft romantic atmosphere, delicate color palette of whites, blues, and warm golds. Composition: intimate close-up focusing on their faces and upper bodies, slightly angled from Lillie's side. High quality anime key visual style, detailed linework, soft cel shading.
 
     hide lillie
-    scene cg_wedding_kiss with fade
+    scene cg_wedding_0 at fit_screen with fade
 
     "The world narrows to the warmth of her lips, the faint scent of Comfey and sea salt, the sound of Hau whooping in the background like we just won another championship."
 
@@ -855,20 +860,20 @@ label wedding:
 
     "I don't care. I'm kissing my wife."
 
-    scene hauoli with dissolve
+    scene bg hauoli at fit_screen with dissolve
     show lillie joy at center with dissolve
 
     "We part slowly. Her eyes open first—green as the forest after rain, bright with tears she hasn't let fall."
 
     lillie "Hi."
 
-    eloi "Hi."
+    elio "Hi."
 
     "She laughs. A wet, bright sound."
 
     lillie "We're married."
 
-    eloi "We are."
+    elio "We are."
 
     lillie "{i}Finally.{/i}"
 
@@ -900,33 +905,33 @@ label wedding:
 
     lillie "Hey."
 
-    eloi "Hey yourself. You're popular."
+    elio "Hey yourself. You're popular."
 
     lillie "They're sweet. Nervous about their practical exams next week."
 
-    eloi "They'll do fine. You're a good teacher."
+    elio "They'll do fine. You're a good teacher."
 
     "Her cheeks pink. Just slightly."
 
     lillie "You're biased."
 
-    eloi "Obviously."
+    elio "Obviously."
 
     "A comfortable silence. The music swells—something slow, acoustic. Kukui's playlist, probably."
 
-    eloi "Dance with me?"
+    elio "Dance with me?"
 
     show lillie flirty at center
 
     lillie "Here? In front of everyone?"
 
-    eloi "We just kissed in front of everyone. I think the threshold for public displays has been crossed."
+    elio "We just kissed in front of everyone. I think the threshold for public displays has been crossed."
 
     "She rolls her eyes, but her hand slides into mine. Warm. Sure."
 
     lillie "You're impossible."
 
-    eloi "And you're mine. So."
+    elio "And you're mine. So."
 
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # CG: FIRST DANCE
@@ -934,10 +939,10 @@ label wedding:
 
     # CG: First Dance at Wedding Reception
     # GOOGLE FLOW PROMPT:
-    # Anime-style illustration of a newlywed couple sharing their first dance at an outdoor evening wedding reception. Elio: young man, early 20s, messy black hair, warm brown eyes, dark blue suit jacket now unbuttoned, white shirt sleeves rolled to elbows. Lillie: young woman, early 20s, long blonde hair loose with small white Comfey blossoms, pale green eyes, white lace wedding dress with sheer sleeves. They dance close together on a grassy area strung with warm yellow lantern lights between palm trees—Hau'oli City Square at twilight. Elio's hand rests at Lillie's waist, Lillie's hand on his shoulder, their other hands clasped at chest level. Faces tilted toward each other, eyeslocked in intimate connection, small genuine smiles. Background: blurred reception tables with guests, malasada tower, bokeh lantern lights creating magical atmosphere. Color palette: warm golds, soft whites, twilight blues, gentle greens. Composition: medium close-up, slightly low angle, romantic cinematic lighting. High quality anime key visual style, detailed linework, soft cel shading with rim lighting from lanterns.
+    # Anime-style illustration of a newlywed couple sharing their first dance at an outdoor evening wedding reception. [global_state['characters']['elio']['display_name']]: young man, early 20s, messy black hair, warm brown eyes, dark blue suit jacket now unbuttoned, white shirt sleeves rolled to elbows. Lillie: young woman, early 20s, long blonde hair loose with small white Comfey blossoms, pale green eyes, white lace wedding dress with sheer sleeves. They dance close together on a grassy area strung with warm yellow lantern lights between palm trees—Hau'oli City Square at twilight. [global_state['characters']['elio']['display_name']]'s hand rests at Lillie's waist, Lillie's hand on his shoulder, their other hands clasped at chest level. Faces tilted toward each other, eyeslocked in intimate connection, small genuine smiles. Background: blurred reception tables with guests, malasada tower, bokeh lantern lights creating magical atmosphere. Color palette: warm golds, soft whites, twilight blues, gentle greens. Composition: medium close-up, slightly low angle, romantic cinematic lighting. High quality anime key visual style, detailed linework, soft cel shading with rim lighting from lanterns.
 
     hide lillie
-    scene cg_wedding_dance with fade
+    scene cg_wedding_1 at fit_screen with fade
 
     "We sway. Simple. No fancy steps—neither of us learned. Just the rhythm of us, familiar as breathing."
 
@@ -945,15 +950,15 @@ label wedding:
 
     lillie "Remember the festival in Konikoni? The lanterns?"
 
-    eloi "You got tangled in the streamers. I had to cut you free."
+    elio "You got tangled in the streamers. I had to cut you free."
 
     lillie "{i}You{/i} got tangled. I was laughing too hard to help."
 
-    eloi "That's not how I remember it."
+    elio "That's not how I remember it."
 
     lillie "Your memory is flawed. Mine is perfect."
 
-    eloi "Convenient."
+    elio "Convenient."
 
     "She lifts her face. Lantern light catches the tears now—finally falling, silent and slow."
 
@@ -961,27 +966,28 @@ label wedding:
 
     "My thumbs brush the tears away."
 
-    eloi "No one's chasing us now."
+    elio "No one's chasing us now."
 
     lillie "I know. That's the part I couldn't imagine. The *after*. I could picture the struggle. The fear. But not... the peace."
 
+    scene bg hauoli at fit_screen with fade
     show lillie love at center
 
     "Her hand covers mine against her cheek. Presses it there."
 
     lillie "Thank you. For staying. For waiting. For every time you could have given up on me and didn't."
 
-    eloi "I never could have given up on you. That was never an option."
+    elio "I never could have given up on you. That was never an option."
 
     lillie "You say that like it's simple."
 
-    eloi "It is simple. You're the only thing that's ever been simple."
+    elio "It is simple. You're the only thing that's ever been simple."
 
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     # LATE EVENING - PRIVATE MOMENT
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-    scene hauoli with dissolve
+    scene bg hauoli at fit_screen with dissolve
     show lillie neutral at center with dissolve
 
     "The party winds toward its end. Lanterns flicker. Guests drift away with promises to visit, leftovers pressed into their hands. Hau and Moon are arguing about who caught the bouquet—Moon did, but Hau claims he 'tactically redirected' it."
@@ -994,27 +1000,27 @@ label wedding:
 
     lillie "My feet hurt."
 
-    eloi "You danced for three hours straight."
+    elio "You danced for three hours straight."
 
     lillie "Worth it."
 
     "She stops at the railing overlooking the harbor. Leans against it. The dress pools around her ankles."
 
-    lowie "Elio."
+    lillie "[global_state['characters']['elio']['display_name']]."
 
-    eloi "Yeah?"
+    elio "Yeah?"
 
     lillie "The letter. In your pocket. The one you wrote last night."
 
     "I freeze. My hand goes to the velvet box instinctively."
 
-    eloi "How did you—"
+    elio "How did you—"
 
     lillie "I saw you put it in your jacket this morning. While you were brushing your teeth. I was watching from the doorway."
 
     show lillie amusement at center
 
-    eloi "You're observant."
+    elio "You're observant."
 
     lillie "Only with you."
 
@@ -1028,27 +1034,29 @@ label wedding:
 
     "I unfold it. Clear my throat."
 
-    eloi "Dear Lillie, {w}"
+    elio "Dear Lillie, {w}"
 
     show lillie curiosity at center
 
-    eloi "By the time you read this, we'll be married. That still feels strange to write. Not bad strange. Good strange. The kind that makes my chest feel too small."
+    elio "By the time you read this, we'll be married. That still feels strange to write. Not bad strange. Good strange. The kind that makes my chest feel too small."
 
     "I pause. Swallow."
 
-    eloi "I think about the girl on the bridge. The one clutching a duffel bag, terrified of her own shadow. I think about how far you've come. How far we've come. And I want you to know—I didn't fall in love with you because you were broken and I wanted to fix you. I fell in love with you because you *refused to stay broken*. Because you chose, every single day, to open your hands and let the light in."
+    elio "I think about the girl on the bridge. The one clutching a duffel bag, terrified of her own shadow."
+    elio "I think about how far you've come. How far we've come."
+    elio "And I want you to know—I didn't fall in love with you because you were broken and I wanted to fix you. I fell in love with you because you *refused to stay broken*. Because you chose, every single day, to open your hands and let the light in."
 
     "Her breath catches. Audible in the quiet."
 
-    eloi "You taught me that courage isn't the absence of fear. It's moving forward while you're still shaking. You're the bravest person I know. And somehow, impossibly, you chose me too."
+    elio "You taught me that courage isn't the absence of fear. It's moving forward while you're still shaking. You're the bravest person I know. And somehow, impossibly, you chose me too."
 
     "I look up. Her eyes are wet again. But she's smiling—that wide, real smile, the one that changes the weather."
 
-    eloi "I promise to keep choosing you. Every day. Even the hard ones. Especially the hard ones. I promise to be your anchor when the current pulls, your light when the dark closes in, and your partner in every stupid, wonderful, ordinary moment in between."
+    elio "I promise to keep choosing you. Every day. Even the hard ones. Especially the hard ones. I promise to be your anchor when the current pulls, your light when the dark closes in, and your partner in every stupid, wonderful, ordinary moment in between."
 
     "I fold the letter. Return it to the box. Offer it to her."
 
-    eloi "It's yours. To keep. Or burn. Or frame. Whatever you want."
+    elio "It's yours. To keep. Or burn. Or frame. Whatever you want."
 
     "She takes it. Cradles it against her chest, over her heart."
 
@@ -1060,11 +1068,12 @@ label wedding:
 
     lillie "I have something for you too. Not a letter. A... memory. A promise."
 
-    eloi "Okay."
+    elio "Okay."
 
     "She steps closer. Rises on her toes. Her lips brush my ear."
 
-    lillie "{i}I want to build a home with you. Not a house. A home. Where people feel safe. Where Pokemon heal. Where you can put down your Champion's cape and just be Elio. Where I can put down my professor's coat and just be Lillie. Where we grow things—plants, maybe, but mostly... us. A family. Someday. When we're ready. No pressure. Just... that's the direction I want to walk. With you.{/i}"
+    lillie "{i}I want to build a home with you. Not a house. A home. Where people feel safe. Where Pokemon heal. Where you can put down your Champion's cape and just be [global_state['characters']['elio']['display_name']]{/i}."
+    lillie "{i}Where I can put down my professor's coat and just be Lillie. Where we grow things—plants, maybe, but mostly... us. A family. Someday. When we're ready. No pressure. Just... that's the direction I want to walk. With you.{/i}"
 
     "She pulls back. Searches my face."
 
@@ -1080,10 +1089,10 @@ label wedding:
 
     # CG: Quiet Moment Under Moonlight
     # GOOGLE FLOW PROMPT:
-    # Anime-style intimate close-up of a newlywed couple sharing a tender moment under moonlight at a wedding reception venue. Elio: young man, early 20s, messy black hair, warm brown eyes, dark blue suit jacket unbuttoned, white shirt sleeves rolled up, wearing a simple gold wedding band. Lillie: young woman, early 20s, long blonde hair loose with small white Comfey blossoms woven through, pale green eyes glistening with happy tears, white lace wedding dress with sheer sleeves, simple gold wedding band. They stand close at a wooden railing overlooking Hau'oli City harbor at night—moonlight reflecting on dark water, palm silhouettes, distant city lights. Lillie holds a small velvet box against her chest; Elio's hand rests gently over hers. Foreheads nearly touching, eyes locked, expressions of deep love and quiet wonder. Soft romantic atmosphere, cool moonlight with warm golden lantern glow from behind. Color palette: midnight blues, silvery whites, warm gold accents, pale greens. Composition: tight close-up framing their faces and joined hands, cinematic depth of field. High quality anime key visual style, detailed linework, soft cel shading with ethereal moonlight rim lighting.
+    # Anime-style intimate close-up of a newlywed couple sharing a tender moment under moonlight at a wedding reception venue. [global_state['characters']['elio']['display_name']]: young man, early 20s, messy black hair, warm brown eyes, dark blue suit jacket unbuttoned, white shirt sleeves rolled up, wearing a simple gold wedding band. Lillie: young woman, early 20s, long blonde hair loose with small white Comfey blossoms woven through, pale green eyes glistening with happy tears, white lace wedding dress with sheer sleeves, simple gold wedding band. They stand close at a wooden railing overlooking Hau'oli City harbor at night—moonlight reflecting on dark water, palm silhouettes, distant city lights. Lillie holds a small velvet box against her chest; [global_state['characters']['elio']['display_name']]'s hand rests gently over hers. Foreheads nearly touching, eyes locked, expressions of deep love and quiet wonder. Soft romantic atmosphere, cool moonlight with warm golden lantern glow from behind. Color palette: midnight blues, silvery whites, warm gold accents, pale greens. Composition: tight close-up framing their faces and joined hands, cinematic depth of field. High quality anime key visual style, detailed linework, soft cel shading with ethereal moonlight rim lighting.
 
     hide lillie
-    scene cg_wedding_moonlight with fade
+    scene cg_wedding_2 at fit_screen with fade
 
     "Her hands slide up my chest, over my shoulders, fingers threading into my hair at the nape of my neck. Mine find her waist, the bare skin above the dress's hem where the lace ends."
 
@@ -1091,37 +1100,38 @@ label wedding:
 
     "We part forehead to forehead. Breathing the same air."
 
+    scene bg hauoli at fit_screen with fade
     show lillie love at center
 
-    lowie "Elio."
+    lillie "[global_state['characters']['elio']['display_name']]."
 
-    eloi "Yeah."
+    elio "Yeah."
 
     lillie "We're really married."
 
-    eloi "Really married."
+    elio "Really married."
 
     lillie "No going back."
 
-    eloi "Wouldn't dream of it."
+    elio "Wouldn't dream of it."
 
     "She laughs—bright, free, the sound I'd cross oceans for."
 
     lillie "Good. Because I have a lot of plans. And they all involve you."
 
-    eloi "Then I guess I'm stuck with them."
+    elio "Then I guess I'm stuck with them."
 
     lillie "You're stuck with *me*."
 
     show lillie joy at center
 
-    eloi "Best trap I ever walked into."
+    elio "Best trap I ever walked into."
 
     "She beams. Radiant. The woman who once flinched at shadows, now glowing with a light she built herself—brick by brick, choice by choice."
 
     "I slide the velvet box into her hand. Close her fingers over it."
 
-    eloi "Come on, Professor. Let's go home."
+    elio "Come on, Professor. Let's go home."
 
     lillie "Home."
 
@@ -1139,10 +1149,10 @@ label wedding:
 
     return
 
-label dance:
+label do_event_dance:
 
     # Opening - Evening at home
-    scene bedroom with fade
+    scene bg bedroom at fit_screen with fade
 
     "The evening light filters through the curtains, painting the living room in warm amber. Some old record plays from the speaker in the corner—something instrumental, piano and strings, the kind of music that doesn't demand attention but fills the silence nicely."
 
@@ -1303,10 +1313,10 @@ label dance:
     # First CG moment - Intimate close-up during the dance
     # CG: The Dance - Close Embrace
     # GOOGLE FLOW PROMPT:
-    # Anime style illustration, close-up intimate composition. Two young adults slow dancing in a warm living room at evening. Elio: male, early 20s, dark hair swept back, warm brown eyes, wearing a simple dark gray t-shirt. Lillie: female, early 20s, pale blonde hair in a loose side ponytail with strands framing her face, pale green eyes, light freckles across nose and cheeks, wearing an oversized cream-colored sweater. They face each other in a close waltz embrace - Elio's right hand at Lillie's waist, left hand holding her right hand at chest height. Lillie's left hand rests on Elio's shoulder. Their faces are inches apart, gazing into each other's eyes with deep affection and quiet intimacy. Lillie's cheeks are flushed pink with a blend of embarrassment and love. Elio's expression is tender, devoted, a gentle smile. Warm amber lamplight illuminates them from the side, creating soft rim lighting on hair and shoulders. Background suggested by blurred bokeh of cozy room - bookshelf, curtain edge, warm glow. Cinematic depth of field, focus on faces and emotional connection. Romantic, serene atmosphere. 16:9 aspect ratio.
+    # Anime style illustration, close-up intimate composition. Two young adults slow dancing in a warm living room at evening. [global_state['characters']['elio']['display_name']]: male, early 20s, dark hair swept back, warm brown eyes, wearing a simple dark gray t-shirt. Lillie: female, early 20s, pale blonde hair in a loose side ponytail with strands framing her face, pale green eyes, light freckles across nose and cheeks, wearing an oversized cream-colored sweater. They face each other in a close waltz embrace - [global_state['characters']['elio']['display_name']]'s right hand at Lillie's waist, left hand holding her right hand at chest height. Lillie's left hand rests on [global_state['characters']['elio']['display_name']]'s shoulder. Their faces are inches apart, gazing into each other's eyes with deep affection and quiet intimacy. Lillie's cheeks are flushed pink with a blend of embarrassment and love. [global_state['characters']['elio']['display_name']]'s expression is tender, devoted, a gentle smile. Warm amber lamplight illuminates them from the side, creating soft rim lighting on hair and shoulders. Background suggested by blurred bokeh of cozy room - bookshelf, curtain edge, warm glow. Cinematic depth of field, focus on faces and emotional connection. Romantic, serene atmosphere. 16:9 aspect ratio.
 
     hide lillie
-    scene cg_dance_0 with fade
+    scene cg_dance_0 at fit_screen with fade
 
     "The music shifts—something slower, quieter. Just piano now, each note deliberate."
 
@@ -1314,9 +1324,7 @@ label dance:
 
     "Her hand on my shoulder tightens. Her fingers curl into the fabric of my shirt."
 
-    show lillie love at center with dissolve
-
-    lillie "Elio..."
+    lillie "[global_state['characters']['elio']['display_name']]..."
 
     "Her voice is quiet. Barely above the music."
 
@@ -1337,7 +1345,7 @@ label dance:
     elio "As long as you want."
 
     # The dance continues - lighter moment
-    scene bedroom with fade
+    scene bg bedroom at fit_screen with fade
     show lillie joy at center with dissolve
 
     "The moment stretches. Then she laughs—soft, surprised at herself—and the spell breaks gently, like dawn through curtains."
@@ -1360,7 +1368,7 @@ label dance:
 
     "She pulls back slightly, and I let her go—reluctantly, but I let her. She spins once, experimentally, the sweater flaring."
 
-    show lillie spinning at center
+    show lillie jumping at center
 
     lillie "One-two-three, one-two-three... See? I'm getting it."
 
@@ -1385,16 +1393,14 @@ label dance:
     # Second CG moment - Playful spin captured
     # CG: The Dance - Joyful Spin
     # GOOGLE FLOW PROMPT:
-    # Anime style illustration, close-up dynamic composition. Lillie mid-spin during a playful waltz in a warm living room. Lillie: female, early 20s, pale blonde hair flying in motion from the spin, loose side ponytail whipping around, pale green eyes bright with laughter, light freckles across nose, wearing oversized cream sweater flaring out from centrifugal force. Elio: male, early 20s, dark hair, warm brown eyes, dark gray t-shirt, catching her right hand with his left hand as she spins, his right arm extending to guide her. Lillie's head tilted back in genuine laughter, mouth open, expression pure joy. Elio watching her with fond amusement, gentle smile. Warm amber evening light streaming through nearby window, catching hair strands and sweater fabric, creating golden rim lighting. Motion blur on hair and sweater hem suggesting rotation. Cozy living room background blurred - bookshelf, lamp, curtains. Captured moment of spontaneous happiness and romantic playfulness. 16:9 aspect ratio.
+    # Anime style illustration, close-up dynamic composition. Lillie mid-spin during a playful waltz in a warm living room. Lillie: female, early 20s, pale blonde hair flying in motion from the spin, loose side ponytail whipping around, pale green eyes bright with laughter, light freckles across nose, wearing oversized cream sweater flaring out from centrifugal force. [global_state['characters']['elio']['display_name']]: male, early 20s, dark hair, warm brown eyes, dark gray t-shirt, catching her right hand with his left hand as she spins, his right arm extending to guide her. Lillie's head tilted back in genuine laughter, mouth open, expression pure joy. [global_state['characters']['elio']['display_name']] watching her with fond amusement, gentle smile. Warm amber evening light streaming through nearby window, catching hair strands and sweater fabric, creating golden rim lighting. Motion blur on hair and sweater hem suggesting rotation. Cozy living room background blurred - bookshelf, lamp, curtains. Captured moment of spontaneous happiness and romantic playfulness. 16:9 aspect ratio.
 
     hide lillie
-    scene cg_dance_1 with fade
+    scene cg_dance_1 at fit_screen with fade
 
     "She spins, and for a moment she's just motion—gold hair flying, sweater flaring, laughter spilling into the quiet room."
 
     "I catch her hand, and she comes back to me, breathless and glowing."
-
-    show lillie love at center with dissolve
 
     lillie "See? I'm a natural."
 
@@ -1407,6 +1413,7 @@ label dance:
     "She rolls her eyes, but she's smiling—that real smile, the one that reaches her eyes and crinkles the corners."
 
     # Resolution - Winding down
+    scene bg bedroom at fit_screen with fade
     show lillie caring at center
 
     "The record ends. The needle lifts with a soft hiss. Silence settles, comfortable and full."
@@ -1445,7 +1452,7 @@ label dance:
 
     show lillie embarrassment at center
 
-    lillie "Elio. You can't just... say things like that. Without warning."
+    lillie "[global_state['characters']['elio']['display_name']]. You can't just... say things like that. Without warning."
 
     elio "No warning. Just true things."
 
@@ -1481,8 +1488,6 @@ label dance:
     "Three years. A thousand Tuesdays. And I'd dance on every single one if she asked."
 
     "Actually... I'd dance even if she didn't."
-
-    scene bedroom with fade
 
     "You know, for the record..."
 

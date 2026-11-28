@@ -1,0 +1,509 @@
+{
+  "pool_id": "chat_food_sweets",
+  "responses": [
+    {
+      "id": "chat_food_sweets_001",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about malasadas lately. The ones from the shop in Hau'oli City are particularly good, especially when they're still warm."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you have a favorite flavor? I'm rather fond of the classic cinnamon sugar myself."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_002",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau introduced me to shave ice with condensed milk drizzled on top. It's wonderfully refreshing on a hot Alolan afternoon."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He claims the rainbow syrup combination is the only proper way to eat it. I'm not entirely convinced, but it's certainly colorful."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_003",
+      "weight": 8,
+      "min_level": 2,
+      "max_level": 4,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I noticed the bakery near the research lab has started selling sweet potato tarts. They use locally grown Okinawan sweet potatoes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The purple filling looks unusual at first, but the flavor is quite delicate. Have you tried them?"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_004",
+      "weight": 9,
+      "min_level": 3,
+      "max_level": 7,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "When I was very young, I managed to eat an entire box of Pok\u00e9 Puffs that my mother had set aside for a Foundation event."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I felt terribly ill afterward, and Gladion found me hiding behind a curtain, groaning. He still teases me about it occasionally."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_005",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been curious about the traditional Alolan desserts made with coconut and haupia. The texture is quite different from what I'm used to."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet brought some to a lab meeting last week. She said the recipe has been in her family for generations."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_006",
+      "weight": 8,
+      "min_level": 4,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You have a bit of chocolate on the corner of your mouth. Right there."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Honestly, you'd think someone would notice before walking into a research presentation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Here, let me..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "*She reaches over and gently wipes it away with her thumb.*"
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_007",
+      "weight": 9,
+      "min_level": 5,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "I tried making mochi with Nebby once. Well, 'tried' is generous. The dough ended up on the ceiling, the walls, and somehow in Nebby's fur."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion walked in, took one look at the kitchen, and just... walked back out without a word."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We ordered malasadas instead."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_008",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "There's a fascinating chemical reaction that happens when you caramelize sugar for flan. The temperature has to be precise, or it turns bitter."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I find it oddly soothing to watch the sugar change color. It's one of the few cooking processes that feels like a controlled experiment."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_009",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 11,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I brought some lemon shortbread cookies from the bakery in Heahea City. They're your favorite, aren't they?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I thought we could share them with tea later. The lemon cuts through the sweetness nicely."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_010",
+      "weight": 7,
+      "min_level": 7,
+      "max_level": 13,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "This is a little silly, but I used to name the Pok\u00e9 Puffs before eating them. Tiny little names for tiny little cakes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion caught me whispering 'Goodbye, Sir Sprinkles' to a strawberry puff once. He never let me live it down."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_011",
+      "weight": 6,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [
+        {
+          "type": "variable",
+          "variable": "affection",
+          "operator": "gte",
+          "value": 50
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I saved the last caramel macaron for you. I know they're your weakness."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's in the box on the kitchen counter. Try not to eat it before I get back from the lab?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm only half joking."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_012",
+      "weight": 7,
+      "min_level": 9,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui tried to convince me that a malasada stuffed with a whole Pecha berry counts as a balanced breakfast."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "His reasoning was that the berry provides 'essential nutrients' and the dough provides 'morning energy.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet made him eat a salad for lunch as punishment."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_013",
+      "weight": 6,
+      "min_level": 10,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been reading about Galarian afternoon tea traditions. The idea of clotted cream on scones is... intriguing, though I'm not sure about the texture."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Have you ever had proper clotted cream? I've only ever seen it in imported specialty shops."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_014",
+      "weight": 5,
+      "min_level": 11,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "When I was in Kanto, I missed Alolan pineapple cake terribly. There's a specific bakery on Melemele that makes it with lilikoi glaze."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I had it shipped to me once. The shipping cost more than the cake, but..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Some things are worth the extravagance."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_015",
+      "weight": 6,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [
+        {
+          "type": "flag",
+          "flag": "married",
+          "value": true
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Our wedding cake was a tiered haupia and chocolate creation. I still dream about that coconut layers sometimes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We saved the top tier for our first anniversary. It's in the freezer, carefully wrapped."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I wonder if it'll still taste the same."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_016",
+      "weight": 5,
+      "min_level": 13,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm experimenting with a recipe for Z-Power infused rock candy. The crystalline structure should theoretically resonate with specific Z-Crystal frequencies."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's mostly theoretical at this point. And the failed batches have been... extremely sweet."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Nebby seems to enjoy the mistakes, at least."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_017",
+      "weight": 5,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, for someone who's faced down Legendary Pok\u00e9mon, you're remarkably defenseless against a fresh malasada."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've seen you eat three in one sitting. Three."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Your Primarina judged you. I could tell."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_018",
+      "weight": 4,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I made a batch of ginger snaps yesterday. The kind with crystallized ginger that gives a little bite at the end."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They're in the tin on the shelf. Help yourself whenever you'd like."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I made enough to last a few days. Theoretically."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_019",
+      "weight": 4,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Hau challenged me to a 'malasada endurance contest' last weekend. He lasted seven. I lasted three before conceding."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He celebrated by eating two more. I'm fairly certain his metabolism is a Fairy-type move."
+        }
+      ]
+    },
+    {
+      "id": "chat_food_sweets_020",
+      "weight": 3,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [
+        {
+          "type": "variable",
+          "variable": "affection",
+          "operator": "gte",
+          "value": 200
+        }
+      ],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think about the future. Not the research future, but... us. Sitting on a porch somewhere, sharing a plate of something sweet."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Maybe malasadas. Maybe something we haven't discovered yet."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Just... this. Ordinary and good."
+        }
+      ]
+    }
+  ]
+}

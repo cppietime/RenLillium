@@ -1,0 +1,203 @@
+{
+  "pool_id": "chat_people_wicke",
+  "responses": [
+    {
+      "id": "chat_people_wicke_001",
+      "weight": 12,
+      "min_level": 14,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Have you spoken with Wicke lately? She's been managing the Foundation's day-to-day operations since Mother's... recovery."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange to think she's the one keeping everything running now. She always seemed more comfortable behind the scenes."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_wicke_002",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Wicke sent over some research papers on Ultra Wormhole stabilization last week. Very thorough, as always."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She remembers exactly which topics interest me. It's... considerate, in a way that feels deliberate but not performative."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_wicke_003",
+      "weight": 11,
+      "min_level": 15,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I ran into Wicke at the malasada shop in Hau'oli last month. She insisted on buying mine."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She asked about my research, about how Gladion's doing, about you... She didn't ask about Mother once. Not directly."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "relief"
+          },
+          "speaker": "lillie",
+          "dialogue": "It was the first conversation I've had with anyone from the Foundation in a long time that didn't feel weighted."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_wicke_004",
+      "weight": 9,
+      "min_level": 16,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think Wicke understood our family better than anyone. She saw what was happening. She couldn't stop it, but she..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She made sure I had warm meals when Mother forgot. She let me keep Nebby in the conservation area when I needed to hide. Small things. Quiet things."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "sadness"
+          },
+          "speaker": "lillie",
+          "dialogue": "I don't know if I've ever properly thanked her. I'm not sure I know how."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_wicke_005",
+      "weight": 8,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Wicke invited me to tea next week. Just the two of us. No Foundation business, she said."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm half-convinced she's going to try to mother me. She has that energy. The 'have you eaten enough, are you sleeping, here's a sweater' energy."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Honestly? I think I might let her. It's... nice. Being fussed over by someone who isn't you."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_wicke_006",
+      "weight": 7,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "realization"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, Wicke was the one who suggested I apply for the research position with Professor Burnet."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She didn't push. Just mentioned it casually. 'With your background, you'd be a natural fit.' As if she hadn't been planning it for months."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "She gave me a path forward that had nothing to do with the Foundation. Nothing to do with Mother. I think that was the kindest thing anyone's ever done for me."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_wicke_007",
+      "weight": 6,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I told Wicke about us. About you. She just smiled and said, 'I'm glad you found someone who sees you.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "No lecture. No caution. No 'be careful with your heart' or 'the Foundation needs you to consider...' Just that."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "She's the only person from that part of my life who's never wanted anything from me. Not my loyalty, not my forgiveness, not my time. Just... my wellbeing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think I love her a little. In the way you love someone who helped you survive."
+        }
+      ]
+    }
+  ]
+}

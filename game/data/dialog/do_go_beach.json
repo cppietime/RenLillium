@@ -1,0 +1,173 @@
+{
+  "pool_id": "do_go_beach",
+  "responses": [
+    {
+      "id": "do_go_beach_001",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 9,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Th-Thank you for inviting me to Big Wave Beach. I... I hope I don't look too out of place in this swimsuit."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's been a while since I've just... relaxed by the ocean without any research equipment or emergency evacuations."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The water looks lovely, though. Would you like to swim first, or... did you want to try surfing?"
+        }
+      ]
+    },
+    {
+      "id": "do_go_beach_002",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've read that Big Wave Beach gets its name from the seasonal swells that roll in from the north."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Apparently, the currents here attract certain Water-type Pok\u00e9mon that prefer stronger waves. I was hoping we might spot a Mantine or two."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Though I suppose just watching the waves is nice too. Do you come here often?"
+        }
+      ]
+    },
+    {
+      "id": "do_go_beach_003",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, I've seen you Mantine surf at the Battle Tree. I'm half-expecting you to challenge me to a race."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'd stand much of a chance. My balance on a board is... questionable, at best."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I'm happy to cheer from the shore. Or build a sandcastle. Whichever you prefer."
+        }
+      ]
+    },
+    {
+      "id": "do_go_beach_004",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange, isn't it? A few years ago, I could barely imagine a day like this\u2014just the two of us, no one chasing us, no world-ending threats."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I used to think peace would feel boring. Instead, it feels... precious. Like something I need to hold onto."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you for making ordinary days feel this good."
+        }
+      ]
+    },
+    {
+      "id": "do_go_beach_005",
+      "weight": 10,
+      "min_level": 14,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been thinking about the Z-Crystal resonance patterns we observed last week. The way they react to emotional energy... it's fascinating."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I wonder if the same principle applies to people. That we... resonate with each other in ways we don't fully understand."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sorry, that's probably too abstract for a beach trip. You don't have to humor my research tangents."
+        }
+      ]
+    },
+    {
+      "id": "do_go_beach_006",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          }
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You know, I never thought I'd be the type to enjoy crowds or noisy beaches. But with you, even the chaos feels... manageable."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Like there's a little calm zone around us, no matter how many Wingull are screaming overhead."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I love you. Just... wanted you to know that. In case I don't say it enough."
+        }
+      ]
+    }
+  ]
+}

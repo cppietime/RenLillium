@@ -1,0 +1,239 @@
+{
+  "pool_id": "chat_people_kukui",
+  "responses": [
+    {
+      "id": "chat_people_kukui_001",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui has been talking about setting up a new research station on Melemele. Something about studying how Z-Crystals interact with the local magnetic field."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He gets these ideas while he's out Mantine surfing, I think. Comes back sand-covered and absolutely certain he's onto something revolutionary."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Half the time it's something we've already documented. The other half... well, he's not wrong as often as you'd expect."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_kukui_002",
+      "weight": 12,
+      "min_level": 9,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You should see Professor Kukui and Professor Burnet when they disagree on a hypothesis. It's the most polite argument you've ever witnessed."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They'll pass papers back and forth across the lab bench for hours, each one annotated with progressively more precise footnotes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Nobody raises their voice. They just... out-thorough each other until someone concedes a point. It's oddly endearing."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_kukui_003",
+      "weight": 11,
+      "min_level": 10,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "I've been cataloguing the resonance patterns between different Z-Crystals when exposed to the same move type. Professor Kukui suggested the approach."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He has a way of framing questions that makes you realize you were looking at the problem from the wrong angle entirely."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that he tells you the answer. He just... hands you a different lens and waits."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_kukui_004",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui brought malasadas to the lab yesterday. The ones with the custard filling from that place in Malie City."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He does that sometimes. No occasion, no announcement. Just sets the box down on the clean bench and goes back to his spectrometer."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think it's his way of checking in without making it feel like checking in. He's... thoughtful that way."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_kukui_005",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "The professor's battling research has been getting more attention lately. The League's new training initiative cites his work on move-Z-Crystal synchronization."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He was embarrassed when I congratulated him. Said the real credit belongs to the trainers who actually test these things in battle."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That's him, though. He'd rather be in the sand with a Rockruff than at a podium accepting an award."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_kukui_006",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui asked me last week how I'm settling back into the lab routine after... after everything with my mother."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He didn't press. Didn't offer advice unless I asked. Just... made space for the answer, whatever it was."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I told him the work helps. Having something concrete to understand. He nodded like that was exactly what he'd hoped to hear."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_kukui_007",
+      "weight": 9,
+      "min_level": 14,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, Professor Kukui still calls me 'the professor's apprentice' when he introduces me to visiting researchers. Even though I've published three papers under my own name now."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've corrected him twice. He just laughs and says the title suits me. I'm convinced he does it on purpose at this point."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I think he's waiting for me to introduce *him* as 'my former mentor' just to see his face."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_kukui_008",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet and Professor Kukui invited me to dinner last weekend. Just the three of us, nothing formal."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We talked about everything except research for the first hour. Mantine surfing conditions. The new malasada flavor at the bakery. Hau's latest tournament placement."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It felt... ordinary. The kind of evening I couldn't have imagined having a few years ago. I'm grateful for it."
+        }
+      ]
+    },
+    {
+      "id": "chat_people_kukui_009",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pride"
+          },
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui told me recently that my methodology on the Necrozma spectral analysis was 'independently rigorous.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Coming from him, that's... that means more than I expected it to. He doesn't hand out compliments like participation awards."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I thanked him. He just grinned and said 'Now go find the next question.' Like that's all there is to it. Maybe it is."
+        }
+      ]
+    }
+  ]
+}

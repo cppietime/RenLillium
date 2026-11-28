@@ -1,0 +1,241 @@
+{
+  "pool_id": "say_sentiments_nice",
+  "responses": [
+    {
+      "id": "say_sentiments_nice_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "It really is. The weather's been so pleasant lately, hasn't it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've been able to keep the windows open while I work, and Nebby enjoys watching the Wingull from the windowsill."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_nice_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "approval"
+          },
+          "speaker": "lillie",
+          "dialogue": "Yes, it is. Simple moments like this are easy to overlook when things get busy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm glad we have the chance to enjoy them."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_nice_003",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mm. The tea turned out well, the light through the window is soft, and there's nowhere urgent I need to be."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's a good combination."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_nice_004",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You say that about a lot of things, you know. Malasadas, sunsets, that one bench near the lab..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining. It's a nice habit."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_nice_005",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "It is. Having you here makes it better, though."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Even ordinary things feel a little more worthwhile when there's someone to share them with."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_nice_006",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "There was a time I didn't really let myself think things like this could last."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not because I didn't want them to, but because I wasn't sure I knew how to hold onto them."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "So yes. This is nice. And I'm glad it's you I'm sharing it with."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_nice_007",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "You used to say that on the boat rides between islands, too."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Back when everything felt bigger and scarier than I knew how to handle. You'd just... point at the horizon and say, 'This is nice.'"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It helped more than you probably realized."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_nice_008",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "The air conditioning is working, the neighbors aren't being loud, and Professor Burnet isn't asking me to proofread another grant proposal at midnight."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "By my current standards, that qualifies as remarkably nice."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_nice_009",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "It is. Quiet evenings, decent tea, research that's actually progressing..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And you, sitting there looking like you don't have anywhere else you'd rather be."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think I've gotten used to that last part. In a good way."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_nice_010",
+      "weight": 10,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embrace"
+          },
+          "speaker": "lillie",
+          "dialogue": "Yeah. It really is."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I still catch myself waiting for something to go wrong. Old habits."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But then you say something simple like that, and I remember\u2014this isn't borrowed time. It's just... our time. And that's enough."
+        }
+      ]
+    }
+  ]
+}

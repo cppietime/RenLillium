@@ -1,0 +1,681 @@
+{
+  "pool_id": "chat_alola_memories",
+  "responses": [
+    {
+      "id": "chat_alola_memories_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you remember that first trial on Melemele? The one with the Totem Gumshoos?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was so nervous I could barely hold my bag steady. You just walked right up to it like it was nothing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Looking back, I think that was the moment I realized you were... different from other trainers I'd met."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_002",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Hau's malasada obsession was something else, wasn't it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I swear, he could smell them from three islands away. We'd be in the middle of nowhere and he'd suddenly perk up\u2014\"Malasadas!\" "
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was actually kind of impressive. A built-in snack radar."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_003",
+      "weight": 8,
+      "min_level": 1,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Wela Volcano Park trial... that was intense."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "All that heat, and the Totem Salazzle's poison gas. I remember my lungs burning."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You handled it so calmly. I kept wondering how you weren't panicking."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_004",
+      "weight": 9,
+      "min_level": 2,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "I still think about the Lush Jungle sometimes. The way the light filtered through the canopy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And that Totem Lurantis... it moved almost gracefully, for something so intimidating."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange. Back then I just wanted it to be over. Now I find myself noticing the details I missed."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_005",
+      "weight": 7,
+      "min_level": 2,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you remember when we got caught in that sudden downpour on Route 8?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We had to shelter under that big tree near the motel. You offered me your jacket."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It was soaked through within minutes anyway, but... I appreciated the gesture. Still do."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_006",
+      "weight": 8,
+      "min_level": 3,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Ghost trial at the Thrifty Megamart... I still get chills thinking about it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Those photos on the walls, the way the lights flickered. And Mimikyu..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You didn't flinch. I remember thinking I wanted to be that brave someday."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_007",
+      "weight": 9,
+      "min_level": 3,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Nebby used to cause so much trouble, didn't it? Getting into bags, floating off..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I spent half the journey just trying to keep track of it. The other half worrying."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Now it's Solgaleo. A Legendary Pok\u00e9mon. Sometimes it still doesn't feel real."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_008",
+      "weight": 7,
+      "min_level": 4,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Kukui's 'Alolan-style' introductions... they never got less embarrassing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"Move! Move!\" with those poses. I'd be hiding behind my hands and he'd just keep going."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He meant well. His enthusiasm was... a lot. But it grew on me."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_009",
+      "weight": 8,
+      "min_level": 4,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Battle Royal Dome. I went once with you and Hau."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Four trainers, all battling at once. The chaos, the noise... I couldn't follow half of it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But watching you strategize in real time? That was fascinating. You think differently in battle."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_010",
+      "weight": 6,
+      "min_level": 5,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Mallow's trial at the Lush Jungle... cooking for that Totem Lurantis."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I remember Mallow being so focused. She treated it like the most important recipe of her life."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It made me realize\u2014trials aren't just about battling. They're about connection. Understanding Pok\u00e9mon."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_011",
+      "weight": 7,
+      "min_level": 5,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Lana's trial... the Wishiwashi school form. That was beautiful."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "All those tiny fish coming together into something massive. There's a metaphor in there somewhere."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Strength in numbers. Or... unity creating something greater than the sum of its parts."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_012",
+      "weight": 8,
+      "min_level": 6,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Aether Foundation... returning there after everything was complicated."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Walking those halls again, knowing what I knew. Seeing the conservation areas, the Pok\u00e9mon..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Part of me wanted to hate the place entirely. But it wasn't that simple. Nothing about family ever is."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_013",
+      "weight": 6,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Gladion and his Type: Null. Silvally, now."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He was so guarded back then. Would barely speak to me directly. Everything through that helmet."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Seeing him now\u2014still serious, but... softer around the edges. He lets people in more. I'm glad."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_014",
+      "weight": 9,
+      "min_level": 7,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Altar of the Sunne. That night..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Nebby evolving, the light, the Ultra Wormhole opening. Lusamine..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You stood in front of me. Between me and everything. Without hesitation."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I don't think I've ever properly thanked you for that. Not in words."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_015",
+      "weight": 7,
+      "min_level": 7,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Kiawe's trial at Wela Volcano. The dance, the Marowak... it felt ceremonial."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He took it so seriously. His family, his grandfather's legacy\u2014it meant everything to him."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I respected that. The way he carried responsibility without making it feel like a burden."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_016",
+      "weight": 8,
+      "min_level": 8,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Sophocles and his Vikavolt... he built that Charjabug roller coaster thing, didn't he?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The way his face lit up when it worked. Pure joy. No pretense."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I think that's what I like about Alola's trials. They're personal. Each captain brings themselves into it."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_017",
+      "weight": 6,
+      "min_level": 8,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you remember the first time we rode Lapras across the water?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was holding on so tight my knuckles turned white. You were laughing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"It's just water, Lillie.\" Easy for you to say. You weren't the one who nearly fell off."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_018",
+      "weight": 7,
+      "min_level": 9,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Pok\u00e9mon League... becoming Champion. That was yours, not mine."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But standing there watching you... I felt proud. Not of myself. Of you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Of how far we'd both come. Different paths, same journey."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_019",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Plumeria and Guzma. Team Skull."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They were antagonists, technically. But also... kids who'd been failed by the system. By adults."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Guzma wanted recognition. Plumeria wanted to protect her \"family.\" It's not an excuse. But it's context."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I wonder how they're doing now. If they found what they were looking for."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_020",
+      "weight": 7,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Festival Plaza. All those people from different regions, connecting."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I used to watch from the edges. Too shy to join in. You'd drag me into games sometimes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "\"Come on, Lillie, it's fun.\" And it was. Once I stopped overthinking it."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_021",
+      "weight": 6,
+      "min_level": 11,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Mina's trial... or lack of one. \"Just draw something.\" "
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "At the time I thought\u2014really? That's it? But now I understand."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Art isn't about passing a test. It's about expression. She was the most honest captain, in a way."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_022",
+      "weight": 7,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Hala. The kahuna of Melemele. He gave me my first Z-Ring, didn't he?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "He looked at me\u2014really looked\u2014and said something about \"seeing the strength I already had.\" "
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I didn't believe him then. I do now."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_023",
+      "weight": 6,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The Ultra Beasts... Nihilego, Buzzwole, Pheromosa, Xurkitree..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "They terrified me. They represented everything my mother chose over us."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But they're also just... Pok\u00e9mon. Trying to survive in a world they didn't ask to enter."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "That perspective took a long time to reach."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_024",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Kukui and Burnet's wedding. That was... nice. Really nice."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Seeing two people who love Pok\u00e9mon\u2014and each other\u2014build something together."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It gave me a strange feeling. Hope, maybe. For what a partnership could look like."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_025",
+      "weight": 7,
+      "min_level": 14,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "When I left for Kanto... I thought I was running away."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Professor Burnet said I was \"creating distance to gain perspective.\" Academic phrasing."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She was right, annoyingly enough. The distance let me miss Alola. Let me choose to come back."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_026",
+      "weight": 6,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "The long-distance calls. Late nights for you, early mornings for me. Or vice versa."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "We talked about everything. Research, bad meals, that weird dream I had about a talking Meowth."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And the things we didn't say. The silences that stretched too long. Those mattered too."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_027",
+      "weight": 7,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Coming back to Alola... the air smells different here. Salt, plumeria, volcanic ash."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Kanto has its own scent. Pine, rain, city exhaust. Both feel like home now."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I never expected to have two places that feel like home. I'm still adjusting to that."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_028",
+      "weight": 8,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Necrozma. The Blinding One."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My research has barely scratched the surface. Fragments of ancient texts, energy readings..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes I dream about it. A prism absorbing light. Not malicious. Just... hungry."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You'd probably say I'm overthinking it. You might be right."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_029",
+      "weight": 6,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Do you ever think about the version of me that started this journey?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The girl who couldn't decide what to eat for breakfast without panicking."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She's still in here somewhere. Quieter now. But I think she'd be proud of us."
+        }
+      ]
+    },
+    {
+      "id": "chat_alola_memories_030",
+      "weight": 9,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Every trial, every island, every hard conversation... they led here."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "To us. Sitting together. Remembering."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I wouldn't erase a single step. Not even the painful ones. They made this possible."
+        }
+      ]
+    }
+  ]
+}

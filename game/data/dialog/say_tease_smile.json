@@ -1,0 +1,281 @@
+{
+  "pool_id": "say_tease_smile",
+  "responses": [
+    {
+      "id": "say_tease_smile_001",
+      "weight": 10,
+      "min_level": 1,
+      "max_level": 5,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh... I... well, I wasn't aware I was smiling that much. Is it really that noticeable?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I suppose I should be more careful about my expressions, then."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_smile_002",
+      "weight": 10,
+      "min_level": 2,
+      "max_level": 6,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're teasing me again, aren't you? It's not as though I can simply stop smiling on command."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "annoyance"
+          },
+          "speaker": "lillie",
+          "dialogue": "Honestly, you make it sound like I'm doing something suspicious just by looking happy."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_smile_003",
+      "weight": 10,
+      "min_level": 3,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "And what exactly is wrong with my smile? Is it crooked? Too wide? Not wide enough?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Perhaps I should practice in a mirror so I meet your exacting standards."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_smile_004",
+      "weight": 10,
+      "min_level": 4,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "You do this rather often, don't you? Comment on my expressions, I mean."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "neutral"
+          },
+          "speaker": "lillie",
+          "dialogue": "I'm not complaining. It's just... you have a habit of noticing small things. I find it a little endearing, actually."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_smile_005",
+      "weight": 10,
+      "min_level": 5,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "Well, when someone teases me about something as ordinary as smiling, I'm not sure whether to be flattered or confused."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though I suppose there are worse things to be teased about. At least it means you're paying attention."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_smile_006",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh? And what about your smile? Should I start narrating every time you look pleased with yourself?"
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "\"Ah, Elio is smirking again. Clearly he's up to something. Or perhaps he's just thinking about malasadas.\""
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "laughing"
+          },
+          "speaker": "lillie",
+          "dialogue": "I could keep a running tally. It might be useful data."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_smile_007",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, there was a time when I hardly smiled at all. Not genuinely, anyway."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "So if you've noticed a change... well, I'm glad you have. It means something to me that you do."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_smile_008",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "Is that your way of telling me you like my smile? Because you could simply say so."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Not that I mind the roundabout approach. It's rather characteristic of you, after all."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_smile_009",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Sometimes I catch myself smiling before I even realize why. And then I realize it's simply because you're near."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "That probably sounds terribly sentimental. But it's true, so... I won't apologize for it."
+        }
+      ]
+    },
+    {
+      "id": "say_tease_smile_010",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You've been teasing my smile for years now. One would think you'd run out of material."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Then again, you've never been one to let a good habit go. Even the slightly absurd ones."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Keep doing it, though. It reminds me that some things don't need to change."
+        }
+      ]
+    }
+  ]
+}

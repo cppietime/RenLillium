@@ -1,0 +1,265 @@
+{
+  "pool_id": "say_sentiments_care",
+  "responses": [
+    {
+      "id": "say_sentiments_care_001",
+      "weight": 10,
+      "min_level": 10,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "That... that means a lot to hear. Thank you."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "I care about you too, you know. Very much."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_care_002",
+      "weight": 8,
+      "min_level": 10,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "speaker": "lillie",
+          "dialogue": "Oh? Well, that's... that's nice to hear."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I was just thinking about what to make for dinner tonight. But I'm glad you said that."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_care_003",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you for saying that. It's not something I take for granted."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "There were times when I wasn't sure I'd ever have someone who... who cared about me this way."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "So thank you. Truly."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_care_004",
+      "weight": 9,
+      "min_level": 12,
+      "max_level": 16,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "I know you do. And I appreciate it more than I probably say."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's the small things, too. The way you remember how I take my tea. How you'll wait up if I'm working late."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Those things matter."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_care_005",
+      "weight": 8,
+      "min_level": 13,
+      "max_level": 17,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You say that like I might have forgotten."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I haven't, by the way. Forgotten, I mean."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I suppose it's nice to be reminded occasionally. Even if I *do* already know."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_care_006",
+      "weight": 9,
+      "min_level": 14,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I care about you too. Deeply."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's strange, sometimes. I spent so long being afraid to depend on anyone."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "And now I can't imagine my life without you in it."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_care_007",
+      "weight": 7,
+      "min_level": 15,
+      "max_level": 19,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "focus"
+          },
+          "speaker": "lillie",
+          "dialogue": "You have a way of saying things like that when I least expect it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was just reviewing some data on Z-Crystal resonance patterns, and then..."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "Well. The data can wait. Thank you."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_care_008",
+      "weight": 8,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "optimism"
+          },
+          "speaker": "lillie",
+          "dialogue": "I know. And I want you to know that the feeling is mutual."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not just now. Not just when things are easy."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I've learned a lot about what it means to care for someone since we met. You've taught me that."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_care_009",
+      "weight": 7,
+      "min_level": 17,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embrace"
+          },
+          "speaker": "lillie",
+          "dialogue": "Come here."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes words are nice, but... this is better."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Just... stay for a moment."
+        }
+      ]
+    },
+    {
+      "id": "say_sentiments_care_010",
+      "weight": 6,
+      "min_level": 18,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, I used to practice what I'd say if anyone ever told me they cared about me."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I had whole speeches prepared. In my head, at least."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "But with you, I never need them. You just... know. And I know you know. And that's enough."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "pool_id": "gift_food_sandwich",
+  "responses": [
+    {
+      "id": "gift_food_sandwich_001",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh, a sandwich? Thank you. That's very thoughtful of you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I was just starting to feel a bit peckish from reading through those research notes."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It smells wonderful. Did you make it yourself, or pick it up somewhere?"
+        }
+      ]
+    },
+    {
+      "id": "gift_food_sandwich_002",
+      "weight": 10,
+      "min_level": 8,
+      "max_level": 14,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "joy"
+          },
+          "speaker": "lillie",
+          "dialogue": "A sandwich! You know, I don't think I've had one since that picnic at Hano Beach."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "The one where that Wingull tried to steal Hau's malasada right out of his hand?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "This looks much safer to eat, thankfully. No ambitious seabirds in sight."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. I'll enjoy this properly at my desk later."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_sandwich_003",
+      "weight": 10,
+      "min_level": 12,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "curiosity"
+          },
+          "speaker": "lillie",
+          "dialogue": "What's this? A sandwich?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You didn't have to go out of your way, but I appreciate it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Let me guess... egg salad? Or maybe tuna with that little bit of wasabi you know I like?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You've been paying attention. That's... nice."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "Thank you. Really."
+        }
+      ]
+    },
+    {
+      "id": "gift_food_sandwich_004",
+      "weight": 10,
+      "min_level": 15,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "A sandwich? For me?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You're spoiling me, you know. First it was tea, then those malasadas last week, now this..."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Not that I'm complaining. Far from it."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though if you keep this up, I might start expecting breakfast in bed next."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you. It means a lot that you think of me during your day."
+        }
+      ]
+    }
+  ]
+}

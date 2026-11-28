@@ -1,0 +1,47 @@
+{
+  "pool_id": "gift_clothes_dom",
+  "responses": [
+    {
+      "id": "gift_clothes_dom_001",
+      "weight": 10,
+      "min_level": 19,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "I... I've never worn anything quite like this before. It's a little... a lot more revealing than I'm used to."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "But I suppose that was rather the point, wasn't it? You didn't choose this because you thought it would be practical for research."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "The latex is... surprisingly comfortable, actually. Though I'm not certain I could pull off the whole 'intimidating dominatrix' persona you might be imagining."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "Still... if it makes you happy, I'm willing to try. Just... don't expect me to start cracking a whip or anything. That really isn't me."
+        }
+      ]
+    }
+  ]
+}

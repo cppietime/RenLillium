@@ -25,6 +25,7 @@ init python:
         if global_state["initialized"]:
             return
         config.log = "log.txt"
+        config.keymap['game_menu'].remove('mouseup_3')
         load_variables()
         load_characters()
         load_interactions()
@@ -39,10 +40,15 @@ init python:
                 global_state.update(json.load(file))
             renpy.log(f"Read {global_state} from {SAVE_FILE}")
     
+    config.save_on_mobile_background = False
+    config.after_init_callbacks.append(load_state)
+    
     def save_state():
         os.makedirs(config.savedir, exist_ok=True)
         with open(SAVE_FILE, 'w') as file:
             json.dump(global_state, file)
+            file.flush()
+            os.fsync(file.fileno())
         renpy.log(f"Wrote {global_state} to {SAVE_FILE}")
 
     def load_json(filename, encoding="utf-8"):
@@ -75,7 +81,7 @@ init python:
         for bg, img in d["bg"].items():
             file = img["file"]
             if renpy.loadable(file):
-                renpy.image(bg, file)
+                renpy.image(("bg", bg), file)
         for bg, img in d["cg"].items():
             file = img["file"]
             if renpy.loadable(file):
@@ -125,7 +131,7 @@ init python:
                 conditions.extend([f"global_state['characters']['{character}']['outfit'] == '{outfit}'", path])
             
             conditions.extend(["True", f'images/characters/{character}/{default}/{expression}.png'])
-            renpy.image((character, expression), ConditionSwitch(*conditions))
+            renpy.image((character, expression), At(ConditionSwitch(*conditions), fit_char))
 
 
     def show_character_sprite(character, expression):
@@ -205,6 +211,11 @@ init python:
             (interaction["type"] == "gift" and interaction["category"] == "clothes"):
             global_state["characters"]["lillie"]["outfit"] = interaction["option"]
         
+        # Update background if appropriate
+        bg = interaction.get("background", None)
+        if bg:
+            renpy.show(("bg", bg))
+        
         if "response_pool" in interaction:
             dialog = select_response(global_data["dialog"][interaction["response_pool"]]["responses"])
             play_dialog(dialog)
@@ -212,6 +223,12 @@ init python:
             renpy.call(interaction["scene"])
         for effect in interaction.get("effects", []):
             exec_effect(effect)
+        
+        # Restore background
+        if bg:
+            renpy.show(("bg", "bedroom"))
+
+        # Update money and affection
         global_state["variables"]["money"] -= interaction.get("price", 0)
         global_state["variables"]["affection"] += interaction.get("affection_reward", 0)
         
@@ -243,12 +260,10 @@ init python:
             if "dialogue" in step:
                 # Show dialog
                 what = step["dialogue"]
+                what = what.replace("Elio", global_state["characters"]["elio"]["display_name"])
                 who = step.get("speaker", None)
                 if who:
-                    if who == "{{player}}":
-                        who = global_state["player_name"]
-                    else:
-                        who = global_state["characters"].get(who, {}).get("display_name", who)
+                    who = global_state["characters"].get(who, {}).get("display_name", who)
                 renpy.say(who, what)
         
         for effect in dialog.get("effects", []):
@@ -289,7 +304,13 @@ init python:
         choices = [("What to do?", None)]
         for itype, data in global_data["interaction_types"].items():
             choices.append((data["display_name"], itype))
+        choices.append(("Set Name", "~name~"))
         choice = renpy.display_menu(choices, screen="interaction_choice")
-        interact_type_menu(choice)
+        if choice == "~name~":
+            new_name = renpy.input("What is your name?", default=global_state["characters"]["elio"]["display_name"])
+            if new_name:
+                global_state["characters"]["elio"]["display_name"] = new_name
+        else:
+            interact_type_menu(choice)
 
     

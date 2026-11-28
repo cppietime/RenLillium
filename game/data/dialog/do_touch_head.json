@@ -1,0 +1,177 @@
+{
+  "pool_id": "do_touch_head",
+  "responses": [
+    {
+      "id": "do_touch_head_001",
+      "weight": 10,
+      "min_level": 6,
+      "max_level": 8,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embarrassment"
+          },
+          "speaker": "lillie",
+          "dialogue": "Oh... um. That's... that's a little sudden, isn't it?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I mean, I don't mind. It's just... you caught me off guard."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "My hair's probably a mess now. I should have tied it back this morning."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_head_002",
+      "weight": 10,
+      "min_level": 7,
+      "max_level": 10,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pleased"
+          },
+          "speaker": "lillie",
+          "dialogue": "That... actually feels rather nice. Thank you."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It's been a long day of reading through those Z-Crystal spectral analyses. My shoulders were terribly tense."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You have good timing. And surprisingly gentle hands for a Champion."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_head_003",
+      "weight": 10,
+      "min_level": 9,
+      "max_level": 12,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "You know, Nebby used to nudge my hand exactly like that when she wanted attention."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "She'd press her head right under my palm until I stopped working and scratched behind her ears."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I'm not saying you're like a Cosmog. But the resemblance is... uncanny."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Don't let that go to your head. Figuratively speaking."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_head_004",
+      "weight": 10,
+      "min_level": 11,
+      "max_level": 15,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "caring"
+          },
+          "speaker": "lillie",
+          "dialogue": "You're very quiet today. Did something happen?"
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You don't have to talk about it if you don't want to. But I'm here."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Sometimes it helps just to have someone nearby. Even if neither of you says anything."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "...Your hand is warm. It's grounding."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_head_005",
+      "weight": 10,
+      "min_level": 13,
+      "max_level": 18,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I used to think I didn't deserve gestures like this. That I was too fragile, or too much trouble."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "It took me a long time to realize that letting people care for me isn't the same as being a burden."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Thank you for being patient with me. For all of it."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "I love you, Elio. I hope you know that."
+        }
+      ]
+    },
+    {
+      "id": "do_touch_head_006",
+      "weight": 10,
+      "min_level": 16,
+      "max_level": 20,
+      "predicates": [],
+      "effects": [],
+      "content": [
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embrace"
+          },
+          "speaker": "lillie",
+          "dialogue": "Mm. Right there. Just... a little lower."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "You've memorized exactly how I like it. After all this time, you'd think I'd stop being surprised."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "But I'm not. Surprised, I mean. I'm just... grateful. That it's you. That we're here."
+        },
+        {
+          "speaker": "lillie",
+          "dialogue": "Stay a while longer? I don't have anywhere urgent to be."
+        }
+      ]
+    }
+  ]
+}
