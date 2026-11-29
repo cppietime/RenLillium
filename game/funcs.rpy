@@ -214,7 +214,9 @@ init python:
         # Update background if appropriate
         bg = interaction.get("background", None)
         if bg:
-            renpy.show(("bg", bg))
+            renpy.scene()
+            renpy.show((f"bg {bg}"))
+            renpy.with_statement(dissolve)
         
         if "response_pool" in interaction:
             dialog = select_response(global_data["dialog"][interaction["response_pool"]]["responses"])
@@ -226,7 +228,9 @@ init python:
         
         # Restore background
         if bg:
-            renpy.show(("bg", "bedroom"))
+            renpy.scene()
+            renpy.show(("bg bedroom"))
+            renpy.with_statement(dissolve)
 
         # Update money and affection
         global_state["variables"]["money"] -= interaction.get("price", 0)

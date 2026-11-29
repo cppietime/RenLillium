@@ -430,12 +430,20 @@
         {
           "character": {
             "character_name": "lillie",
-            "expression": "love"
+            "expression": "sadness"
           },
           "speaker": "lillie",
-          "dialogue": "My biggest regret? Letting fear make my choices for me. All those years.\n\nBut I'm here now. With you. Doing work that matters.\n\nMaybe that's enough."
+          "dialogue": "My biggest regret? Letting fear make my choices for me. All those years."
         },
         {
+          "speaker": "lillie",
+          "dialogue": "But I'm here now. With you. Doing work that matters. Maybe that's enough."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
           "speaker": "lillie",
           "dialogue": "What's yours? The one you'd tell me, if you could only pick one?"
         }

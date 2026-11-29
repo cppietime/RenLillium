@@ -20,6 +20,12 @@
         },
         "village": {
             "file": "images/bg/village.jpg"
+        },
+        "beach": {
+            "file": "images/bg/beach.jpg"
+        },
+        "ruins": {
+            "file": "images/bg/ruins.jpg"
         }
     },
     "cg": {

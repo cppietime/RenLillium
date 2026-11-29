@@ -4,7 +4,7 @@
 # name of the character.
 
 define lillie = Character("Lillie")
-define elio = Character("Elio")
+define elio = Character("[global_state['characters']['elio']['display_name']]")
 define professor_kukui = Character("Professor Kukui")
 define student_a = Character("Student A")
 
@@ -14,8 +14,6 @@ init python:
     initialize()
 
 label before_main_menu:
-
-    # $ load_state()
 
     return
 

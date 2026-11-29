@@ -59,7 +59,7 @@
             "default_outfit": "default"
         },
         "elio": {
-            "display_name": "{{player}}",
+            "display_name": "Ego",
             "outfits": [],
             "expressions": [],
             "default_outfit": "default"

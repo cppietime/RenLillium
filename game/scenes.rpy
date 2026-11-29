@@ -261,6 +261,8 @@ label do_go_altar:
     "I squeeze back."
     "The morning stretches ahead of us, bright and golden and entirely ours."
 
+    scene bg bedroom with fade
+
     return
 
 label do_event_dom:
@@ -747,6 +749,8 @@ label do_event_dom:
     # END OF SCRIPT
     # ============================================================
 
+    scene bg bedroom with fade
+
     return
 
 label do_event_wedding:
@@ -1147,6 +1151,8 @@ label do_event_wedding:
 
     "Walking home with my wife."
 
+    scene bg bedroom with fade
+
     return
 
 label do_event_dance:
@@ -1506,5 +1512,7 @@ label do_event_dance:
     "I toss the pillow back. She catches it, smiling—that soft, private smile she saves for me. The light clicks off. The room dims to moonlight and streetlamp glow."
 
     "And this, I think, pulling her close under the blankets—this is the real dance. The one that never stops."
+
+    scene bg bedroom with fade
 
     return

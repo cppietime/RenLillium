@@ -15,7 +15,23 @@
             "expression": "embarrassment"
           },
           "speaker": "lillie",
-          "dialogue": "Oh! That\u2014that was unexpected.\n\nI\u2026 I don\u2019t mind. Not at all. It\u2019s just\u2026 you\u2019re very close all of a sudden, and my heart\u2019s beating a little faster than usual.\n\nYou\u2019re smiling at me like that, and I\u2019m not sure what to do with my hands."
+          "dialogue": "Oh! That\u2014that was unexpected."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "love"
+          },
+          "speaker": "lillie",
+          "dialogue": "I\u2026 I don\u2019t mind. Not at all. It\u2019s just\u2026 you\u2019re very close all of a sudden, and my heart\u2019s beating a little faster than usual."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "pout"
+          },
+          "speaker": "lillie",
+          "dialogue": "You\u2019re smiling at me like that, and I\u2019m not sure what to do with my hands."
         }
       ]
     },
@@ -33,7 +49,15 @@
             "expression": "joy"
           },
           "speaker": "lillie",
-          "dialogue": "That\u2019s a nice greeting.\n\nOr a nice \u2018I\u2019m here and I wanted to do that\u2019. Either way\u2026 thank you.\n\nIt\u2019s the kind of small thing that makes an ordinary afternoon feel a little more special."
+          "dialogue": "That\u2019s a nice greeting. Or a nice \u2018I\u2019m here and I wanted to do that\u2019. Either way\u2026 thank you."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "gratitude"
+          },
+          "speaker": "lillie",
+          "dialogue": "It\u2019s the kind of small thing that makes an ordinary afternoon feel a little more special."
         }
       ]
     },
@@ -51,7 +75,15 @@
             "expression": "caring"
           },
           "speaker": "lillie",
-          "dialogue": "Mm. You\u2019re affectionate today.\n\nNot that I\u2019m complaining. I\u2019ve been buried in Z-Crystal spectral data for the last three hours, and that\u2026 that was a much better interruption than Burnet asking if I\u2019ve eaten lunch yet.\n\nThough I suppose I should eat lunch. Eventually."
+          "dialogue": "Mm. You\u2019re affectionate today. nNot that I\u2019m complaining. I\u2019ve been buried in Z-Crystal spectral data for the last three hours, and that\u2026 that was a much better interruption than Burnet asking if I\u2019ve eaten lunch yet."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "amusement"
+          },
+          "speaker": "lillie",
+          "dialogue": "Though I suppose I should eat lunch. Eventually."
         }
       ]
     },
@@ -69,7 +101,15 @@
             "expression": "teasing"
           },
           "speaker": "lillie",
-          "dialogue": "Oh? Just the cheek?\n\nI\u2019m not saying I\u2019m disappointed. I\u2019m just\u2026 observing. You usually have a plan when you do things like this.\n\nOr maybe you\u2019re just being sweet, and I\u2019m overthinking it. That\u2019s also very possible."
+          "dialogue": "Oh? Just the cheek? I\u2019m not saying I\u2019m disappointed. I\u2019m just\u2026 observing. You usually have a plan when you do things like this."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "flirty"
+          },
+          "speaker": "lillie",
+          "dialogue": "Or maybe you\u2019re just being sweet, and I\u2019m overthinking it. That\u2019s also very possible."
         }
       ]
     },
@@ -87,7 +127,15 @@
             "expression": "love"
           },
           "speaker": "lillie",
-          "dialogue": "You know\u2026 when we were younger, during the island challenge, I never would have imagined this.\n\nNot the kiss specifically\u2014just\u2026 us. Like this. Comfortable. Easy.\n\nI\u2019m glad it turned out this way. Glad you\u2019re here."
+          "dialogue": "You know\u2026 when we were younger, during the island challenge, I never would have imagined this. Not the kiss specifically\u2014just\u2026 us. Like this. Comfortable. Easy."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "embrace"
+          },
+          "speaker": "lillie",
+          "dialogue": "I\u2019m glad it turned out this way. Glad you\u2019re here."
         }
       ]
     },
@@ -105,7 +153,15 @@
             "expression": "amusement"
           },
           "speaker": "lillie",
-          "dialogue": "That\u2019s the second time today.\n\nNot that I\u2019m counting. I\u2019m just\u2026 aware. Very aware.\n\nIf you keep this up, I\u2019m going to have trouble focusing on my research notes later. And Burnet will definitely notice.\n\nShe has a sixth sense for these things, I\u2019m convinced."
+          "dialogue": "That\u2019s the second time today. Not that I\u2019m counting. I\u2019m just\u2026 aware. Very aware."
+        },
+        {
+          "character": {
+            "character_name": "lillie",
+            "expression": "teasing"
+          },
+          "speaker": "lillie",
+          "dialogue": "If you keep this up, I\u2019m going to have trouble focusing on my research notes later. And Burnet will definitely notice. She has a sixth sense for these things, I\u2019m convinced."
         }
       ]
     }
