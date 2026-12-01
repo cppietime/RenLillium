@@ -160,7 +160,7 @@ init python:
                 variable = predicate["variable"]
                 target = predicate["value"]
                 value = global_state["variables"].get(variable, 0)
-                match predicate["operation"]:
+                match predicate["operator"]:
                     case "eq":
                         return value == target
                     case "ne":
@@ -175,7 +175,7 @@ init python:
                         return value <= target
             case "compound":
                 children = predicate["children"]
-                match predicate["operation"]:
+                match predicate["operator"]:
                     case "any":
                         return any(map(eval_predicate, children))
                     case "all":

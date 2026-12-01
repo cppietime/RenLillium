@@ -19,6 +19,8 @@ label before_main_menu:
 
 label start:
 
+    play music "audio/lillie.mp3" volume 0.5
+
     $ global_state["characters"]["lillie"]["expression"] = "neutral"
 
     scene bedroom
